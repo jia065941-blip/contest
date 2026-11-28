@@ -1,0 +1,83 @@
+{
+  "map": "M03",
+  "artifact": "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2b_em_seed2_20261128/M03",
+  "command": [
+    "/home/ubuntu/yunpan/contest-cz/releases/merged_hp_seed2_20261101/.venv/bin/python",
+    "-B",
+    "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2b_em_seed2_20261128/frozen_workspace/tools/run_cz_ultra.py",
+    "--map",
+    "M03",
+    "--seed",
+    "2",
+    "--out",
+    "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2b_em_seed2_20261128/M03"
+  ],
+  "exit_code": 0,
+  "score": 92.7536231884058,
+  "steps": 1443,
+  "elapsed_seconds": 2766.3621221780195,
+  "objectives": {
+    "mother": {
+      "total": 6,
+      "discovered": 6,
+      "destroyed": 6,
+      "missing_weight": 0.0
+    },
+    "sentinel": {
+      "total": 12,
+      "discovered": 12,
+      "destroyed": 11,
+      "missing_weight": 2.0
+    },
+    "dark": {
+      "total": 15,
+      "discovered": 15,
+      "destroyed": 12,
+      "missing_weight": 3.0
+    }
+  },
+  "units": {
+    "H": {
+      "total": 24,
+      "terminal_reasons": {
+        "objective_impact": 23,
+        "terminated_without_objective_hit": 1
+      }
+    },
+    "M": {
+      "total": 37,
+      "terminal_reasons": {
+        "terminated_without_objective_hit": 36,
+        "intercepted": 1
+      }
+    },
+    "L": {
+      "total": 98,
+      "terminal_reasons": {
+        "intercepted": 6,
+        "objective_impact": 24,
+        "terminated_without_objective_hit": 68
+      }
+    }
+  },
+  "attribution_summary": {
+    "objective_count": 33,
+    "destroyed_count": 29,
+    "missed_count": 4,
+    "missing_weight": 5.0,
+    "missing_weight_by_kind": {
+      "sentinel": 2.0,
+      "dark": 3.0
+    },
+    "missed_primary_causes": {
+      "dispatched_but_did_not_reach_damage_radius": 3,
+      "discovered_but_not_dispatched": 1
+    },
+    "red_terminal_reasons": {
+      "objective_impact": 47,
+      "terminated_without_objective_hit": 105,
+      "intercepted": 7
+    }
+  },
+  "status": "complete"
+}

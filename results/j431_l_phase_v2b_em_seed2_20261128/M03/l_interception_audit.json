@@ -1,0 +1,230 @@
+{
+  "status": "complete",
+  "scope": "trusted post-hoc attribution only",
+  "fed_back_to_policy": false,
+  "definitions": {
+    "all_l_interception_rate": "unique intercepted L / all deployed L",
+    "dark_assigned_l_interception_rate": "unique intercepted L assigned at least once to a dark nest / unique L assigned at least once to a dark nest",
+    "intercepted": "terminal_reason is intercepted or interceptor_hits is non-empty"
+  },
+  "all_l": {
+    "total": 98,
+    "intercepted": 6,
+    "interception_rate": 0.061224489795918366,
+    "intercepted_unit_ids": [
+      2885,
+      2886,
+      2915,
+      2919,
+      2920,
+      2933
+    ]
+  },
+  "dark_assigned_l": {
+    "total": 58,
+    "intercepted": 0,
+    "interception_rate": 0.0,
+    "assigned_unit_ids": [
+      2888,
+      2889,
+      2890,
+      2897,
+      2898,
+      2899,
+      2909,
+      2911,
+      2912,
+      2914,
+      2916,
+      2918,
+      2922,
+      2923,
+      2926,
+      2927,
+      2928,
+      2930,
+      2931,
+      2932,
+      2935,
+      2936,
+      2937,
+      2939,
+      2940,
+      2941,
+      2943,
+      2944,
+      2947,
+      2948,
+      2949,
+      2950,
+      2952,
+      2953,
+      2954,
+      2956,
+      2957,
+      2958,
+      2961,
+      2962,
+      2964,
+      2965,
+      2966,
+      2967,
+      2969,
+      2971,
+      2975,
+      2986,
+      2987,
+      2988,
+      2990,
+      2991,
+      2992,
+      2994,
+      2995,
+      2999,
+      3002,
+      3004
+    ],
+    "intercepted_unit_ids": []
+  },
+  "interceptor_hit_count": 6,
+  "events": [
+    {
+      "unit_id": 2885,
+      "terminal_step": 825,
+      "terminal_reason": "intercepted",
+      "dark_assigned": false,
+      "target_ids": [],
+      "interceptor_hit_count": 1,
+      "interceptor_hits": [
+        {
+          "recorded_step": 825,
+          "engine_step": 824,
+          "target_id": 2885,
+          "source_id": 3092,
+          "source_type": 24000,
+          "source_role": null,
+          "source_position": {
+            "x": -63.79464706546904,
+            "y": -29150.575091534964,
+            "z": 1333.4702792168596
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": 2886,
+      "terminal_step": 764,
+      "terminal_reason": "intercepted",
+      "dark_assigned": false,
+      "target_ids": [],
+      "interceptor_hit_count": 1,
+      "interceptor_hits": [
+        {
+          "recorded_step": 764,
+          "engine_step": 763,
+          "target_id": 2886,
+          "source_id": 3148,
+          "source_type": 24000,
+          "source_role": null,
+          "source_position": {
+            "x": -4402.655795899545,
+            "y": -25856.772750860364,
+            "z": 1460.4183232448995
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": 2915,
+      "terminal_step": 184,
+      "terminal_reason": "intercepted",
+      "dark_assigned": false,
+      "target_ids": [],
+      "interceptor_hit_count": 1,
+      "interceptor_hits": [
+        {
+          "recorded_step": 184,
+          "engine_step": 183,
+          "target_id": 2915,
+          "source_id": 3172,
+          "source_type": 24000,
+          "source_role": null,
+          "source_position": {
+            "x": -9845.758452708757,
+            "y": 35958.56842180481,
+            "z": 905.5303586183115
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": 2919,
+      "terminal_step": 170,
+      "terminal_reason": "intercepted",
+      "dark_assigned": false,
+      "target_ids": [],
+      "interceptor_hit_count": 1,
+      "interceptor_hits": [
+        {
+          "recorded_step": 170,
+          "engine_step": 169,
+          "target_id": 2919,
+          "source_id": 3145,
+          "source_type": 24000,
+          "source_role": null,
+          "source_position": {
+            "x": -11374.80766980659,
+            "y": 44493.74501128056,
+            "z": 337.069730481226
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": 2920,
+      "terminal_step": 435,
+      "terminal_reason": "intercepted",
+      "dark_assigned": false,
+      "target_ids": [],
+      "interceptor_hit_count": 1,
+      "interceptor_hits": [
+        {
+          "recorded_step": 435,
+          "engine_step": 434,
+          "target_id": 2920,
+          "source_id": 3095,
+          "source_type": 24000,
+          "source_role": null,
+          "source_position": {
+            "x": 7447.389280886893,
+            "y": -25883.257278830744,
+            "z": 1430.873319115024
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": 2933,
+      "terminal_step": 204,
+      "terminal_reason": "intercepted",
+      "dark_assigned": false,
+      "target_ids": [],
+      "interceptor_hit_count": 1,
+      "interceptor_hits": [
+        {
+          "recorded_step": 204,
+          "engine_step": 203,
+          "target_id": 2933,
+          "source_id": 3133,
+          "source_type": 24000,
+          "source_role": null,
+          "source_position": {
+            "x": -11937.00027202885,
+            "y": -2259.2066433795308,
+            "z": 1884.1557475158013
+          }
+        }
+      ]
+    }
+  ]
+}

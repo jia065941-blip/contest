@@ -1,0 +1,12 @@
+agent: user_agents/cz_ppo/__init__.py
+scenario: scenarios/E01.json
+blue_mode: blue_defense/policies/b0_fixed_ratio_random.py
+seed: 2
+render_mode: none
+output_dir: results/cz_ultra_e01_seed2
+logging:
+  enabled: false
+  state_interval_steps: 20
+  events: false
+  actions: false
+  evaluation: true

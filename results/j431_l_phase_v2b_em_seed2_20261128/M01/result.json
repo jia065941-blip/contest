@@ -1,0 +1,85 @@
+{
+  "map": "M01",
+  "artifact": "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2b_em_seed2_20261128/M01",
+  "command": [
+    "/home/ubuntu/yunpan/contest-cz/releases/merged_hp_seed2_20261101/.venv/bin/python",
+    "-B",
+    "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2b_em_seed2_20261128/frozen_workspace/tools/run_cz_ultra.py",
+    "--map",
+    "M01",
+    "--seed",
+    "2",
+    "--out",
+    "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2b_em_seed2_20261128/M01"
+  ],
+  "exit_code": 0,
+  "score": 85.5072463768116,
+  "steps": 1419,
+  "elapsed_seconds": 3233.9162920469535,
+  "objectives": {
+    "mother": {
+      "total": 6,
+      "discovered": 6,
+      "destroyed": 5,
+      "missing_weight": 5.0
+    },
+    "sentinel": {
+      "total": 12,
+      "discovered": 12,
+      "destroyed": 11,
+      "missing_weight": 2.0
+    },
+    "dark": {
+      "total": 15,
+      "discovered": 15,
+      "destroyed": 12,
+      "missing_weight": 3.0
+    }
+  },
+  "units": {
+    "H": {
+      "total": 24,
+      "terminal_reasons": {
+        "objective_impact": 22,
+        "terminated_without_objective_hit": 2
+      }
+    },
+    "M": {
+      "total": 37,
+      "terminal_reasons": {
+        "terminated_without_objective_hit": 33,
+        "objective_impact": 2,
+        "intercepted": 2
+      }
+    },
+    "L": {
+      "total": 98,
+      "terminal_reasons": {
+        "objective_impact": 25,
+        "terminated_without_objective_hit": 66,
+        "intercepted": 7
+      }
+    }
+  },
+  "attribution_summary": {
+    "objective_count": 33,
+    "destroyed_count": 28,
+    "missed_count": 5,
+    "missing_weight": 10.0,
+    "missing_weight_by_kind": {
+      "mother": 5.0,
+      "sentinel": 2.0,
+      "dark": 3.0
+    },
+    "missed_primary_causes": {
+      "hit_but_insufficient_damage": 3,
+      "dispatched_but_did_not_reach_damage_radius": 2
+    },
+    "red_terminal_reasons": {
+      "objective_impact": 49,
+      "terminated_without_objective_hit": 101,
+      "intercepted": 9
+    }
+  },
+  "status": "complete"
+}

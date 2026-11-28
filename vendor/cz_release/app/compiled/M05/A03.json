@@ -1,0 +1,7599 @@
+{
+  "plan": {
+    "version": "pku_initial_astra_v2",
+    "id": "A03",
+    "name": "窗口偏差容忍",
+    "units": [
+      {
+        "unit_key": "H000",
+        "role": "H",
+        "deployment": [
+          11.461407978768444,
+          2.75875,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T001",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 396.00000037962246,
+          "sensor_escort": false
+        },
+        "target_eta_s": 396.00000037962246,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "H001",
+        "role": "H",
+        "deployment": [
+          11.454611839630198,
+          2.75875,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T001",
+          "binding": "reinforcement",
+          "role": "H",
+          "planned_eta_s": 399.9999991169272,
+          "sensor_escort": false
+        },
+        "target_eta_s": 399.9999991169272,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H002",
+        "role": "H",
+        "deployment": [
+          11.447815901446605,
+          2.75875,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T001",
+          "binding": "reinforcement",
+          "role": "H",
+          "planned_eta_s": 404.0000002986852,
+          "sensor_escort": false
+        },
+        "target_eta_s": 404.0000002986852,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "M000",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.53860424419865,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T001",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 407.50000273228716,
+          "sensor_escort": false
+        },
+        "target_eta_s": 407.50000273228716,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M001",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.5282705873437226,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T001",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 412.4999995007135,
+          "sensor_escort": false
+        },
+        "target_eta_s": 412.4999995007135,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H003",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          1.920925294253975,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T002",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 395.99999845618055,
+          "sensor_escort": false
+        },
+        "target_eta_s": 395.99999845618055,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "H004",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          1.9096137309633194,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T002",
+          "binding": "reinforcement",
+          "role": "H",
+          "planned_eta_s": 399.9999992746996,
+          "sensor_escort": false
+        },
+        "target_eta_s": 399.9999992746996,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H005",
+        "role": "H",
+        "deployment": [
+          11.758849547588083,
+          1.90125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T002",
+          "binding": "reinforcement",
+          "role": "H",
+          "planned_eta_s": 403.99999872211816,
+          "sensor_escort": false
+        },
+        "target_eta_s": 403.99999872211816,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "M002",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.3085625,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T002",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 525.0780188697562,
+          "sensor_escort": false
+        },
+        "target_eta_s": 525.0780188697562,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M003",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.33,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T002",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 525.3473829980841,
+          "sensor_escort": false
+        },
+        "target_eta_s": 525.3473829980841,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H006",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          2.1245218185149133,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T003",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 396.0000008125758,
+          "sensor_escort": false
+        },
+        "target_eta_s": 396.0000008125758,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "H007",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          2.1517488946579393,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T003",
+          "binding": "reinforcement",
+          "role": "H",
+          "planned_eta_s": 399.99999965439565,
+          "sensor_escort": false
+        },
+        "target_eta_s": 399.99999965439565,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H008",
+        "role": "H",
+        "deployment": [
+          11.73362231618974,
+          1.90125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T003",
+          "binding": "reinforcement",
+          "role": "H",
+          "planned_eta_s": 403.99999974973804,
+          "sensor_escort": false
+        },
+        "target_eta_s": 403.99999974973804,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "M004",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          1.9655625,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T003",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 634.7103182254156,
+          "sensor_escort": false
+        },
+        "target_eta_s": 634.7103182254156,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M005",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          1.987,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T003",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 634.8150769532168,
+          "sensor_escort": false
+        },
+        "target_eta_s": 634.8150769532168,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H009",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          1.9561840524710714,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T004",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 398.0000000008751,
+          "sensor_escort": false
+        },
+        "target_eta_s": 398.0000000008751,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "H010",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          1.914389771204442,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T004",
+          "binding": "reinforcement",
+          "role": "H",
+          "planned_eta_s": 401.9999999685683,
+          "sensor_escort": false
+        },
+        "target_eta_s": 401.9999999685683,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "M006",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.0513125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T004",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 649.7180744218985,
+          "sensor_escort": false
+        },
+        "target_eta_s": 649.7180744218985,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M007",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.029875,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T004",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 649.8068989381004,
+          "sensor_escort": false
+        },
+        "target_eta_s": 649.8068989381004,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "M008",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.07275,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T004",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 650.3167685314213,
+          "sensor_escort": false
+        },
+        "target_eta_s": 650.3167685314213,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H011",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          2.2228125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T005",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 473.1635964441299,
+          "sensor_escort": false
+        },
+        "target_eta_s": 473.1635964441299,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "H012",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          2.296035978812724,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T005",
+          "binding": "reinforcement",
+          "role": "H",
+          "planned_eta_s": 475.16360634813515,
+          "sensor_escort": false
+        },
+        "target_eta_s": 475.16360634813515,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "M009",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.201375,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T005",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 780.8878598548401,
+          "sensor_escort": false
+        },
+        "target_eta_s": 780.8878598548401,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M010",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.24425,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T005",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 780.8946858312561,
+          "sensor_escort": false
+        },
+        "target_eta_s": 780.8946858312561,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "M011",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.1799375000000003,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T005",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 781.7396558555831,
+          "sensor_escort": false
+        },
+        "target_eta_s": 781.7396558555831,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H013",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          2.4371875000000003,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T006",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 477.2910533292427,
+          "sensor_escort": false
+        },
+        "target_eta_s": 477.2910533292427,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "H014",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          2.353360626120121,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T006",
+          "binding": "reinforcement",
+          "role": "H",
+          "planned_eta_s": 479.2530234772961,
+          "sensor_escort": false
+        },
+        "target_eta_s": 479.2530234772961,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "M012",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.41575,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T006",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 787.5000592266058,
+          "sensor_escort": false
+        },
+        "target_eta_s": 787.5000592266058,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M013",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.458625,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T006",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 788.0355268831395,
+          "sensor_escort": false
+        },
+        "target_eta_s": 788.0355268831395,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "M014",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.3943125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T006",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 788.0804046562847,
+          "sensor_escort": false
+        },
+        "target_eta_s": 788.0804046562847,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H015",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          2.0933009940572087,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T007",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 399.9999995984171,
+          "sensor_escort": false
+        },
+        "target_eta_s": 399.9999995984171,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M015",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.3975412791781125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T007",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 407.50000098064334,
+          "sensor_escort": false
+        },
+        "target_eta_s": 407.50000098064334,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M016",
+        "role": "M",
+        "deployment": [
+          11.62953270707685,
+          2.75875,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T007",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 412.49999975084233,
+          "sensor_escort": false
+        },
+        "target_eta_s": 412.49999975084233,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H016",
+        "role": "H",
+        "deployment": [
+          11.448759289783109,
+          1.90125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T008",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 399.99999856740794,
+          "sensor_escort": false
+        },
+        "target_eta_s": 399.99999856740794,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M017",
+        "role": "M",
+        "deployment": [
+          11.719272043644938,
+          1.90125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T008",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 407.50000074859366,
+          "sensor_escort": false
+        },
+        "target_eta_s": 407.50000074859366,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M018",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.3158101919852196,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T008",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 412.4999998339526,
+          "sensor_escort": false
+        },
+        "target_eta_s": 412.4999998339526,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H017",
+        "role": "H",
+        "deployment": [
+          11.439843896227476,
+          1.90125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T009",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 400.0000000557818,
+          "sensor_escort": false
+        },
+        "target_eta_s": 400.0000000557818,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M019",
+        "role": "M",
+        "deployment": [
+          11.703164945105422,
+          1.90125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T009",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 407.499999978918,
+          "sensor_escort": false
+        },
+        "target_eta_s": 407.499999978918,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M020",
+        "role": "M",
+        "deployment": [
+          11.697821232545717,
+          1.90125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T009",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 412.49999904009013,
+          "sensor_escort": false
+        },
+        "target_eta_s": 412.49999904009013,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H018",
+        "role": "H",
+        "deployment": [
+          11.444399625385543,
+          1.90125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T010",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 399.9999997550893,
+          "sensor_escort": false
+        },
+        "target_eta_s": 399.9999997550893,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M021",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.1898939156346016,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T010",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 407.4999987537662,
+          "sensor_escort": false
+        },
+        "target_eta_s": 407.4999987537662,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M022",
+        "role": "M",
+        "deployment": [
+          11.693567363406807,
+          1.90125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T010",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 416.22826187729464,
+          "sensor_escort": false
+        },
+        "target_eta_s": 416.22826187729464,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H019",
+        "role": "H",
+        "deployment": [
+          11.472714638965387,
+          2.75875,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T011",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 400.0000007030263,
+          "sensor_escort": false
+        },
+        "target_eta_s": 400.0000007030263,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M023",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.425416710916906,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T011",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 407.50000012120626,
+          "sensor_escort": false
+        },
+        "target_eta_s": 407.50000012120626,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M024",
+        "role": "M",
+        "deployment": [
+          11.733643195378617,
+          2.75875,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T011",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 412.4999981423029,
+          "sensor_escort": false
+        },
+        "target_eta_s": 412.4999981423029,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H020",
+        "role": "H",
+        "deployment": [
+          11.67863675457746,
+          1.90125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T012",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 399.99999963856396,
+          "sensor_escort": false
+        },
+        "target_eta_s": 399.99999963856396,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M025",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.287125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T012",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 456.8949253476279,
+          "sensor_escort": false
+        },
+        "target_eta_s": 456.8949253476279,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M026",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.2656875000000003,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T012",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 457.3667000710859,
+          "sensor_escort": false
+        },
+        "target_eta_s": 457.3667000710859,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H021",
+        "role": "H",
+        "deployment": [
+          11.638294162666613,
+          2.75875,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T013",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 399.99999844364345,
+          "sensor_escort": false
+        },
+        "target_eta_s": 399.99999844364345,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M027",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.4800625,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T013",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 461.4917945928422,
+          "sensor_escort": false
+        },
+        "target_eta_s": 461.4917945928422,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M028",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.5015,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T013",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 463.65509043090873,
+          "sensor_escort": false
+        },
+        "target_eta_s": 463.65509043090873,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H022",
+        "role": "H",
+        "deployment": [
+          11.66670490434664,
+          1.90125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T014",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 399.99999941711746,
+          "sensor_escort": false
+        },
+        "target_eta_s": 399.99999941711746,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M029",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.1585,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T014",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 476.4004443401996,
+          "sensor_escort": false
+        },
+        "target_eta_s": 476.4004443401996,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M030",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.1370625,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T014",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 481.02517834256815,
+          "sensor_escort": false
+        },
+        "target_eta_s": 481.02517834256815,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H023",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          2.668621525261551,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T015",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 400.0000006680757,
+          "sensor_escort": false
+        },
+        "target_eta_s": 400.0000006680757,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M031",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.115625,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T015",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 493.52578676718076,
+          "sensor_escort": false
+        },
+        "target_eta_s": 493.52578676718076,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M032",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.2228125,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T015",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 483.56162376216565,
+          "sensor_escort": false
+        },
+        "target_eta_s": 483.56162376216565,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H024",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          2.640318205151707,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T016",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 400.0000007275791,
+          "sensor_escort": false
+        },
+        "target_eta_s": 400.0000007275791,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M033",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.1799375000000003,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T016",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 484.6036041916379,
+          "sensor_escort": false
+        },
+        "target_eta_s": 484.6036041916379,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M034",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.1799375000000003,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T016",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 484.6036041916379,
+          "sensor_escort": false
+        },
+        "target_eta_s": 484.6036041916379,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H025",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          2.0084375000000003,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T017",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 427.6416655962456,
+          "sensor_escort": false
+        },
+        "target_eta_s": 427.6416655962456,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M035",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.0941875000000003,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T017",
+          "binding": "primary",
+          "role": "M",
+          "planned_eta_s": 698.4661574797457,
+          "sensor_escort": false
+        },
+        "target_eta_s": 698.4661574797457,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "M036",
+        "role": "M",
+        "deployment": [
+          11.760996557192865,
+          2.0941875000000003,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T017",
+          "binding": "reinforcement",
+          "role": "M",
+          "planned_eta_s": 698.4661574797457,
+          "sensor_escort": false
+        },
+        "target_eta_s": 698.4661574797457,
+        "binding": "reinforcement"
+      },
+      {
+        "unit_key": "H026",
+        "role": "H",
+        "deployment": [
+          11.760996557192865,
+          2.372875,
+          3000.0
+        ],
+        "task": {
+          "kind": "attack",
+          "target_ref": "T018",
+          "binding": "primary",
+          "role": "H",
+          "planned_eta_s": 467.19659658442674,
+          "sensor_escort": false
+        },
+        "target_eta_s": 467.19659658442674,
+        "binding": "primary"
+      },
+      {
+        "unit_key": "L000",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          1.9171296296296296,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.9171296296296296
+            ],
+            [
+              11.315064816509548,
+              1.9806481481481482
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 0,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.963946983002
+      },
+      {
+        "unit_key": "L001",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          1.948888888888889,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.948888888888889
+            ],
+            [
+              11.315064816509548,
+              2.0124074074074074
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 1,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.9344317118612
+      },
+      {
+        "unit_key": "L002",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          1.9806481481481482,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.9806481481481482
+            ],
+            [
+              11.315064816509548,
+              2.044166666666667
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 2,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.904431683523
+      },
+      {
+        "unit_key": "L003",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.0124074074074074,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.0124074074074074
+            ],
+            [
+              11.315064816509548,
+              2.075925925925926
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 3,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.8739469066513
+      },
+      {
+        "unit_key": "L004",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.044166666666667,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.044166666666667
+            ],
+            [
+              11.315064816509548,
+              2.1076851851851854
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 4,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.8429773900673
+      },
+      {
+        "unit_key": "L005",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.075925925925926,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.075925925925926
+            ],
+            [
+              11.315064816509548,
+              2.1394444444444445
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 5,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.8115231427228
+      },
+      {
+        "unit_key": "L006",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.1076851851851854,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.1076851851851854
+            ],
+            [
+              11.315064816509548,
+              2.171203703703704
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 6,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.7795841737102
+      },
+      {
+        "unit_key": "L007",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.1394444444444445,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.1394444444444445
+            ],
+            [
+              11.315064816509548,
+              2.202962962962963
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 7,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.7471604922678
+      },
+      {
+        "unit_key": "L008",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.171203703703704,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.171203703703704
+            ],
+            [
+              11.315064816509548,
+              2.2347222222222225
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 8,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.7142521077717
+      },
+      {
+        "unit_key": "L009",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.202962962962963,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.202962962962963
+            ],
+            [
+              11.315064816509548,
+              2.2664814814814815
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 9,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.6808590297364
+      },
+      {
+        "unit_key": "L010",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.2347222222222225,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.2347222222222225
+            ],
+            [
+              11.315064816509548,
+              2.298240740740741
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 10,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.6469812678126
+      },
+      {
+        "unit_key": "L011",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.2664814814814815,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.2664814814814815
+            ],
+            [
+              11.315064816509548,
+              2.33
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 11,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.612618831802
+      },
+      {
+        "unit_key": "L012",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.298240740740741,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.298240740740741
+            ],
+            [
+              11.315064816509548,
+              2.3617592592592596
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 12,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.5777717316384
+      },
+      {
+        "unit_key": "L013",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.33,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.33
+            ],
+            [
+              11.315064816509548,
+              2.3935185185185186
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 13,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.542439977398
+      },
+      {
+        "unit_key": "L014",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.3617592592592596,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.3617592592592596
+            ],
+            [
+              11.315064816509548,
+              2.4252777777777776
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 14,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.5066235792985
+      },
+      {
+        "unit_key": "L015",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.3935185185185186,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.3935185185185186
+            ],
+            [
+              11.315064816509548,
+              2.457037037037037
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 15,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.4703225476967
+      },
+      {
+        "unit_key": "L016",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.4252777777777776,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.4252777777777776
+            ],
+            [
+              11.315064816509548,
+              2.4887962962962966
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 16,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.4335368930845
+      },
+      {
+        "unit_key": "L017",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.457037037037037,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.457037037037037
+            ],
+            [
+              11.315064816509548,
+              2.5205555555555557
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 17,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.396266626102
+      },
+      {
+        "unit_key": "L018",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.4887962962962966,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.4887962962962966
+            ],
+            [
+              11.315064816509548,
+              2.5523148148148147
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 18,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.3585117575271
+      },
+      {
+        "unit_key": "L019",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.5205555555555557,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.5205555555555557
+            ],
+            [
+              11.315064816509548,
+              2.584074074074074
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 19,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.320272298274
+      },
+      {
+        "unit_key": "L020",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.5523148148148147,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.5523148148148147
+            ],
+            [
+              11.315064816509548,
+              2.6158333333333337
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 20,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.2815482594008
+      },
+      {
+        "unit_key": "L021",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.584074074074074,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.584074074074074
+            ],
+            [
+              11.315064816509548,
+              2.6475925925925927
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 21,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.2423396521058
+      },
+      {
+        "unit_key": "L022",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.6158333333333337,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.6158333333333337
+            ],
+            [
+              11.315064816509548,
+              2.6793518518518518
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 22,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.2026464877254
+      },
+      {
+        "unit_key": "L023",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.6475925925925927,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.6475925925925927
+            ],
+            [
+              11.315064816509548,
+              2.7111111111111112
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 23,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.1624687777437
+      },
+      {
+        "unit_key": "L024",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.6793518518518518,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.6793518518518518
+            ],
+            [
+              11.315064816509548,
+              2.7428703703703703
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 24,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.1218065337684
+      },
+      {
+        "unit_key": "L025",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.7111111111111112,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.7111111111111112
+            ],
+            [
+              11.315064816509548,
+              1.9171296296296296
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 25,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.0806597675653
+      },
+      {
+        "unit_key": "L026",
+        "role": "L",
+        "deployment": [
+          11.314615289273247,
+          2.7428703703703703,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.7428703703703703
+            ],
+            [
+              11.315064816509548,
+              1.948888888888889
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 26,
+          "search_keeper": true,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1600.039028491034
+      },
+      {
+        "unit_key": "L027",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          1.9171296296296296,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.9171296296296296
+            ],
+            [
+              11.73941924985046,
+              1.9806481481481482
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 0,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1100.0332695490408
+      },
+      {
+        "unit_key": "L028",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          1.948888888888889,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.948888888888889
+            ],
+            [
+              11.73941924985046,
+              2.0124074074074074
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 1,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1100.0130683222271
+      },
+      {
+        "unit_key": "L029",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          1.9806481481481482,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.9806481481481482
+            ],
+            [
+              11.73941924985046,
+              2.044166666666667
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 2,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.9925353117403
+      },
+      {
+        "unit_key": "L030",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.0124074074074074,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.0124074074074074
+            ],
+            [
+              11.73941924985046,
+              2.075925925925926
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 3,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.9716705235217
+      },
+      {
+        "unit_key": "L031",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.044166666666667,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.044166666666667
+            ],
+            [
+              11.73941924985046,
+              2.1076851851851854
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 4,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.9504739636225
+      },
+      {
+        "unit_key": "L032",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.075925925925926,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.075925925925926
+            ],
+            [
+              11.73941924985046,
+              2.1394444444444445
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 5,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.9289456381764
+      },
+      {
+        "unit_key": "L033",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.1076851851851854,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.1076851851851854
+            ],
+            [
+              11.73941924985046,
+              2.171203703703704
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 6,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.90708555341
+      },
+      {
+        "unit_key": "L034",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.1394444444444445,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.1394444444444445
+            ],
+            [
+              11.73941924985046,
+              2.202962962962963
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 7,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.8848937156606
+      },
+      {
+        "unit_key": "L035",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.171203703703704,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.171203703703704
+            ],
+            [
+              11.73941924985046,
+              2.2347222222222225
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 8,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.8623701313538
+      },
+      {
+        "unit_key": "L036",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.202962962962963,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.202962962962963
+            ],
+            [
+              11.73941924985046,
+              2.2664814814814815
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 9,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.8395148070097
+      },
+      {
+        "unit_key": "L037",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.2347222222222225,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.2347222222222225
+            ],
+            [
+              11.73941924985046,
+              2.298240740740741
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 10,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.8163277492451
+      },
+      {
+        "unit_key": "L038",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.2664814814814815,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.2664814814814815
+            ],
+            [
+              11.73941924985046,
+              2.33
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 11,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.7928089647767
+      },
+      {
+        "unit_key": "L039",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.298240740740741,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.298240740740741
+            ],
+            [
+              11.73941924985046,
+              2.3617592592592596
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 12,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.7689584604166
+      },
+      {
+        "unit_key": "L040",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.33,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.33
+            ],
+            [
+              11.73941924985046,
+              2.3935185185185186
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 13,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.7447762430631
+      },
+      {
+        "unit_key": "L041",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.3617592592592596,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.3617592592592596
+            ],
+            [
+              11.73941924985046,
+              2.4252777777777776
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 14,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.7202623197293
+      },
+      {
+        "unit_key": "L042",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.3935185185185186,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.3935185185185186
+            ],
+            [
+              11.73941924985046,
+              2.457037037037037
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 15,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.6954166975086
+      },
+      {
+        "unit_key": "L043",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.4252777777777776,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.4252777777777776
+            ],
+            [
+              11.73941924985046,
+              2.4887962962962966
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 16,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.6702393835917
+      },
+      {
+        "unit_key": "L044",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.457037037037037,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.457037037037037
+            ],
+            [
+              11.73941924985046,
+              2.5205555555555557
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 17,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.6447303852733
+      },
+      {
+        "unit_key": "L045",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.4887962962962966,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.4887962962962966
+            ],
+            [
+              11.73941924985046,
+              2.5523148148148147
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 18,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.6188897099428
+      },
+      {
+        "unit_key": "L046",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.5205555555555557,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.5205555555555557
+            ],
+            [
+              11.73941924985046,
+              2.584074074074074
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 19,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.5927173650794
+      },
+      {
+        "unit_key": "L047",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.5523148148148147,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.5523148148148147
+            ],
+            [
+              11.73941924985046,
+              2.6158333333333337
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 20,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.5662133582603
+      },
+      {
+        "unit_key": "L048",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.584074074074074,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.584074074074074
+            ],
+            [
+              11.73941924985046,
+              2.6475925925925927
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 21,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.5393776971634
+      },
+      {
+        "unit_key": "L049",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.6158333333333337,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.6158333333333337
+            ],
+            [
+              11.73941924985046,
+              2.6793518518518518
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 22,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.5122103895535
+      },
+      {
+        "unit_key": "L050",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.6475925925925927,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.6475925925925927
+            ],
+            [
+              11.73941924985046,
+              2.7111111111111112
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 23,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.4847114433117
+      },
+      {
+        "unit_key": "L051",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.6793518518518518,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.6793518518518518
+            ],
+            [
+              11.73941924985046,
+              2.7428703703703703
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 24,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.4568808663878
+      },
+      {
+        "unit_key": "L052",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.7111111111111112,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.7111111111111112
+            ],
+            [
+              11.73941924985046,
+              1.9171296296296296
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 25,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.428718666848
+      },
+      {
+        "unit_key": "L053",
+        "role": "L",
+        "deployment": [
+          11.73941924985046,
+          2.7428703703703703,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.7428703703703703
+            ],
+            [
+              11.73941924985046,
+              1.948888888888889
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 26,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1099.400224852847
+      },
+      {
+        "unit_key": "L054",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          1.9171296296296296,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.9171296296296296
+            ],
+            [
+              11.723236269343657,
+              1.9806481481481482
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 0,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1119.1141973972863
+      },
+      {
+        "unit_key": "L055",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          1.948888888888889,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.948888888888889
+            ],
+            [
+              11.723236269343657,
+              2.0124074074074074
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 1,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1119.0936412993597
+      },
+      {
+        "unit_key": "L056",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          1.9806481481481482,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.9806481481481482
+            ],
+            [
+              11.723236269343657,
+              2.044166666666667
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 2,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1119.0727475893743
+      },
+      {
+        "unit_key": "L057",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.0124074074074074,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.0124074074074074
+            ],
+            [
+              11.723236269343657,
+              2.075925925925926
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 3,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1119.0515162733675
+      },
+      {
+        "unit_key": "L058",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.044166666666667,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.044166666666667
+            ],
+            [
+              11.723236269343657,
+              2.1076851851851854
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 4,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1119.0299473574955
+      },
+      {
+        "unit_key": "L059",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.075925925925926,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.075925925925926
+            ],
+            [
+              11.723236269343657,
+              2.1394444444444445
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 5,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1119.0080408479973
+      },
+      {
+        "unit_key": "L060",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.1076851851851854,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.1076851851851854
+            ],
+            [
+              11.723236269343657,
+              2.171203703703704
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 6,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.9857967512194
+      },
+      {
+        "unit_key": "L061",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.1394444444444445,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.1394444444444445
+            ],
+            [
+              11.723236269343657,
+              2.202962962962963
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 7,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.9632150736008
+      },
+      {
+        "unit_key": "L062",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.171203703703704,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.171203703703704
+            ],
+            [
+              11.723236269343657,
+              2.2347222222222225
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 8,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.940295821683
+      },
+      {
+        "unit_key": "L063",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.202962962962963,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.202962962962963
+            ],
+            [
+              11.723236269343657,
+              2.2664814814814815
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 9,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.917039002095
+      },
+      {
+        "unit_key": "L064",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.2347222222222225,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.2347222222222225
+            ],
+            [
+              11.723236269343657,
+              2.298240740740741
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 10,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.893444621574
+      },
+      {
+        "unit_key": "L065",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.2664814814814815,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.2664814814814815
+            ],
+            [
+              11.723236269343657,
+              2.33
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 11,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.8695126869509
+      },
+      {
+        "unit_key": "L066",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.298240740740741,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.298240740740741
+            ],
+            [
+              11.723236269343657,
+              2.3617592592592596
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 12,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.8452432051577
+      },
+      {
+        "unit_key": "L067",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.33,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.33
+            ],
+            [
+              11.723236269343657,
+              2.3935185185185186
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 13,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.8206361832165
+      },
+      {
+        "unit_key": "L068",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.3617592592592596,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.3617592592592596
+            ],
+            [
+              11.723236269343657,
+              2.4252777777777776
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 14,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.7956916282603
+      },
+      {
+        "unit_key": "L069",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.3935185185185186,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.3935185185185186
+            ],
+            [
+              11.723236269343657,
+              2.457037037037037
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 15,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.7704095475067
+      },
+      {
+        "unit_key": "L070",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.4252777777777776,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.4252777777777776
+            ],
+            [
+              11.723236269343657,
+              2.4887962962962966
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 16,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.7447899482684
+      },
+      {
+        "unit_key": "L071",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.457037037037037,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.457037037037037
+            ],
+            [
+              11.723236269343657,
+              2.5205555555555557
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 17,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.7188328379732
+      },
+      {
+        "unit_key": "L072",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.4887962962962966,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.4887962962962966
+            ],
+            [
+              11.723236269343657,
+              2.5523148148148147
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 18,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.6925382241382
+      },
+      {
+        "unit_key": "L073",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.5205555555555557,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.5205555555555557
+            ],
+            [
+              11.723236269343657,
+              2.584074074074074
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 19,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.6659061143714
+      },
+      {
+        "unit_key": "L074",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.5523148148148147,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.5523148148148147
+            ],
+            [
+              11.723236269343657,
+              2.6158333333333337
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 20,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.6389365163836
+      },
+      {
+        "unit_key": "L075",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.584074074074074,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.584074074074074
+            ],
+            [
+              11.723236269343657,
+              2.6475925925925927
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 21,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.6116294379892
+      },
+      {
+        "unit_key": "L076",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.6158333333333337,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.6158333333333337
+            ],
+            [
+              11.723236269343657,
+              2.6793518518518518
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 22,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.5839848870864
+      },
+      {
+        "unit_key": "L077",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.6475925925925927,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.6475925925925927
+            ],
+            [
+              11.723236269343657,
+              2.7111111111111112
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 23,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.556002871691
+      },
+      {
+        "unit_key": "L078",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.6793518518518518,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.6793518518518518
+            ],
+            [
+              11.723236269343657,
+              2.7428703703703703
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 24,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.527683399895
+      },
+      {
+        "unit_key": "L079",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.7111111111111112,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.7111111111111112
+            ],
+            [
+              11.723236269343657,
+              1.9171296296296296
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 25,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.4990264799062
+      },
+      {
+        "unit_key": "L080",
+        "role": "L",
+        "deployment": [
+          11.723236269343657,
+          2.7428703703703703,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.7428703703703703
+            ],
+            [
+              11.723236269343657,
+              1.948888888888889
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 26,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1118.4700321200214
+      },
+      {
+        "unit_key": "L081",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          1.9171296296296296,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.9171296296296296
+            ],
+            [
+              11.707053288836853,
+              1.9806481481481482
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 0,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1138.1953748081562
+      },
+      {
+        "unit_key": "L082",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          1.948888888888889,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.948888888888889
+            ],
+            [
+              11.707053288836853,
+              2.0124074074074074
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 1,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1138.1744638445684
+      },
+      {
+        "unit_key": "L083",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          1.9806481481481482,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.9806481481481482
+            ],
+            [
+              11.707053288836853,
+              2.044166666666667
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 2,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1138.1532094406148
+      },
+      {
+        "unit_key": "L084",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.0124074074074074,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.0124074074074074
+            ],
+            [
+              11.707053288836853,
+              2.075925925925926
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 3,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1138.1316116024452
+      },
+      {
+        "unit_key": "L085",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.044166666666667,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.044166666666667
+            ],
+            [
+              11.707053288836853,
+              2.1076851851851854
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 4,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1138.109670336316
+      },
+      {
+        "unit_key": "L086",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.075925925925926,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.075925925925926
+            ],
+            [
+              11.707053288836853,
+              2.1394444444444445
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 5,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1138.0873856485764
+      },
+      {
+        "unit_key": "L087",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.1076851851851854,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.1076851851851854
+            ],
+            [
+              11.707053288836853,
+              2.171203703703704
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 6,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1138.0647575456753
+      },
+      {
+        "unit_key": "L088",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.1394444444444445,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.1394444444444445
+            ],
+            [
+              11.707053288836853,
+              2.202962962962963
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 7,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1138.041786034167
+      },
+      {
+        "unit_key": "L089",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.171203703703704,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.171203703703704
+            ],
+            [
+              11.707053288836853,
+              2.2347222222222225
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 8,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1138.018471120712
+      },
+      {
+        "unit_key": "L090",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.202962962962963,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.202962962962963
+            ],
+            [
+              11.707053288836853,
+              2.2664814814814815
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 9,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.9948128120402
+      },
+      {
+        "unit_key": "L091",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.2347222222222225,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.2347222222222225
+            ],
+            [
+              11.707053288836853,
+              2.298240740740741
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 10,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.9708111150153
+      },
+      {
+        "unit_key": "L092",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.2664814814814815,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.2664814814814815
+            ],
+            [
+              11.707053288836853,
+              2.33
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 11,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.9464660365827
+      },
+      {
+        "unit_key": "L093",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.298240740740741,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.298240740740741
+            ],
+            [
+              11.707053288836853,
+              2.3617592592592596
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 12,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.921777583787
+      },
+      {
+        "unit_key": "L094",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.33,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.33
+            ],
+            [
+              11.707053288836853,
+              2.3935185185185186
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 13,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.896745763779
+      },
+      {
+        "unit_key": "L095",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.3617592592592596,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.3617592592592596
+            ],
+            [
+              11.707053288836853,
+              2.4252777777777776
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 14,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.8713705838122
+      },
+      {
+        "unit_key": "L096",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.3935185185185186,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.3935185185185186
+            ],
+            [
+              11.707053288836853,
+              2.457037037037037
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 15,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.845652051225
+      },
+      {
+        "unit_key": "L097",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.4252777777777776,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.4252777777777776
+            ],
+            [
+              11.707053288836853,
+              2.4887962962962966
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 16,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.8195901734593
+      },
+      {
+        "unit_key": "L098",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.457037037037037,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.457037037037037
+            ],
+            [
+              11.707053288836853,
+              2.5205555555555557
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 17,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.7931849580682
+      },
+      {
+        "unit_key": "L099",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.4887962962962966,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.4887962962962966
+            ],
+            [
+              11.707053288836853,
+              2.5523148148148147
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 18,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.7664364126992
+      },
+      {
+        "unit_key": "L100",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.5205555555555557,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.5205555555555557
+            ],
+            [
+              11.707053288836853,
+              2.584074074074074
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 19,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.7393445450898
+      },
+      {
+        "unit_key": "L101",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.5523148148148147,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.5523148148148147
+            ],
+            [
+              11.707053288836853,
+              2.6158333333333337
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 20,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.7119093630822
+      },
+      {
+        "unit_key": "L102",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.584074074074074,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.584074074074074
+            ],
+            [
+              11.707053288836853,
+              2.6475925925925927
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 21,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.6841308746273
+      },
+      {
+        "unit_key": "L103",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.6158333333333337,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.6158333333333337
+            ],
+            [
+              11.707053288836853,
+              2.6793518518518518
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 22,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.6560090877592
+      },
+      {
+        "unit_key": "L104",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.6475925925925927,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.6475925925925927
+            ],
+            [
+              11.707053288836853,
+              2.7111111111111112
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 23,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.6275440106301
+      },
+      {
+        "unit_key": "L105",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.6793518518518518,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.6793518518518518
+            ],
+            [
+              11.707053288836853,
+              2.7428703703703703
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 24,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.5987356514709
+      },
+      {
+        "unit_key": "L106",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.7111111111111112,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.7111111111111112
+            ],
+            [
+              11.707053288836853,
+              1.9171296296296296
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 25,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.5695840186302
+      },
+      {
+        "unit_key": "L107",
+        "role": "L",
+        "deployment": [
+          11.707053288836853,
+          2.7428703703703703,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.7428703703703703
+            ],
+            [
+              11.707053288836853,
+              1.948888888888889
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 26,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1137.5400891205504
+      },
+      {
+        "unit_key": "L108",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          1.9171296296296296,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.9171296296296296
+            ],
+            [
+              11.69087030833005,
+              1.9806481481481482
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 0,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1157.2767878237696
+      },
+      {
+        "unit_key": "L109",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          1.948888888888889,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.948888888888889
+            ],
+            [
+              11.69087030833005,
+              2.0124074074074074
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 1,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1157.2555219997191
+      },
+      {
+        "unit_key": "L110",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          1.9806481481481482,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              1.9806481481481482
+            ],
+            [
+              11.69087030833005,
+              2.044166666666667
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 2,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1157.2339069070865
+      },
+      {
+        "unit_key": "L111",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.0124074074074074,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.0124074074074074
+            ],
+            [
+              11.69087030833005,
+              2.075925925925926
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 3,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1157.211942552124
+      },
+      {
+        "unit_key": "L112",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.044166666666667,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.044166666666667
+            ],
+            [
+              11.69087030833005,
+              2.1076851851851854
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 4,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1157.1896289411936
+      },
+      {
+        "unit_key": "L113",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.075925925925926,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.075925925925926
+            ],
+            [
+              11.69087030833005,
+              2.1394444444444445
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 5,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1157.166966080754
+      },
+      {
+        "unit_key": "L114",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.1076851851851854,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.1076851851851854
+            ],
+            [
+              11.69087030833005,
+              2.171203703703704
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 6,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1157.1439539773598
+      },
+      {
+        "unit_key": "L115",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.1394444444444445,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.1394444444444445
+            ],
+            [
+              11.69087030833005,
+              2.202962962962963
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 7,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1157.120592637685
+      },
+      {
+        "unit_key": "L116",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.171203703703704,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.171203703703704
+            ],
+            [
+              11.69087030833005,
+              2.2347222222222225
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 8,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1157.0968820684873
+      },
+      {
+        "unit_key": "L117",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.202962962962963,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.202962962962963
+            ],
+            [
+              11.69087030833005,
+              2.2664814814814815
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 9,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1157.0728222766238
+      },
+      {
+        "unit_key": "L118",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.2347222222222225,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.2347222222222225
+            ],
+            [
+              11.69087030833005,
+              2.298240740740741
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 10,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1157.0484132690653
+      },
+      {
+        "unit_key": "L119",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.2664814814814815,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.2664814814814815
+            ],
+            [
+              11.69087030833005,
+              2.33
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 11,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1157.0236550528753
+      },
+      {
+        "unit_key": "L120",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.298240740740741,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.298240740740741
+            ],
+            [
+              11.69087030833005,
+              2.3617592592592596
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 12,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1156.9985476352263
+      },
+      {
+        "unit_key": "L121",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.33,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.33
+            ],
+            [
+              11.69087030833005,
+              2.3935185185185186
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 13,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1156.9730910233827
+      },
+      {
+        "unit_key": "L122",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.3617592592592596,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.3617592592592596
+            ],
+            [
+              11.69087030833005,
+              2.4252777777777776
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 14,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1156.9472852247138
+      },
+      {
+        "unit_key": "L123",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.3935185185185186,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.3935185185185186
+            ],
+            [
+              11.69087030833005,
+              2.457037037037037
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 15,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1156.921130246693
+      },
+      {
+        "unit_key": "L124",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.4252777777777776,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.4252777777777776
+            ],
+            [
+              11.69087030833005,
+              2.4887962962962966
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 16,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1156.894626096889
+      },
+      {
+        "unit_key": "L125",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.457037037037037,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.457037037037037
+            ],
+            [
+              11.69087030833005,
+              2.5205555555555557
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 17,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1156.8677727829709
+      },
+      {
+        "unit_key": "L126",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.4887962962962966,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.4887962962962966
+            ],
+            [
+              11.69087030833005,
+              2.5523148148148147
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 18,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1156.8405703127232
+      },
+      {
+        "unit_key": "L127",
+        "role": "L",
+        "deployment": [
+          11.69087030833005,
+          2.5205555555555557,
+          3000.0
+        ],
+        "task": {
+          "kind": "search",
+          "waypoints": [
+            [
+              12.661403782109598,
+              2.5205555555555557
+            ],
+            [
+              11.69087030833005,
+              2.584074074074074
+            ]
+          ],
+          "waypoint_index": 0,
+          "binding": "search",
+          "lane": 19,
+          "search_keeper": false,
+          "role": "L"
+        },
+        "binding": "search",
+        "target_eta_s": 1156.8130186940173
+      }
+    ],
+    "public_targets": [
+      {
+        "ref": "T001",
+        "type": 9400,
+        "position": [
+          12.111874640010901,
+          2.7351421387442687,
+          0
+        ],
+        "initial_health": 24.0,
+        "nearest_h_eta_s": 219.4400167940562,
+        "farthest_h_eta_s": 691.6518593166224,
+        "nearest_m_eta_s": 357.73336132342695,
+        "corridor_density": 2,
+        "scheduled_h_eta_s": 400.0,
+        "window_feasible": true,
+        "allocation": {
+          "H": 3,
+          "M": 2
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 56,
+          "ordinary_angle_floor_damage": 33.6,
+          "window_angle_floor_damage": 64.8,
+          "one_H_lost_window_floor_damage": 44.8,
+          "one_M_lost_window_floor_damage": 62.4,
+          "h_in_window": 3,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            396.00000037962246,
+            412.4999995007135
+          ],
+          "m_last_h_gap_s": 8.499999202028278,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T002",
+        "type": 9400,
+        "position": [
+          12.282366479834144,
+          2.312428749713457,
+          0
+        ],
+        "initial_health": 24.0,
+        "nearest_h_eta_s": 319.8380535830997,
+        "farthest_h_eta_s": 641.5498055327967,
+        "nearest_m_eta_s": 525.0634226384994,
+        "corridor_density": 5,
+        "scheduled_h_eta_s": 400.0,
+        "window_feasible": true,
+        "allocation": {
+          "H": 3,
+          "M": 2
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 56,
+          "ordinary_angle_floor_damage": 33.6,
+          "window_angle_floor_damage": 64.8,
+          "one_H_lost_window_floor_damage": 44.8,
+          "one_M_lost_window_floor_damage": 62.4,
+          "h_in_window": 3,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            395.99999845618055,
+            525.3473829980841
+          ],
+          "m_last_h_gap_s": 121.34738427596591,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T003",
+        "type": 9400,
+        "position": [
+          12.393877723643193,
+          1.9729716276406135,
+          0
+        ],
+        "initial_health": 24.0,
+        "nearest_h_eta_s": 385.6001234600565,
+        "farthest_h_eta_s": 799.2203589718943,
+        "nearest_m_eta_s": 634.6668724334277,
+        "corridor_density": 1,
+        "scheduled_h_eta_s": 400.0,
+        "window_feasible": true,
+        "allocation": {
+          "H": 3,
+          "M": 2
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 56,
+          "ordinary_angle_floor_damage": 33.6,
+          "window_angle_floor_damage": 64.8,
+          "one_H_lost_window_floor_damage": 44.8,
+          "one_M_lost_window_floor_damage": 62.4,
+          "h_in_window": 3,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            396.0000008125758,
+            634.8150769532168
+          ],
+          "m_last_h_gap_s": 230.81507720347878,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T004",
+        "type": 9400,
+        "position": [
+          12.409182955239503,
+          2.04323089712632,
+          0
+        ],
+        "initial_health": 24.0,
+        "nearest_h_eta_s": 394.6024733899446,
+        "farthest_h_eta_s": 783.3970575303929,
+        "nearest_m_eta_s": 649.670788983241,
+        "corridor_density": 2,
+        "scheduled_h_eta_s": 400.0,
+        "window_feasible": true,
+        "allocation": {
+          "H": 2,
+          "M": 3
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 44,
+          "ordinary_angle_floor_damage": 26.4,
+          "window_angle_floor_damage": 47.2,
+          "one_H_lost_window_floor_damage": 27.200000000000003,
+          "one_M_lost_window_floor_damage": 44.800000000000004,
+          "h_in_window": 2,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            398.0000000008751,
+            650.3167685314213
+          ],
+          "m_last_h_gap_s": 248.31676856285299,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T005",
+        "type": 9400,
+        "position": [
+          12.542580339441347,
+          2.2224762623834655,
+          0
+        ],
+        "initial_health": 24.0,
+        "nearest_h_eta_s": 473.1636064301264,
+        "farthest_h_eta_s": 803.1268464862751,
+        "nearest_m_eta_s": 780.6060107168773,
+        "corridor_density": 2,
+        "scheduled_h_eta_s": 473.1636064301264,
+        "window_feasible": true,
+        "allocation": {
+          "H": 2,
+          "M": 3
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 44,
+          "ordinary_angle_floor_damage": 26.4,
+          "window_angle_floor_damage": 47.2,
+          "one_H_lost_window_floor_damage": 27.200000000000003,
+          "one_M_lost_window_floor_damage": 44.800000000000004,
+          "h_in_window": 2,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            473.1635964441299,
+            781.7396558555831
+          ],
+          "m_last_h_gap_s": 306.576049507448,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T006",
+        "type": 9400,
+        "position": [
+          12.54963283944135,
+          2.426804987616533,
+          0
+        ],
+        "initial_health": 24.0,
+        "nearest_h_eta_s": 477.2530235120215,
+        "farthest_h_eta_s": 804.6338559514359,
+        "nearest_m_eta_s": 787.4217058533692,
+        "corridor_density": 1,
+        "scheduled_h_eta_s": 477.2530235120215,
+        "window_feasible": true,
+        "allocation": {
+          "H": 2,
+          "M": 3
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 44,
+          "ordinary_angle_floor_damage": 26.4,
+          "window_angle_floor_damage": 47.2,
+          "one_H_lost_window_floor_damage": 27.200000000000003,
+          "one_M_lost_window_floor_damage": 44.800000000000004,
+          "h_in_window": 2,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            477.2910533292427,
+            788.0804046562847
+          ],
+          "m_last_h_gap_s": 308.8273811789886,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T007",
+        "type": 9600,
+        "position": [
+          12.031494455239503,
+          2.6960878528736805,
+          0
+        ],
+        "initial_health": 18.0,
+        "nearest_h_eta_s": 172.24458949567327,
+        "farthest_h_eta_s": 642.5450786795564,
+        "nearest_m_eta_s": 279.07431582612213,
+        "corridor_density": 2,
+        "scheduled_h_eta_s": 400.0,
+        "window_feasible": true,
+        "allocation": {
+          "H": 1,
+          "M": 2
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 18,
+          "ordinary_angle_floor_damage": 18,
+          "window_angle_floor_damage": 26,
+          "one_H_lost_window_floor_damage": 6,
+          "one_M_lost_window_floor_damage": 23,
+          "h_in_window": 1,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            399.9999995984171,
+            412.49999975084233
+          ],
+          "m_last_h_gap_s": 12.50000015242523,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T008",
+        "type": 9600,
+        "position": [
+          12.084753237704325,
+          2.0683563652025065,
+          0
+        ],
+        "initial_health": 18.0,
+        "nearest_h_eta_s": 203.5961759236379,
+        "farthest_h_eta_s": 621.8399487857004,
+        "nearest_m_eta_s": 331.32695987272984,
+        "corridor_density": 5,
+        "scheduled_h_eta_s": 400.0,
+        "window_feasible": true,
+        "allocation": {
+          "H": 1,
+          "M": 2
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 18,
+          "ordinary_angle_floor_damage": 18,
+          "window_angle_floor_damage": 26,
+          "one_H_lost_window_floor_damage": 6,
+          "one_M_lost_window_floor_damage": 23,
+          "h_in_window": 1,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            399.99999856740794,
+            412.4999998339526
+          ],
+          "m_last_h_gap_s": 12.500001266544643,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T009",
+        "type": 9600,
+        "position": [
+          12.085903839441347,
+          2.0231075123834654,
+          0
+        ],
+        "initial_health": 18.0,
+        "nearest_h_eta_s": 204.2777592365048,
+        "farthest_h_eta_s": 640.2528877189683,
+        "nearest_m_eta_s": 332.46293206084135,
+        "corridor_density": 3,
+        "scheduled_h_eta_s": 400.0,
+        "window_feasible": true,
+        "allocation": {
+          "H": 1,
+          "M": 2
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 18,
+          "ordinary_angle_floor_damage": 18,
+          "window_angle_floor_damage": 26,
+          "one_H_lost_window_floor_damage": 6,
+          "one_M_lost_window_floor_damage": 23,
+          "h_in_window": 1,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            400.0000000557818,
+            412.49999904009013
+          ],
+          "m_last_h_gap_s": 12.49999898430832,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T010",
+        "type": 9600,
+        "position": [
+          12.098088975346375,
+          1.9705123211411062,
+          0
+        ],
+        "initial_health": 18.0,
+        "nearest_h_eta_s": 211.44668885619498,
+        "farthest_h_eta_s": 666.8747334680993,
+        "nearest_m_eta_s": 344.4111480936583,
+        "corridor_density": 3,
+        "scheduled_h_eta_s": 400.0,
+        "window_feasible": true,
+        "allocation": {
+          "H": 1,
+          "M": 2
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 18,
+          "ordinary_angle_floor_damage": 18,
+          "window_angle_floor_damage": 26,
+          "one_H_lost_window_floor_damage": 6,
+          "one_M_lost_window_floor_damage": 23,
+          "h_in_window": 1,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            399.9999997550893,
+            416.22826187729464
+          ],
+          "m_last_h_gap_s": 16.228262122205365,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T011",
+        "type": 9600,
+        "position": [
+          12.114924223643193,
+          2.616284622359387,
+          0
+        ],
+        "initial_health": 18.0,
+        "nearest_h_eta_s": 221.25241962754947,
+        "farthest_h_eta_s": 644.7630883608218,
+        "nearest_m_eta_s": 360.7540327125824,
+        "corridor_density": 3,
+        "scheduled_h_eta_s": 400.0,
+        "window_feasible": true,
+        "allocation": {
+          "H": 1,
+          "M": 2
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 18,
+          "ordinary_angle_floor_damage": 18,
+          "window_angle_floor_damage": 26,
+          "one_H_lost_window_floor_damage": 6,
+          "one_M_lost_window_floor_damage": 23,
+          "h_in_window": 1,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            400.0000007030263,
+            412.4999981423029
+          ],
+          "m_last_h_gap_s": 12.499997439276626,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T012",
+        "type": 9600,
+        "position": [
+          12.212886061835814,
+          2.2865979791120274,
+          0
+        ],
+        "initial_health": 18.0,
+        "nearest_h_eta_s": 278.93682496406245,
+        "farthest_h_eta_s": 611.3970076697965,
+        "nearest_m_eta_s": 456.8947082734374,
+        "corridor_density": 5,
+        "scheduled_h_eta_s": 400.0,
+        "window_feasible": true,
+        "allocation": {
+          "H": 1,
+          "M": 2
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 18,
+          "ordinary_angle_floor_damage": 18,
+          "window_angle_floor_damage": 26,
+          "one_H_lost_window_floor_damage": 6,
+          "one_M_lost_window_floor_damage": 23,
+          "h_in_window": 1,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            399.99999963856396,
+            457.3667000710859
+          ],
+          "m_last_h_gap_s": 57.36670043252195,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T013",
+        "type": 9600,
+        "position": [
+          12.21614558459827,
+          2.443067021962401,
+          0
+        ],
+        "initial_health": 18.0,
+        "nearest_h_eta_s": 280.8254373017092,
+        "farthest_h_eta_s": 633.0754490898395,
+        "nearest_m_eta_s": 460.04239550284865,
+        "corridor_density": 4,
+        "scheduled_h_eta_s": 400.0,
+        "window_feasible": true,
+        "allocation": {
+          "H": 1,
+          "M": 2
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 18,
+          "ordinary_angle_floor_damage": 18,
+          "window_angle_floor_damage": 26,
+          "one_H_lost_window_floor_damage": 6,
+          "one_M_lost_window_floor_damage": 23,
+          "h_in_window": 1,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            399.99999844364345,
+            463.65509043090873
+          ],
+          "m_last_h_gap_s": 63.65509198726528,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T014",
+        "type": 9600,
+        "position": [
+          12.223254858946888,
+          2.25319504784474,
+          0
+        ],
+        "initial_health": 18.0,
+        "nearest_h_eta_s": 285.04652933375473,
+        "farthest_h_eta_s": 626.0357100451599,
+        "nearest_m_eta_s": 467.07754888959124,
+        "corridor_density": 5,
+        "scheduled_h_eta_s": 400.0,
+        "window_feasible": true,
+        "allocation": {
+          "H": 1,
+          "M": 2
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 18,
+          "ordinary_angle_floor_damage": 18,
+          "window_angle_floor_damage": 26,
+          "one_H_lost_window_floor_damage": 6,
+          "one_M_lost_window_floor_damage": 23,
+          "h_in_window": 1,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            399.99999941711746,
+            481.02517834256815
+          ],
+          "m_last_h_gap_s": 81.02517892545069,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T015",
+        "type": 9600,
+        "position": [
+          12.239989733462581,
+          2.2155538444101532,
+          0
+        ],
+        "initial_health": 18.0,
+        "nearest_h_eta_s": 294.9056658624254,
+        "farthest_h_eta_s": 645.4954591136423,
+        "nearest_m_eta_s": 483.5094431040423,
+        "corridor_density": 5,
+        "scheduled_h_eta_s": 400.0,
+        "window_feasible": true,
+        "allocation": {
+          "H": 1,
+          "M": 2
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 18,
+          "ordinary_angle_floor_damage": 18,
+          "window_angle_floor_damage": 26,
+          "one_H_lost_window_floor_damage": 6,
+          "one_M_lost_window_floor_damage": 23,
+          "h_in_window": 1,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            400.0000006680757,
+            493.52578676718076
+          ],
+          "m_last_h_gap_s": 93.52578609910506,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T016",
+        "type": 9600,
+        "position": [
+          12.241021617046883,
+          2.188367045654907,
+          0
+        ],
+        "initial_health": 18.0,
+        "nearest_h_eta_s": 295.51831813103104,
+        "farthest_h_eta_s": 654.1769358070692,
+        "nearest_m_eta_s": 484.5305302183851,
+        "corridor_density": 5,
+        "scheduled_h_eta_s": 400.0,
+        "window_feasible": true,
+        "allocation": {
+          "H": 1,
+          "M": 2
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 18,
+          "ordinary_angle_floor_damage": 18,
+          "window_angle_floor_damage": 26,
+          "one_H_lost_window_floor_damage": 6,
+          "one_M_lost_window_floor_damage": 23,
+          "h_in_window": 1,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            400.0000007275791,
+            484.6036041916379
+          ],
+          "m_last_h_gap_s": 84.60360346405878,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T017",
+        "type": 9600,
+        "position": [
+          12.458822811652452,
+          2.1039862188464076,
+          0
+        ],
+        "initial_health": 18.0,
+        "nearest_h_eta_s": 423.8383611209529,
+        "farthest_h_eta_s": 789.926251683928,
+        "nearest_m_eta_s": 698.3972685349215,
+        "corridor_density": 1,
+        "scheduled_h_eta_s": 423.8383611209529,
+        "window_feasible": true,
+        "allocation": {
+          "H": 1,
+          "M": 2
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 18,
+          "ordinary_angle_floor_damage": 18,
+          "window_angle_floor_damage": 26,
+          "one_H_lost_window_floor_damage": 6,
+          "one_M_lost_window_floor_damage": 23,
+          "h_in_window": 1,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            427.6416655962456,
+            698.4661574797457
+          ],
+          "m_last_h_gap_s": 270.82449188350006,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      },
+      {
+        "ref": "T018",
+        "type": 9600,
+        "position": [
+          12.532321406565883,
+          2.354793322553515,
+          0
+        ],
+        "initial_health": 18.0,
+        "nearest_h_eta_s": 467.07611679249163,
+        "farthest_h_eta_s": 779.6364731429809,
+        "nearest_m_eta_s": 770.4601946541527,
+        "corridor_density": 1,
+        "scheduled_h_eta_s": 467.07611679249163,
+        "window_feasible": true,
+        "allocation": {
+          "H": 1,
+          "M": 0
+        },
+        "estimated": {
+          "ordinary_nominal_damage": 12,
+          "ordinary_angle_floor_damage": 12,
+          "window_angle_floor_damage": 20,
+          "one_H_lost_window_floor_damage": 0,
+          "one_M_lost_window_floor_damage": 17,
+          "h_in_window": 1,
+          "complete_intact_window_budget": true,
+          "eta_range_s": [
+            467.19659658442674,
+            467.19659658442674
+          ],
+          "m_last_h_gap_s": -467.19659658442674,
+          "eta_uncertainty_s": 45,
+          "survival_probability_is_design_hypothesis": true
+        }
+      }
+    ],
+    "satellite": {
+      "planned_trigger_s": 310,
+      "requester_unit_key": "L013",
+      "backup_unit_keys": [
+        "L012",
+        "L014",
+        "L011",
+        "L015",
+        "L010",
+        "L016",
+        "L009",
+        "L017",
+        "L008",
+        "L018",
+        "L007",
+        "L019",
+        "L006",
+        "L020",
+        "L005",
+        "L021",
+        "L004",
+        "L022",
+        "L003",
+        "L023",
+        "L024",
+        "L002",
+        "L001",
+        "L025",
+        "L026",
+        "L000",
+        "L040",
+        "L067",
+        "L094",
+        "L121",
+        "L039",
+        "L066",
+        "L093",
+        "L120",
+        "L041",
+        "L068",
+        "L095",
+        "L122",
+        "L038",
+        "L042",
+        "L065",
+        "L069",
+        "L092",
+        "L096",
+        "L119",
+        "L123",
+        "L037",
+        "L043",
+        "L064",
+        "L070",
+        "L091",
+        "L097",
+        "L118",
+        "L124",
+        "L036",
+        "L044",
+        "L063",
+        "L071",
+        "L090",
+        "L098",
+        "L117",
+        "L125",
+        "L035",
+        "L062",
+        "L089",
+        "L116",
+        "L045",
+        "L072",
+        "L099",
+        "L126",
+        "L034",
+        "L046",
+        "L061",
+        "L073",
+        "L088",
+        "L100",
+        "L115",
+        "L127",
+        "L033",
+        "L047",
+        "L060",
+        "L074",
+        "L087",
+        "L101",
+        "L114",
+        "L032",
+        "L048",
+        "L059",
+        "L075",
+        "L086",
+        "L102",
+        "L113",
+        "L031",
+        "L058",
+        "L085",
+        "L112",
+        "L049",
+        "L076",
+        "L103",
+        "L030",
+        "L050",
+        "L057",
+        "L077",
+        "L084",
+        "L104",
+        "L111",
+        "L051",
+        "L078",
+        "L105",
+        "L029",
+        "L056",
+        "L083",
+        "L110",
+        "L028",
+        "L052",
+        "L055",
+        "L079",
+        "L082",
+        "L106",
+        "L109",
+        "L053",
+        "L080",
+        "L107",
+        "L027",
+        "L054",
+        "L081",
+        "L108"
+      ],
+      "backup_slot_seconds": 3,
+      "latest_trigger_s": 355,
+      "duration_s": 180,
+      "window_guard_s": 12,
+      "adaptive_advance_seconds": 18,
+      "adaptive_h_arrival_threshold": 0.6,
+      "quota": 1
+    },
+    "runtime": {
+      "id": "A03",
+      "name": "窗口偏差容忍",
+      "mechanism": "显式提高普通伤害而非窗口伤害的组合价值，攻击窗边缘目标用M补足普通伤害",
+      "mother_bias": 1.2,
+      "sentry_bias": 1.0,
+      "h_survival": 0.85,
+      "m_survival": 0.9,
+      "window_mode": "balanced",
+      "arrival_fraction": 0.5,
+      "m_lag": 10,
+      "hidden_batch": 4,
+      "hidden_topup": 2,
+      "hidden_spread": 30,
+      "search_spacing": 3600,
+      "search_rear_fraction": 0.25,
+      "loss_mode": "fallback",
+      "refresh": 1,
+      "public_replan_interval_s": 8,
+      "public_fresh_s": 5,
+      "hidden_fresh_s": 6,
+      "hidden_confirm_grace_s": 18,
+      "hidden_lease_s": 40,
+      "proposal_retry_s": 6,
+      "search_switch_m": 8000,
+      "search_turn_loss_s": 45,
+      "l_remaining_margin_s": 90,
+      "search_keep_fraction": 0.1,
+      "public_binding_lock_distance_m": 18000,
+      "public_reassign_hysteresis": 1.25,
+      "minimum_searchers_per_group": 1,
+      "damage_credit_requires_observed_self_terminal": false
+    },
+    "search": {
+      "lane_count": 27,
+      "spacing_m": 3529.4699999999993,
+      "effective_ground_radius_at_2000m": 2236.06797749979,
+      "altitude_is_not_action_control": true,
+      "initial_altitude_m": 3000,
+      "explicit_lifetime_s": 1800,
+      "guaranteed_hidden_count": null
+    },
+    "input_scope": "public opening and later current-component reports only",
+    "actual_score": null
+  },
+  "unit_ids": {
+    "H000": 2765,
+    "H001": 2766,
+    "H002": 2767,
+    "H003": 2768,
+    "H004": 2769,
+    "H005": 2770,
+    "H006": 2771,
+    "H007": 2772,
+    "H008": 2773,
+    "H009": 2774,
+    "H010": 2775,
+    "H011": 2776,
+    "H012": 2777,
+    "H013": 2778,
+    "H014": 2779,
+    "H015": 2780,
+    "H016": 2781,
+    "H017": 2782,
+    "H018": 2783,
+    "H019": 2784,
+    "H020": 2785,
+    "H021": 2786,
+    "H022": 2787,
+    "H023": 2788,
+    "H024": 2789,
+    "H025": 2790,
+    "H026": 2791,
+    "M000": 2815,
+    "M001": 2816,
+    "M002": 2817,
+    "M003": 2818,
+    "M004": 2819,
+    "M005": 2820,
+    "M006": 2821,
+    "M007": 2822,
+    "M008": 2823,
+    "M009": 2824,
+    "M010": 2825,
+    "M011": 2826,
+    "M012": 2827,
+    "M013": 2828,
+    "M014": 2829,
+    "M015": 2830,
+    "M016": 2831,
+    "M017": 2832,
+    "M018": 2833,
+    "M019": 2834,
+    "M020": 2835,
+    "M021": 2836,
+    "M022": 2837,
+    "M023": 2838,
+    "M024": 2839,
+    "M025": 2840,
+    "M026": 2841,
+    "M027": 2842,
+    "M028": 2843,
+    "M029": 2844,
+    "M030": 2845,
+    "M031": 2846,
+    "M032": 2847,
+    "M033": 2848,
+    "M034": 2849,
+    "M035": 2850,
+    "M036": 2851,
+    "L000": 2885,
+    "L001": 2886,
+    "L002": 2887,
+    "L003": 2888,
+    "L004": 2889,
+    "L005": 2890,
+    "L006": 2891,
+    "L007": 2892,
+    "L008": 2893,
+    "L009": 2894,
+    "L010": 2895,
+    "L011": 2896,
+    "L012": 2897,
+    "L013": 2898,
+    "L014": 2899,
+    "L015": 2900,
+    "L016": 2901,
+    "L017": 2902,
+    "L018": 2903,
+    "L019": 2904,
+    "L020": 2905,
+    "L021": 2906,
+    "L022": 2907,
+    "L023": 2908,
+    "L024": 2909,
+    "L025": 2910,
+    "L026": 2911,
+    "L027": 2912,
+    "L028": 2913,
+    "L029": 2914,
+    "L030": 2915,
+    "L031": 2916,
+    "L032": 2917,
+    "L033": 2918,
+    "L034": 2919,
+    "L035": 2920,
+    "L036": 2921,
+    "L037": 2922,
+    "L038": 2923,
+    "L039": 2924,
+    "L040": 2925,
+    "L041": 2926,
+    "L042": 2927,
+    "L043": 2928,
+    "L044": 2929,
+    "L045": 2930,
+    "L046": 2931,
+    "L047": 2932,
+    "L048": 2933,
+    "L049": 2934,
+    "L050": 2935,
+    "L051": 2936,
+    "L052": 2937,
+    "L053": 2938,
+    "L054": 2939,
+    "L055": 2940,
+    "L056": 2941,
+    "L057": 2942,
+    "L058": 2943,
+    "L059": 2944,
+    "L060": 2945,
+    "L061": 2946,
+    "L062": 2947,
+    "L063": 2948,
+    "L064": 2949,
+    "L065": 2950,
+    "L066": 2951,
+    "L067": 2952,
+    "L068": 2953,
+    "L069": 2954,
+    "L070": 2955,
+    "L071": 2956,
+    "L072": 2957,
+    "L073": 2958,
+    "L074": 2959,
+    "L075": 2960,
+    "L076": 2961,
+    "L077": 2962,
+    "L078": 2963,
+    "L079": 2964,
+    "L080": 2965,
+    "L081": 2966,
+    "L082": 2967,
+    "L083": 2968,
+    "L084": 2969,
+    "L085": 2970,
+    "L086": 2971,
+    "L087": 2972,
+    "L088": 2973,
+    "L089": 2974,
+    "L090": 2975,
+    "L091": 2976,
+    "L092": 2977,
+    "L093": 2978,
+    "L094": 2979,
+    "L095": 2980,
+    "L096": 2981,
+    "L097": 2982,
+    "L098": 2983,
+    "L099": 2984,
+    "L100": 2985,
+    "L101": 2986,
+    "L102": 2987,
+    "L103": 2988,
+    "L104": 2989,
+    "L105": 2990,
+    "L106": 2991,
+    "L107": 2992,
+    "L108": 2993,
+    "L109": 2994,
+    "L110": 2995,
+    "L111": 2996,
+    "L112": 2997,
+    "L113": 2998,
+    "L114": 2999,
+    "L115": 3000,
+    "L116": 3001,
+    "L117": 3002,
+    "L118": 3003,
+    "L119": 3004,
+    "L120": 3005,
+    "L121": 3006,
+    "L122": 3007,
+    "L123": 3008,
+    "L124": 3009,
+    "L125": 3010,
+    "L126": 3011,
+    "L127": 3012
+  },
+  "target_ids": {
+    "T001": 3301,
+    "T002": 3302,
+    "T003": 2730,
+    "T004": 2729,
+    "T005": 301,
+    "T006": 52,
+    "T007": 106,
+    "T008": 2745,
+    "T009": 2747,
+    "T010": 2749,
+    "T011": 310,
+    "T012": 2731,
+    "T013": 312,
+    "T014": 2733,
+    "T015": 2737,
+    "T016": 2743,
+    "T017": 3299,
+    "T018": 3297
+  },
+  "deployment_rows": [
+    [
+      0,
+      2765,
+      11.461407978768444,
+      2.75875,
+      3000.0
+    ],
+    [
+      0,
+      2766,
+      11.454611839630198,
+      2.75875,
+      3000.0
+    ],
+    [
+      0,
+      2767,
+      11.447815901446605,
+      2.75875,
+      3000.0
+    ],
+    [
+      0,
+      2768,
+      11.760996557192865,
+      1.920925294253975,
+      3000.0
+    ],
+    [
+      0,
+      2769,
+      11.760996557192865,
+      1.9096137309633194,
+      3000.0
+    ],
+    [
+      0,
+      2770,
+      11.758849547588083,
+      1.90125,
+      3000.0
+    ],
+    [
+      0,
+      2771,
+      11.760996557192865,
+      2.1245218185149133,
+      3000.0
+    ],
+    [
+      0,
+      2772,
+      11.760996557192865,
+      2.1517488946579393,
+      3000.0
+    ],
+    [
+      0,
+      2773,
+      11.73362231618974,
+      1.90125,
+      3000.0
+    ],
+    [
+      0,
+      2774,
+      11.760996557192865,
+      1.9561840524710714,
+      3000.0
+    ],
+    [
+      0,
+      2775,
+      11.760996557192865,
+      1.914389771204442,
+      3000.0
+    ],
+    [
+      0,
+      2776,
+      11.760996557192865,
+      2.2228125,
+      3000.0
+    ],
+    [
+      0,
+      2777,
+      11.760996557192865,
+      2.296035978812724,
+      3000.0
+    ],
+    [
+      0,
+      2778,
+      11.760996557192865,
+      2.4371875000000003,
+      3000.0
+    ],
+    [
+      0,
+      2779,
+      11.760996557192865,
+      2.353360626120121,
+      3000.0
+    ],
+    [
+      0,
+      2780,
+      11.760996557192865,
+      2.0933009940572087,
+      3000.0
+    ],
+    [
+      0,
+      2781,
+      11.448759289783109,
+      1.90125,
+      3000.0
+    ],
+    [
+      0,
+      2782,
+      11.439843896227476,
+      1.90125,
+      3000.0
+    ],
+    [
+      0,
+      2783,
+      11.444399625385543,
+      1.90125,
+      3000.0
+    ],
+    [
+      0,
+      2784,
+      11.472714638965387,
+      2.75875,
+      3000.0
+    ],
+    [
+      0,
+      2785,
+      11.67863675457746,
+      1.90125,
+      3000.0
+    ],
+    [
+      0,
+      2786,
+      11.638294162666613,
+      2.75875,
+      3000.0
+    ],
+    [
+      0,
+      2787,
+      11.66670490434664,
+      1.90125,
+      3000.0
+    ],
+    [
+      0,
+      2788,
+      11.760996557192865,
+      2.668621525261551,
+      3000.0
+    ],
+    [
+      0,
+      2789,
+      11.760996557192865,
+      2.640318205151707,
+      3000.0
+    ],
+    [
+      0,
+      2790,
+      11.760996557192865,
+      2.0084375000000003,
+      3000.0
+    ],
+    [
+      0,
+      2791,
+      11.760996557192865,
+      2.372875,
+      3000.0
+    ],
+    [
+      0,
+      2815,
+      11.760996557192865,
+      2.53860424419865,
+      3000.0
+    ],
+    [
+      0,
+      2816,
+      11.760996557192865,
+      2.5282705873437226,
+      3000.0
+    ],
+    [
+      0,
+      2817,
+      11.760996557192865,
+      2.3085625,
+      3000.0
+    ],
+    [
+      0,
+      2818,
+      11.760996557192865,
+      2.33,
+      3000.0
+    ],
+    [
+      0,
+      2819,
+      11.760996557192865,
+      1.9655625,
+      3000.0
+    ],
+    [
+      0,
+      2820,
+      11.760996557192865,
+      1.987,
+      3000.0
+    ],
+    [
+      0,
+      2821,
+      11.760996557192865,
+      2.0513125,
+      3000.0
+    ],
+    [
+      0,
+      2822,
+      11.760996557192865,
+      2.029875,
+      3000.0
+    ],
+    [
+      0,
+      2823,
+      11.760996557192865,
+      2.07275,
+      3000.0
+    ],
+    [
+      0,
+      2824,
+      11.760996557192865,
+      2.201375,
+      3000.0
+    ],
+    [
+      0,
+      2825,
+      11.760996557192865,
+      2.24425,
+      3000.0
+    ],
+    [
+      0,
+      2826,
+      11.760996557192865,
+      2.1799375000000003,
+      3000.0
+    ],
+    [
+      0,
+      2827,
+      11.760996557192865,
+      2.41575,
+      3000.0
+    ],
+    [
+      0,
+      2828,
+      11.760996557192865,
+      2.458625,
+      3000.0
+    ],
+    [
+      0,
+      2829,
+      11.760996557192865,
+      2.3943125,
+      3000.0
+    ],
+    [
+      0,
+      2830,
+      11.760996557192865,
+      2.3975412791781125,
+      3000.0
+    ],
+    [
+      0,
+      2831,
+      11.62953270707685,
+      2.75875,
+      3000.0
+    ],
+    [
+      0,
+      2832,
+      11.719272043644938,
+      1.90125,
+      3000.0
+    ],
+    [
+      0,
+      2833,
+      11.760996557192865,
+      2.3158101919852196,
+      3000.0
+    ],
+    [
+      0,
+      2834,
+      11.703164945105422,
+      1.90125,
+      3000.0
+    ],
+    [
+      0,
+      2835,
+      11.697821232545717,
+      1.90125,
+      3000.0
+    ],
+    [
+      0,
+      2836,
+      11.760996557192865,
+      2.1898939156346016,
+      3000.0
+    ],
+    [
+      0,
+      2837,
+      11.693567363406807,
+      1.90125,
+      3000.0
+    ],
+    [
+      0,
+      2838,
+      11.760996557192865,
+      2.425416710916906,
+      3000.0
+    ],
+    [
+      0,
+      2839,
+      11.733643195378617,
+      2.75875,
+      3000.0
+    ],
+    [
+      0,
+      2840,
+      11.760996557192865,
+      2.287125,
+      3000.0
+    ],
+    [
+      0,
+      2841,
+      11.760996557192865,
+      2.2656875000000003,
+      3000.0
+    ],
+    [
+      0,
+      2842,
+      11.760996557192865,
+      2.4800625,
+      3000.0
+    ],
+    [
+      0,
+      2843,
+      11.760996557192865,
+      2.5015,
+      3000.0
+    ],
+    [
+      0,
+      2844,
+      11.760996557192865,
+      2.1585,
+      3000.0
+    ],
+    [
+      0,
+      2845,
+      11.760996557192865,
+      2.1370625,
+      3000.0
+    ],
+    [
+      0,
+      2846,
+      11.760996557192865,
+      2.115625,
+      3000.0
+    ],
+    [
+      0,
+      2847,
+      11.760996557192865,
+      2.2228125,
+      3000.0
+    ],
+    [
+      0,
+      2848,
+      11.760996557192865,
+      2.1799375000000003,
+      3000.0
+    ],
+    [
+      0,
+      2849,
+      11.760996557192865,
+      2.1799375000000003,
+      3000.0
+    ],
+    [
+      0,
+      2850,
+      11.760996557192865,
+      2.0941875000000003,
+      3000.0
+    ],
+    [
+      0,
+      2851,
+      11.760996557192865,
+      2.0941875000000003,
+      3000.0
+    ],
+    [
+      0,
+      2885,
+      11.314615289273247,
+      1.9171296296296296,
+      3000.0
+    ],
+    [
+      0,
+      2886,
+      11.314615289273247,
+      1.948888888888889,
+      3000.0
+    ],
+    [
+      0,
+      2887,
+      11.314615289273247,
+      1.9806481481481482,
+      3000.0
+    ],
+    [
+      0,
+      2888,
+      11.314615289273247,
+      2.0124074074074074,
+      3000.0
+    ],
+    [
+      0,
+      2889,
+      11.314615289273247,
+      2.044166666666667,
+      3000.0
+    ],
+    [
+      0,
+      2890,
+      11.314615289273247,
+      2.075925925925926,
+      3000.0
+    ],
+    [
+      0,
+      2891,
+      11.314615289273247,
+      2.1076851851851854,
+      3000.0
+    ],
+    [
+      0,
+      2892,
+      11.314615289273247,
+      2.1394444444444445,
+      3000.0
+    ],
+    [
+      0,
+      2893,
+      11.314615289273247,
+      2.171203703703704,
+      3000.0
+    ],
+    [
+      0,
+      2894,
+      11.314615289273247,
+      2.202962962962963,
+      3000.0
+    ],
+    [
+      0,
+      2895,
+      11.314615289273247,
+      2.2347222222222225,
+      3000.0
+    ],
+    [
+      0,
+      2896,
+      11.314615289273247,
+      2.2664814814814815,
+      3000.0
+    ],
+    [
+      0,
+      2897,
+      11.314615289273247,
+      2.298240740740741,
+      3000.0
+    ],
+    [
+      0,
+      2898,
+      11.314615289273247,
+      2.33,
+      3000.0
+    ],
+    [
+      0,
+      2899,
+      11.314615289273247,
+      2.3617592592592596,
+      3000.0
+    ],
+    [
+      0,
+      2900,
+      11.314615289273247,
+      2.3935185185185186,
+      3000.0
+    ],
+    [
+      0,
+      2901,
+      11.314615289273247,
+      2.4252777777777776,
+      3000.0
+    ],
+    [
+      0,
+      2902,
+      11.314615289273247,
+      2.457037037037037,
+      3000.0
+    ],
+    [
+      0,
+      2903,
+      11.314615289273247,
+      2.4887962962962966,
+      3000.0
+    ],
+    [
+      0,
+      2904,
+      11.314615289273247,
+      2.5205555555555557,
+      3000.0
+    ],
+    [
+      0,
+      2905,
+      11.314615289273247,
+      2.5523148148148147,
+      3000.0
+    ],
+    [
+      0,
+      2906,
+      11.314615289273247,
+      2.584074074074074,
+      3000.0
+    ],
+    [
+      0,
+      2907,
+      11.314615289273247,
+      2.6158333333333337,
+      3000.0
+    ],
+    [
+      0,
+      2908,
+      11.314615289273247,
+      2.6475925925925927,
+      3000.0
+    ],
+    [
+      0,
+      2909,
+      11.314615289273247,
+      2.6793518518518518,
+      3000.0
+    ],
+    [
+      0,
+      2910,
+      11.314615289273247,
+      2.7111111111111112,
+      3000.0
+    ],
+    [
+      0,
+      2911,
+      11.314615289273247,
+      2.7428703703703703,
+      3000.0
+    ],
+    [
+      0,
+      2912,
+      11.73941924985046,
+      1.9171296296296296,
+      3000.0
+    ],
+    [
+      0,
+      2913,
+      11.73941924985046,
+      1.948888888888889,
+      3000.0
+    ],
+    [
+      0,
+      2914,
+      11.73941924985046,
+      1.9806481481481482,
+      3000.0
+    ],
+    [
+      0,
+      2915,
+      11.73941924985046,
+      2.0124074074074074,
+      3000.0
+    ],
+    [
+      0,
+      2916,
+      11.73941924985046,
+      2.044166666666667,
+      3000.0
+    ],
+    [
+      0,
+      2917,
+      11.73941924985046,
+      2.075925925925926,
+      3000.0
+    ],
+    [
+      0,
+      2918,
+      11.73941924985046,
+      2.1076851851851854,
+      3000.0
+    ],
+    [
+      0,
+      2919,
+      11.73941924985046,
+      2.1394444444444445,
+      3000.0
+    ],
+    [
+      0,
+      2920,
+      11.73941924985046,
+      2.171203703703704,
+      3000.0
+    ],
+    [
+      0,
+      2921,
+      11.73941924985046,
+      2.202962962962963,
+      3000.0
+    ],
+    [
+      0,
+      2922,
+      11.73941924985046,
+      2.2347222222222225,
+      3000.0
+    ],
+    [
+      0,
+      2923,
+      11.73941924985046,
+      2.2664814814814815,
+      3000.0
+    ],
+    [
+      0,
+      2924,
+      11.73941924985046,
+      2.298240740740741,
+      3000.0
+    ],
+    [
+      0,
+      2925,
+      11.73941924985046,
+      2.33,
+      3000.0
+    ],
+    [
+      0,
+      2926,
+      11.73941924985046,
+      2.3617592592592596,
+      3000.0
+    ],
+    [
+      0,
+      2927,
+      11.73941924985046,
+      2.3935185185185186,
+      3000.0
+    ],
+    [
+      0,
+      2928,
+      11.73941924985046,
+      2.4252777777777776,
+      3000.0
+    ],
+    [
+      0,
+      2929,
+      11.73941924985046,
+      2.457037037037037,
+      3000.0
+    ],
+    [
+      0,
+      2930,
+      11.73941924985046,
+      2.4887962962962966,
+      3000.0
+    ],
+    [
+      0,
+      2931,
+      11.73941924985046,
+      2.5205555555555557,
+      3000.0
+    ],
+    [
+      0,
+      2932,
+      11.73941924985046,
+      2.5523148148148147,
+      3000.0
+    ],
+    [
+      0,
+      2933,
+      11.73941924985046,
+      2.584074074074074,
+      3000.0
+    ],
+    [
+      0,
+      2934,
+      11.73941924985046,
+      2.6158333333333337,
+      3000.0
+    ],
+    [
+      0,
+      2935,
+      11.73941924985046,
+      2.6475925925925927,
+      3000.0
+    ],
+    [
+      0,
+      2936,
+      11.73941924985046,
+      2.6793518518518518,
+      3000.0
+    ],
+    [
+      0,
+      2937,
+      11.73941924985046,
+      2.7111111111111112,
+      3000.0
+    ],
+    [
+      0,
+      2938,
+      11.73941924985046,
+      2.7428703703703703,
+      3000.0
+    ],
+    [
+      0,
+      2939,
+      11.723236269343657,
+      1.9171296296296296,
+      3000.0
+    ],
+    [
+      0,
+      2940,
+      11.723236269343657,
+      1.948888888888889,
+      3000.0
+    ],
+    [
+      0,
+      2941,
+      11.723236269343657,
+      1.9806481481481482,
+      3000.0
+    ],
+    [
+      0,
+      2942,
+      11.723236269343657,
+      2.0124074074074074,
+      3000.0
+    ],
+    [
+      0,
+      2943,
+      11.723236269343657,
+      2.044166666666667,
+      3000.0
+    ],
+    [
+      0,
+      2944,
+      11.723236269343657,
+      2.075925925925926,
+      3000.0
+    ],
+    [
+      0,
+      2945,
+      11.723236269343657,
+      2.1076851851851854,
+      3000.0
+    ],
+    [
+      0,
+      2946,
+      11.723236269343657,
+      2.1394444444444445,
+      3000.0
+    ],
+    [
+      0,
+      2947,
+      11.723236269343657,
+      2.171203703703704,
+      3000.0
+    ],
+    [
+      0,
+      2948,
+      11.723236269343657,
+      2.202962962962963,
+      3000.0
+    ],
+    [
+      0,
+      2949,
+      11.723236269343657,
+      2.2347222222222225,
+      3000.0
+    ],
+    [
+      0,
+      2950,
+      11.723236269343657,
+      2.2664814814814815,
+      3000.0
+    ],
+    [
+      0,
+      2951,
+      11.723236269343657,
+      2.298240740740741,
+      3000.0
+    ],
+    [
+      0,
+      2952,
+      11.723236269343657,
+      2.33,
+      3000.0
+    ],
+    [
+      0,
+      2953,
+      11.723236269343657,
+      2.3617592592592596,
+      3000.0
+    ],
+    [
+      0,
+      2954,
+      11.723236269343657,
+      2.3935185185185186,
+      3000.0
+    ],
+    [
+      0,
+      2955,
+      11.723236269343657,
+      2.4252777777777776,
+      3000.0
+    ],
+    [
+      0,
+      2956,
+      11.723236269343657,
+      2.457037037037037,
+      3000.0
+    ],
+    [
+      0,
+      2957,
+      11.723236269343657,
+      2.4887962962962966,
+      3000.0
+    ],
+    [
+      0,
+      2958,
+      11.723236269343657,
+      2.5205555555555557,
+      3000.0
+    ],
+    [
+      0,
+      2959,
+      11.723236269343657,
+      2.5523148148148147,
+      3000.0
+    ],
+    [
+      0,
+      2960,
+      11.723236269343657,
+      2.584074074074074,
+      3000.0
+    ],
+    [
+      0,
+      2961,
+      11.723236269343657,
+      2.6158333333333337,
+      3000.0
+    ],
+    [
+      0,
+      2962,
+      11.723236269343657,
+      2.6475925925925927,
+      3000.0
+    ],
+    [
+      0,
+      2963,
+      11.723236269343657,
+      2.6793518518518518,
+      3000.0
+    ],
+    [
+      0,
+      2964,
+      11.723236269343657,
+      2.7111111111111112,
+      3000.0
+    ],
+    [
+      0,
+      2965,
+      11.723236269343657,
+      2.7428703703703703,
+      3000.0
+    ],
+    [
+      0,
+      2966,
+      11.707053288836853,
+      1.9171296296296296,
+      3000.0
+    ],
+    [
+      0,
+      2967,
+      11.707053288836853,
+      1.948888888888889,
+      3000.0
+    ],
+    [
+      0,
+      2968,
+      11.707053288836853,
+      1.9806481481481482,
+      3000.0
+    ],
+    [
+      0,
+      2969,
+      11.707053288836853,
+      2.0124074074074074,
+      3000.0
+    ],
+    [
+      0,
+      2970,
+      11.707053288836853,
+      2.044166666666667,
+      3000.0
+    ],
+    [
+      0,
+      2971,
+      11.707053288836853,
+      2.075925925925926,
+      3000.0
+    ],
+    [
+      0,
+      2972,
+      11.707053288836853,
+      2.1076851851851854,
+      3000.0
+    ],
+    [
+      0,
+      2973,
+      11.707053288836853,
+      2.1394444444444445,
+      3000.0
+    ],
+    [
+      0,
+      2974,
+      11.707053288836853,
+      2.171203703703704,
+      3000.0
+    ],
+    [
+      0,
+      2975,
+      11.707053288836853,
+      2.202962962962963,
+      3000.0
+    ],
+    [
+      0,
+      2976,
+      11.707053288836853,
+      2.2347222222222225,
+      3000.0
+    ],
+    [
+      0,
+      2977,
+      11.707053288836853,
+      2.2664814814814815,
+      3000.0
+    ],
+    [
+      0,
+      2978,
+      11.707053288836853,
+      2.298240740740741,
+      3000.0
+    ],
+    [
+      0,
+      2979,
+      11.707053288836853,
+      2.33,
+      3000.0
+    ],
+    [
+      0,
+      2980,
+      11.707053288836853,
+      2.3617592592592596,
+      3000.0
+    ],
+    [
+      0,
+      2981,
+      11.707053288836853,
+      2.3935185185185186,
+      3000.0
+    ],
+    [
+      0,
+      2982,
+      11.707053288836853,
+      2.4252777777777776,
+      3000.0
+    ],
+    [
+      0,
+      2983,
+      11.707053288836853,
+      2.457037037037037,
+      3000.0
+    ],
+    [
+      0,
+      2984,
+      11.707053288836853,
+      2.4887962962962966,
+      3000.0
+    ],
+    [
+      0,
+      2985,
+      11.707053288836853,
+      2.5205555555555557,
+      3000.0
+    ],
+    [
+      0,
+      2986,
+      11.707053288836853,
+      2.5523148148148147,
+      3000.0
+    ],
+    [
+      0,
+      2987,
+      11.707053288836853,
+      2.584074074074074,
+      3000.0
+    ],
+    [
+      0,
+      2988,
+      11.707053288836853,
+      2.6158333333333337,
+      3000.0
+    ],
+    [
+      0,
+      2989,
+      11.707053288836853,
+      2.6475925925925927,
+      3000.0
+    ],
+    [
+      0,
+      2990,
+      11.707053288836853,
+      2.6793518518518518,
+      3000.0
+    ],
+    [
+      0,
+      2991,
+      11.707053288836853,
+      2.7111111111111112,
+      3000.0
+    ],
+    [
+      0,
+      2992,
+      11.707053288836853,
+      2.7428703703703703,
+      3000.0
+    ],
+    [
+      0,
+      2993,
+      11.69087030833005,
+      1.9171296296296296,
+      3000.0
+    ],
+    [
+      0,
+      2994,
+      11.69087030833005,
+      1.948888888888889,
+      3000.0
+    ],
+    [
+      0,
+      2995,
+      11.69087030833005,
+      1.9806481481481482,
+      3000.0
+    ],
+    [
+      0,
+      2996,
+      11.69087030833005,
+      2.0124074074074074,
+      3000.0
+    ],
+    [
+      0,
+      2997,
+      11.69087030833005,
+      2.044166666666667,
+      3000.0
+    ],
+    [
+      0,
+      2998,
+      11.69087030833005,
+      2.075925925925926,
+      3000.0
+    ],
+    [
+      0,
+      2999,
+      11.69087030833005,
+      2.1076851851851854,
+      3000.0
+    ],
+    [
+      0,
+      3000,
+      11.69087030833005,
+      2.1394444444444445,
+      3000.0
+    ],
+    [
+      0,
+      3001,
+      11.69087030833005,
+      2.171203703703704,
+      3000.0
+    ],
+    [
+      0,
+      3002,
+      11.69087030833005,
+      2.202962962962963,
+      3000.0
+    ],
+    [
+      0,
+      3003,
+      11.69087030833005,
+      2.2347222222222225,
+      3000.0
+    ],
+    [
+      0,
+      3004,
+      11.69087030833005,
+      2.2664814814814815,
+      3000.0
+    ],
+    [
+      0,
+      3005,
+      11.69087030833005,
+      2.298240740740741,
+      3000.0
+    ],
+    [
+      0,
+      3006,
+      11.69087030833005,
+      2.33,
+      3000.0
+    ],
+    [
+      0,
+      3007,
+      11.69087030833005,
+      2.3617592592592596,
+      3000.0
+    ],
+    [
+      0,
+      3008,
+      11.69087030833005,
+      2.3935185185185186,
+      3000.0
+    ],
+    [
+      0,
+      3009,
+      11.69087030833005,
+      2.4252777777777776,
+      3000.0
+    ],
+    [
+      0,
+      3010,
+      11.69087030833005,
+      2.457037037037037,
+      3000.0
+    ],
+    [
+      0,
+      3011,
+      11.69087030833005,
+      2.4887962962962966,
+      3000.0
+    ],
+    [
+      0,
+      3012,
+      11.69087030833005,
+      2.5205555555555557,
+      3000.0
+    ],
+    [
+      1,
+      -1,
+      0,
+      0,
+      0
+    ]
+  ],
+  "public_case": {
+    "map_bounds": {
+      "lonMin": 11.311468598619147,
+      "lonMax": 12.665,
+      "latMin": 1.90125,
+      "latMax": 2.75875
+    },
+    "deployment": {
+      "coordinates": [
+        [
+          [
+            11.311468598619147,
+            1.90125
+          ],
+          [
+            11.311468598619147,
+            2.75875
+          ],
+          [
+            11.760996557192865,
+            2.75875
+          ],
+          [
+            11.760996557192865,
+            1.90125
+          ]
+        ]
+      ],
+      "coordinatesHM": [
+        [
+          [
+            11.311468598619147,
+            1.90125
+          ],
+          [
+            11.311468598619147,
+            2.75875
+          ],
+          [
+            11.760996557192865,
+            2.75875
+          ],
+          [
+            11.760996557192865,
+            1.90125
+          ]
+        ]
+      ],
+      "altitude": 3000,
+      "mode": "free"
+    },
+    "own_inventory": [
+      {
+        "role": "H",
+        "type": 21000,
+        "count": 27,
+        "initial_health_values": [
+          1
+        ]
+      },
+      {
+        "role": "M",
+        "type": 21001,
+        "count": 37,
+        "initial_health_values": [
+          1500
+        ]
+      },
+      {
+        "role": "L",
+        "type": 21002,
+        "count": 128,
+        "initial_health_values": [
+          1
+        ]
+      }
+    ],
+    "public_targets": [
+      {
+        "ref": "T001",
+        "type": 9400,
+        "position": {
+          "x": 12.111874640010901,
+          "y": 2.7351421387442687,
+          "z": 0
+        },
+        "initial_health": 24.0
+      },
+      {
+        "ref": "T002",
+        "type": 9400,
+        "position": {
+          "x": 12.282366479834144,
+          "y": 2.312428749713457,
+          "z": 0
+        },
+        "initial_health": 24.0
+      },
+      {
+        "ref": "T003",
+        "type": 9400,
+        "position": {
+          "x": 12.393877723643193,
+          "y": 1.9729716276406135,
+          "z": 0
+        },
+        "initial_health": 24.0
+      },
+      {
+        "ref": "T004",
+        "type": 9400,
+        "position": {
+          "x": 12.409182955239503,
+          "y": 2.04323089712632,
+          "z": 0
+        },
+        "initial_health": 24.0
+      },
+      {
+        "ref": "T005",
+        "type": 9400,
+        "position": {
+          "x": 12.542580339441347,
+          "y": 2.2224762623834655,
+          "z": 0
+        },
+        "initial_health": 24.0
+      },
+      {
+        "ref": "T006",
+        "type": 9400,
+        "position": {
+          "x": 12.54963283944135,
+          "y": 2.426804987616533,
+          "z": 0
+        },
+        "initial_health": 24.0
+      },
+      {
+        "ref": "T007",
+        "type": 9600,
+        "position": {
+          "x": 12.031494455239503,
+          "y": 2.6960878528736805,
+          "z": 0
+        },
+        "initial_health": 18.0
+      },
+      {
+        "ref": "T008",
+        "type": 9600,
+        "position": {
+          "x": 12.084753237704325,
+          "y": 2.0683563652025065,
+          "z": 0
+        },
+        "initial_health": 18.0
+      },
+      {
+        "ref": "T009",
+        "type": 9600,
+        "position": {
+          "x": 12.085903839441347,
+          "y": 2.0231075123834654,
+          "z": 0
+        },
+        "initial_health": 18.0
+      },
+      {
+        "ref": "T010",
+        "type": 9600,
+        "position": {
+          "x": 12.098088975346375,
+          "y": 1.9705123211411062,
+          "z": 0
+        },
+        "initial_health": 18.0
+      },
+      {
+        "ref": "T011",
+        "type": 9600,
+        "position": {
+          "x": 12.114924223643193,
+          "y": 2.616284622359387,
+          "z": 0
+        },
+        "initial_health": 18.0
+      },
+      {
+        "ref": "T012",
+        "type": 9600,
+        "position": {
+          "x": 12.212886061835814,
+          "y": 2.2865979791120274,
+          "z": 0
+        },
+        "initial_health": 18.0
+      },
+      {
+        "ref": "T013",
+        "type": 9600,
+        "position": {
+          "x": 12.21614558459827,
+          "y": 2.443067021962401,
+          "z": 0
+        },
+        "initial_health": 18.0
+      },
+      {
+        "ref": "T014",
+        "type": 9600,
+        "position": {
+          "x": 12.223254858946888,
+          "y": 2.25319504784474,
+          "z": 0
+        },
+        "initial_health": 18.0
+      },
+      {
+        "ref": "T015",
+        "type": 9600,
+        "position": {
+          "x": 12.239989733462581,
+          "y": 2.2155538444101532,
+          "z": 0
+        },
+        "initial_health": 18.0
+      },
+      {
+        "ref": "T016",
+        "type": 9600,
+        "position": {
+          "x": 12.241021617046883,
+          "y": 2.188367045654907,
+          "z": 0
+        },
+        "initial_health": 18.0
+      },
+      {
+        "ref": "T017",
+        "type": 9600,
+        "position": {
+          "x": 12.458822811652452,
+          "y": 2.1039862188464076,
+          "z": 0
+        },
+        "initial_health": 18.0
+      },
+      {
+        "ref": "T018",
+        "type": 9600,
+        "position": {
+          "x": 12.532321406565883,
+          "y": 2.354793322553515,
+          "z": 0
+        },
+        "initial_health": 18.0
+      }
+    ]
+  },
+  "candidate_id": "A03"
+}
