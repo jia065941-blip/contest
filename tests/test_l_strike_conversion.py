@@ -367,6 +367,164 @@ def test_post_thrust_soft_classifier_prefers_aligned_coast_candidate():
     assert [row.unit_key for row in rows] == ["L2", "L3", "L4"]
 
 
+def test_effective_commitment_prefers_aligned_powered_completion():
+    reports = {
+        # L1 is closer, but points directly away from the target.  The other
+        # three can complete an aligned powered-phase commitment.
+        "L1": report(0.0, 0.0, velocity=[0.0, -100.0, 0.0]),
+        "L2": report(-0.01, 0.0, velocity=[0.0, 100.0, 0.0]),
+        "L3": report(-0.02, 0.0, velocity=[0.0, 100.0, 0.0]),
+        "L4": report(-0.03, 0.0, velocity=[0.0, 100.0, 0.0]),
+    }
+    skill = LStrikeConversionSkill(
+        enabled=True,
+        turn_aware=True,
+        soft_heading=True,
+        post_thrust_soft_classifier=True,
+        effective_commitment_classifier=True,
+        distance_fn=lambda a, b: abs(b[0] - a[0]) * 111_320.0,
+    )
+    rows = skill.assign(500, reports, target_at(500, 0.01))
+    assert [row.unit_key for row in rows] == ["L2", "L3", "L4"]
+    assert skill.metrics["effective_heading_deprioritizations"] >= 1
+
+
+def test_effective_commitment_is_soft_when_all_powered_arrivals_are_late():
+    reports = {
+        f"L{i}": report(0.0, 0.0, velocity=[0.0, 100.0, 0.0])
+        for i in range(1, 4)
+    }
+    skill = LStrikeConversionSkill(
+        enabled=True,
+        turn_aware=True,
+        soft_heading=True,
+        post_thrust_soft_classifier=True,
+        effective_commitment_classifier=True,
+        distance_fn=lambda a, b: abs(b[0] - a[0]) * 111_320.0,
+    )
+    rows = skill.assign(690, reports, target_at(690, 0.10))
+    assert len(rows) == 3
+    assert skill.metrics["effective_powered_late_deprioritizations"] >= 3
+
+
+def test_v2d_replaces_commitments_without_effective_20_step_approach():
+    skill = LStrikeConversionSkill(
+        enabled=True,
+        progress_recovery_enabled=True,
+        two_hit_debt_enabled=True,
+        debt_followup_budget=2,
+        debt_commitment_replacement=True,
+        dynamic_followup_feasibility=True,
+        approach_confirmation_enabled=True,
+        approach_confirmation_window_steps=20,
+        approach_confirmation_min_progress_m=250.0,
+        arrival_grace_steps=5,
+    )
+    reports = {f"L{i}": report(i * 10, 0) for i in range(1, 4)}
+    primary = skill.assign(0, reports, target(0))
+    for row in primary:
+        reports[row.unit_key]["task"] = {"kind": "attack", "target_id": 9001}
+    reports["L4"] = report(900, 0)
+    reports["L5"] = report(800, 0)
+
+    replacement = skill.assign(20, reports, target(0))
+    assert len(replacement) == 2
+    assert {row.unit_key for row in replacement} == {"L4", "L5"}
+    assert {row.wave for row in replacement} == {"topup"}
+    assert skill.metrics["approach_confirmation_checks"] == 3
+    assert skill.metrics["approach_confirmation_retirements"] == 3
+    assert skill.metrics["two_hit_debt_assignments"] == 2
+
+
+def test_v2f_exposes_only_still_bound_20_step_ineffective_commitments():
+    skill = LStrikeConversionSkill(
+        enabled=True,
+        progress_recovery_enabled=True,
+        two_hit_debt_enabled=True,
+        debt_followup_budget=2,
+        debt_commitment_replacement=True,
+        dynamic_followup_feasibility=True,
+        approach_confirmation_enabled=True,
+        approach_confirmation_window_steps=20,
+        approach_confirmation_min_progress_m=250.0,
+        arrival_grace_steps=5,
+    )
+    reports = {f"L{i}": report(i * 10, 0) for i in range(1, 4)}
+    primary = skill.assign(0, reports, target(0))
+    for row in primary:
+        reports[row.unit_key]["task"] = {"kind": "attack", "target_id": 9001}
+    reports["L4"] = report(900, 0)
+    reports["L5"] = report(800, 0)
+
+    skill.assign(20, reports, target(0))
+    releases = skill.releasable_commitments(reports)
+    assert {row.unit_key for row in releases} == {"L1", "L2", "L3"}
+    assert {row.target_id for row in releases} == {9001}
+    assert {row.reason for row in releases} == {"no_effective_approach"}
+    assert {row.confirmation_step for row in releases} == {20}
+
+    reports["L1"]["task"] = {"kind": "search", "target_id": None}
+    assert {row.unit_key for row in skill.releasable_commitments(reports)} == {
+        "L2", "L3"
+    }
+
+
+def test_v2d_keeps_commitments_that_make_measured_progress():
+    skill = LStrikeConversionSkill(
+        enabled=True,
+        progress_recovery_enabled=True,
+        two_hit_debt_enabled=True,
+        debt_commitment_replacement=True,
+        approach_confirmation_enabled=True,
+        approach_confirmation_window_steps=20,
+        approach_confirmation_min_progress_m=250.0,
+        arrival_grace_steps=5,
+    )
+    reports = {f"L{i}": report(i * 10, 0) for i in range(1, 4)}
+    primary = skill.assign(0, reports, target(0))
+    for row in primary:
+        reports[row.unit_key]["task"] = {"kind": "attack", "target_id": 9001}
+        reports[row.unit_key]["position"][0] += 500.0
+
+    assert skill.assign(20, reports, target(0)) == ()
+    assert not skill.targets[9001].ineffective_keys
+    assert skill.metrics["approach_confirmation_passes"] == 3
+
+
+def test_v2d_post_thrust_followup_requires_close_aligned_candidate():
+    distance = lambda a, b: abs(b[0] - a[0]) * 111_320.0
+    skill = LStrikeConversionSkill(
+        enabled=True,
+        turn_aware=True,
+        soft_heading=True,
+        post_thrust_soft_classifier=True,
+        effective_commitment_classifier=True,
+        two_hit_debt_enabled=True,
+        debt_followup_budget=2,
+        post_thrust_followup_gate=True,
+        post_thrust_followup_heading_minimum=0.25,
+        distance_fn=distance,
+    )
+    reports = {
+        f"L{i}": report(0.0, 0.0, velocity=[0.0, 100.0, 0.0])
+        for i in range(1, 4)
+    }
+    primary = skill.assign(650, reports, target_at(650, 0.01))
+    for row in primary:
+        reports[row.unit_key]["task"] = {"kind": "attack", "target_id": 9001}
+    reports.update({
+        "L4": report(0.005, 0.0, velocity=[0.0, 100.0, 0.0]),
+        "L5": report(0.006, 0.0, velocity=[0.0, 100.0, 0.0]),
+        "L6": report(-0.10, 0.0, velocity=[0.0, 100.0, 0.0]),
+        "L7": report(0.005, 0.0, velocity=[0.0, -100.0, 0.0]),
+    })
+
+    followup = skill.assign(700, reports, target_at(700, 0.01))
+    assert {row.unit_key for row in followup} == {"L4", "L5"}
+    assert skill.metrics["followup_gate_distance_rejections"] >= 1
+    assert skill.metrics["followup_gate_heading_rejections"] >= 1
+
+
 def test_new_primary_wave_precedes_all_followup_work():
     skill = LStrikeConversionSkill(
         enabled=True,

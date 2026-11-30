@@ -1,6 +1,6 @@
 # Competition Platform
 
-> **Final分支当前版本：competition-ultra V2B。** 旧版`competition-final`仿真已废弃，不应继续使用或混合比较。发布内容、校验方法与E/M 12图复现命令见 [FINAL_V2B_RELEASE_ZH.md](FINAL_V2B_RELEASE_ZH.md)。
+> **Final分支当前版本：competition-ultra V2F。** 旧版`competition-final`仿真及V2B发布已废弃，不应继续使用或混合比较。发布内容、校验方法与E/M 12图五seed复现命令见 [FINAL_V2F_RELEASE_ZH.md](FINAL_V2F_RELEASE_ZH.md)。
 
 当前为最新版仿真上的CZ迁移工作区。策略、模型、真实smoke和运行命令见 [迁移说明](MIGRATION_ULTRA_ZH.md)。推荐入口为 `bash tools/run_ultra.sh`；`config.yaml` 保留官方示例，CZ配置另见 `cz_ultra.yaml`。
 

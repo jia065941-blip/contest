@@ -1,0 +1,429 @@
+{
+  "scenario": "M06",
+  "policies": {
+    "red": "__init__",
+    "blue": "b0_fixed_ratio_random"
+  },
+  "steps_executed": 1451,
+  "termination_reason": "environment_done",
+  "score": {
+    "score": 94.20289855072464,
+    "raw_score": 0.9420289855072463,
+    "K": 0.9420289855072463,
+    "T": 0.0,
+    "completed": false,
+    "destroyed_ids": [
+      51,
+      53,
+      54,
+      169,
+      310,
+      2728,
+      2731,
+      2733,
+      2735,
+      2739,
+      2745,
+      2749,
+      2751,
+      2753,
+      2755,
+      2758,
+      2759,
+      2760,
+      2729,
+      3289,
+      3290,
+      3292,
+      3293,
+      3294,
+      3295,
+      3296,
+      3297,
+      3299,
+      3301,
+      3302
+    ],
+    "destroyed_weight": 65.0,
+    "total_objective_weight": 69.0,
+    "objective_weights": {
+      "51": 5.0,
+      "53": 5.0,
+      "54": 2.0,
+      "169": 1.0,
+      "310": 2.0,
+      "2728": 5.0,
+      "2731": 2.0,
+      "2733": 2.0,
+      "2735": 2.0,
+      "2739": 2.0,
+      "2741": 2.0,
+      "2745": 2.0,
+      "2749": 2.0,
+      "2751": 2.0,
+      "2753": 1.0,
+      "2755": 1.0,
+      "2758": 1.0,
+      "2759": 1.0,
+      "2760": 1.0,
+      "2761": 1.0,
+      "2763": 1.0,
+      "2729": 5.0,
+      "3289": 1.0,
+      "3290": 1.0,
+      "3292": 1.0,
+      "3293": 1.0,
+      "3294": 1.0,
+      "3295": 1.0,
+      "3296": 1.0,
+      "3297": 2.0,
+      "3299": 2.0,
+      "3301": 5.0,
+      "3302": 5.0
+    },
+    "destruction_steps": {
+      "51": 377,
+      "53": 405,
+      "54": 374,
+      "169": 451,
+      "310": 370,
+      "2728": 454,
+      "2729": 491,
+      "2731": 370,
+      "2733": 379,
+      "2735": 381,
+      "2739": 388,
+      "2745": 388,
+      "2749": 418,
+      "2751": 395,
+      "2753": 449,
+      "2755": 519,
+      "2758": 587,
+      "2759": 646,
+      "2760": 642,
+      "3289": 712,
+      "3290": 596,
+      "3292": 584,
+      "3293": 583,
+      "3294": 474,
+      "3295": 638,
+      "3296": 549,
+      "3297": 379,
+      "3299": 411,
+      "3301": 388,
+      "3302": 378
+    }
+  },
+  "red": {
+    "platforms_total": 159,
+    "launched": null,
+    "alive": 0,
+    "lost": 159
+  },
+  "blue": {
+    "entities_total": 191,
+    "alive": 10,
+    "destroyed": 181,
+    "initial_health_total": 355818.0,
+    "remaining_health_total": 15766.0
+  },
+  "objectives": [
+    {
+      "id": 51,
+      "name": "母巢_51",
+      "type": 9400,
+      "weight": 5.0,
+      "initial_health": 24.0,
+      "final_health": 0.0,
+      "destroyed_step": 377
+    },
+    {
+      "id": 53,
+      "name": "母巢_53",
+      "type": 9400,
+      "weight": 5.0,
+      "initial_health": 24.0,
+      "final_health": 0.0,
+      "destroyed_step": 405
+    },
+    {
+      "id": 54,
+      "name": "哨卫巢_54",
+      "type": 9600,
+      "weight": 2.0,
+      "initial_health": 12.0,
+      "final_health": 0.0,
+      "destroyed_step": 374
+    },
+    {
+      "id": 169,
+      "name": "暗巢_169",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 0.0,
+      "destroyed_step": 451
+    },
+    {
+      "id": 310,
+      "name": "哨卫巢_310",
+      "type": 9600,
+      "weight": 2.0,
+      "initial_health": 12.0,
+      "final_health": 0.0,
+      "destroyed_step": 370
+    },
+    {
+      "id": 2728,
+      "name": "target_added_2728",
+      "type": 9400,
+      "weight": 5.0,
+      "initial_health": 24.0,
+      "final_health": 0.0,
+      "destroyed_step": 454
+    },
+    {
+      "id": 2731,
+      "name": "site_added_2731",
+      "type": 9600,
+      "weight": 2.0,
+      "initial_health": 12.0,
+      "final_health": 0.0,
+      "destroyed_step": 370
+    },
+    {
+      "id": 2733,
+      "name": "site_added_2733",
+      "type": 9600,
+      "weight": 2.0,
+      "initial_health": 12.0,
+      "final_health": 0.0,
+      "destroyed_step": 379
+    },
+    {
+      "id": 2735,
+      "name": "site_added_2735",
+      "type": 9600,
+      "weight": 2.0,
+      "initial_health": 12.0,
+      "final_health": 0.0,
+      "destroyed_step": 381
+    },
+    {
+      "id": 2739,
+      "name": "site_added_2739",
+      "type": 9600,
+      "weight": 2.0,
+      "initial_health": 12.0,
+      "final_health": 0.0,
+      "destroyed_step": 388
+    },
+    {
+      "id": 2741,
+      "name": "site_added_2741",
+      "type": 9600,
+      "weight": 2.0,
+      "initial_health": 12.0,
+      "final_health": 12.0,
+      "destroyed_step": null
+    },
+    {
+      "id": 2745,
+      "name": "site_added_2745",
+      "type": 9600,
+      "weight": 2.0,
+      "initial_health": 12.0,
+      "final_health": 0.0,
+      "destroyed_step": 388
+    },
+    {
+      "id": 2749,
+      "name": "site_added_2749",
+      "type": 9600,
+      "weight": 2.0,
+      "initial_health": 12.0,
+      "final_health": 0.0,
+      "destroyed_step": 418
+    },
+    {
+      "id": 2751,
+      "name": "site_added_2751",
+      "type": 9600,
+      "weight": 2.0,
+      "initial_health": 12.0,
+      "final_health": 0.0,
+      "destroyed_step": 395
+    },
+    {
+      "id": 2753,
+      "name": "ship_added_2753",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 0.0,
+      "destroyed_step": 449
+    },
+    {
+      "id": 2755,
+      "name": "ship_added_2755",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 0.0,
+      "destroyed_step": 519
+    },
+    {
+      "id": 2758,
+      "name": "ship_added_2758",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 0.0,
+      "destroyed_step": 587
+    },
+    {
+      "id": 2759,
+      "name": "ship_added_2759",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 0.0,
+      "destroyed_step": 646
+    },
+    {
+      "id": 2760,
+      "name": "ship_added_2760",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 0.0,
+      "destroyed_step": 642
+    },
+    {
+      "id": 2761,
+      "name": "ship_added_2761",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 2.0,
+      "destroyed_step": null
+    },
+    {
+      "id": 2763,
+      "name": "ship_added_2763",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 2.0,
+      "destroyed_step": null
+    },
+    {
+      "id": 2729,
+      "name": "target_added_2729",
+      "type": 9400,
+      "weight": 5.0,
+      "initial_health": 24.0,
+      "final_health": 0.0,
+      "destroyed_step": 491
+    },
+    {
+      "id": 3289,
+      "name": "暗巢_3289",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 0.0,
+      "destroyed_step": 712
+    },
+    {
+      "id": 3290,
+      "name": "暗巢_3290",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 0.0,
+      "destroyed_step": 596
+    },
+    {
+      "id": 3292,
+      "name": "暗巢_3292",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 0.0,
+      "destroyed_step": 584
+    },
+    {
+      "id": 3293,
+      "name": "暗巢_3293",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 0.0,
+      "destroyed_step": 583
+    },
+    {
+      "id": 3294,
+      "name": "暗巢_3294",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 0.0,
+      "destroyed_step": 474
+    },
+    {
+      "id": 3295,
+      "name": "暗巢_3295",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 0.0,
+      "destroyed_step": 638
+    },
+    {
+      "id": 3296,
+      "name": "暗巢_3296",
+      "type": 9500,
+      "weight": 1.0,
+      "initial_health": 2.0,
+      "final_health": 0.0,
+      "destroyed_step": 549
+    },
+    {
+      "id": 3297,
+      "name": "哨卫巢_3297",
+      "type": 9600,
+      "weight": 2.0,
+      "initial_health": 12.0,
+      "final_health": 0.0,
+      "destroyed_step": 379
+    },
+    {
+      "id": 3299,
+      "name": "哨卫巢_3299",
+      "type": 9600,
+      "weight": 2.0,
+      "initial_health": 12.0,
+      "final_health": 0.0,
+      "destroyed_step": 411
+    },
+    {
+      "id": 3301,
+      "name": "母巢_3301",
+      "type": 9400,
+      "weight": 5.0,
+      "initial_health": 24.0,
+      "final_health": 0.0,
+      "destroyed_step": 388
+    },
+    {
+      "id": 3302,
+      "name": "母巢_3302",
+      "type": 9400,
+      "weight": 5.0,
+      "initial_health": 24.0,
+      "final_health": 0.0,
+      "destroyed_step": 378
+    }
+  ]
+}

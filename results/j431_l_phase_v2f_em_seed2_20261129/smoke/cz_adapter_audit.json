@@ -1,0 +1,1440 @@
+{
+  "status": "complete",
+  "map": "E01",
+  "seed": 2,
+  "choice": "A08",
+  "interface_only": true,
+  "ultra_flight": {
+    "enabled": false,
+    "version": "ultra_flight_v1",
+    "inputs": "public metres, velocity, stage and legal detections",
+    "hidden_truth": false,
+    "native_parameters_changed": false,
+    "l_thrust_s": 700,
+    "l_outer_lifetime_s": 1800,
+    "l_coast_deceleration_prior_mps2": 0.22,
+    "l_speed_reserve_mps": 35,
+    "l_release_range_m": 30000,
+    "h_terminal_range_m": 12000,
+    "h_max_burst_steps": 6,
+    "h_recovery_steps": 2,
+    "metrics": {}
+  },
+  "frontier_plan": {
+    "enabled": false,
+    "uses_hidden_target_truth": false,
+    "reason": "CZ_ULTRA_FRONTIER_V1 is disabled"
+  },
+  "official_object_address_order_retained": true,
+  "algorithm": {
+    "opening": "pku_initial_astra_v2",
+    "strategic": "frozen merged selector",
+    "hp": "frozen chronological tree",
+    "motion": "V12-R3 mission_v12",
+    "satellite_schedule_changed": false
+  },
+  "model_sha256": "2338b69fd5bb39c617d5a3fbee7c6c68e96cfe7c75faaf4dac70ade1f6358140",
+  "counts": {
+    "l_lifecycle_transition_primary_search": 65,
+    "l_effective_commitment_prior_proposals_deferred": 0,
+    "l_search_gap_repair_attack_reserve": 0,
+    "l_search_gap_repair_component_free_reserve": 150,
+    "l_search_gap_repair_component_free_reserve_blocks": 0,
+    "l_search_gap_repair_budget": 3100,
+    "attack_coordinate_updates": 1950,
+    "group_preparations": 50,
+    "runtime_plan_calls": 50,
+    "translated_rows": 10400,
+    "hp_observations": 1250
+  },
+  "motion_calls": {
+    "H": 750,
+    "M": 1200,
+    "L": 3250
+  },
+  "motion_nonzero": {
+    "H": 0,
+    "M": 0,
+    "L": 0
+  },
+  "motion_audit": {
+    "encoded_85": 5200,
+    "mask_restricted": 5200
+  },
+  "strategic_stats": {
+    "proposal_calls": 4
+  },
+  "strategic_event": null,
+  "pending_prior_receipts": 0,
+  "l_search_shadow": {
+    "enabled": true,
+    "records": 3250,
+    "fed_back_to_policy": false
+  },
+  "l_search_v1_route_override": {
+    "active": false,
+    "scope": "L initial search waypoints only"
+  },
+  "l_search_v1_lane_guard": {
+    "enabled": false,
+    "scope": "current communication component L lanes only",
+    "lane_count": 25,
+    "policy": "protect one current searcher per represented lane",
+    "uses_engine_truth": false,
+    "release_completed_routes": true,
+    "finished_routes": [],
+    "metrics": {
+      "calls": 0,
+      "protected_lane_slots": 0,
+      "filtered_attack_orders": 0,
+      "prior_eligibility_blocks": 0,
+      "prior_replacement_blocks": 0,
+      "borrowable_keeper_slots": 0
+    }
+  },
+  "l_search_v1_gap_repair": {
+    "enabled": true,
+    "scope": "per-unit evidence, current-component union only",
+    "cell_size_m": 1000.0,
+    "trigger_step": 300,
+    "trigger_progress": 0.45,
+    "evaluation_interval_steps": 25,
+    "assignment_timeout_steps": 150,
+    "max_assignments": 24,
+    "assignments_per_component": 2,
+    "reserved_keys": [
+      "L037",
+      "L062"
+    ],
+    "conservative_coverage": true,
+    "repeat_components": true,
+    "repeat_cooldown_steps": 50,
+    "split_oversized_holes": true,
+    "powered_deadline_step": 700,
+    "extraction_corridor_priority": true,
+    "extraction_priority_steps": 250,
+    "uses_hidden_target_truth": false,
+    "representative_policy": "feasible eastbound short scan segment",
+    "completed_unit_keys": [],
+    "timed_out_unit_keys": [],
+    "assignments": [],
+    "extraction_corridors": [],
+    "metrics": {
+      "observation_calls": 100,
+      "covered_cell_writes": 2215,
+      "assignment_calls": 0,
+      "assignments": 0,
+      "largest_hole_cells": 0,
+      "holes_rejected_geometry": 0,
+      "candidates_rejected_heading": 0,
+      "candidates_rejected_reachability": 0,
+      "budget_limited": 0,
+      "completed": 0,
+      "timed_out": 0,
+      "reserved_candidate_blocks": 0,
+      "oversized_holes_split": 0,
+      "powered_deadline_rejections": 0,
+      "repeat_component_triggers": 0,
+      "search_extractions": 0,
+      "extraction_corridor_cells": 0,
+      "extraction_corridor_prioritized_assignments": 0
+    }
+  },
+  "l_lifecycle": {
+    "enabled": true,
+    "boundary_release_enabled": true,
+    "policy": "primary_search -> strike_ready -> debt_attack or legal_gap_repair",
+    "uses_hidden_target_truth": false,
+    "height_feedback_to_policy": false,
+    "finished_route_keys": [],
+    "boundary": {
+      "enabled": true,
+      "scope": "individual L own public position and task only",
+      "uses_hidden_target_truth": false,
+      "boundary_margin_m": 3000.0,
+      "forward_threshold_m": 59747.211386,
+      "strike_ready_keys": [],
+      "metrics": {
+        "observe_calls": 50,
+        "boundary_transitions": 0
+      },
+      "events": []
+    },
+    "strike_ready_keys": [],
+    "transition_counts": {
+      "primary_search": 65
+    }
+  },
+  "l_search_v5": {
+    "enabled": false,
+    "requested": true,
+    "joint_search_strike_enabled": true,
+    "joint_v2_enabled": false,
+    "joint_v3_enabled": false,
+    "joint_v4_enabled": false,
+    "joint_v41_enabled": false,
+    "joint_v42_enabled": false,
+    "joint_v43_enabled": false,
+    "joint_v431_enabled": true,
+    "lifecycle_enabled": true,
+    "map_tier": "E",
+    "profile": "sparse_em_j431_boundary_lifecycle_debt",
+    "attack_ready_keys": [
+      "L037",
+      "L062"
+    ],
+    "discovery_capacity": [],
+    "capacity_scope": "first receipt per component; nominal straight-line feasibility only"
+  },
+  "l_strike_v3": {
+    "enabled": true,
+    "scope": "L-only legal component observations",
+    "uses_hidden_target_truth": false,
+    "uses_target_health": false,
+    "prior_handoff_events": [],
+    "events": [],
+    "groups": {
+      "09533fec65d9": {
+        "enabled": true,
+        "scope": "one legal runtime communication group",
+        "uses_hidden_target_truth": false,
+        "uses_target_health": false,
+        "primary_size": 3,
+        "maximum_total": 5,
+        "arrival_grace_steps": 35,
+        "travel_time_factor": 1.0,
+        "remaining_reserve_steps": 0,
+        "recovery_enabled": false,
+        "recovery_maximum_total": 9,
+        "retry_empty_topup": true,
+        "turn_aware": true,
+        "progress_recovery_enabled": true,
+        "scarcity_priority": true,
+        "primary_wave_priority": true,
+        "soft_heading": true,
+        "recovery_guardrails": true,
+        "sustained_away_progress": true,
+        "progress_window_steps": 120,
+        "progress_min_delta_m": 500.0,
+        "progress_away_step_delta_m": 5.0,
+        "heading_cosine_minimum": -0.1,
+        "borrowed_heading_cosine_minimum": 0.5,
+        "borrowed_max_distance_m": 12000.0,
+        "recovery_max_distance_m": 10000.0,
+        "followup_max_distance_m": null,
+        "minimum_active_for_recovery": 3,
+        "recovery_not_before_two_hit": false,
+        "reported_active_for_recovery": false,
+        "single_followup_wave": false,
+        "maximum_followup_size": null,
+        "two_hit_debt_enabled": true,
+        "debt_required_hits": 2,
+        "debt_followup_budget": 2,
+        "dynamic_followup_feasibility": true,
+        "debt_commitment_replacement": true,
+        "deferred_primary_keys": [],
+        "post_thrust_classifier": {
+          "enabled": false,
+          "normal_dispatch_before_step": 600,
+          "powered_completion_deadline_step": 700,
+          "coast_envelopes_m": {
+            "700_849": 10000,
+            "850_949": 5000,
+            "950_plus": 3000
+          },
+          "coast_requires_nonnegative_heading_cosine": true
+        },
+        "post_thrust_soft_classifier": {
+          "enabled": true,
+          "preserves_prior_dispatch": true,
+          "rejects_lifetime_feasible_candidates": false,
+          "powered_preference": "finish major turn before step 700",
+          "coast_preference": "aligned candidate inside 10/5/3 km envelope"
+        },
+        "effective_commitment_classifier": {
+          "enabled": true,
+          "mode": "soft_v2c",
+          "rejects_lifetime_feasible_candidates": false,
+          "powered_preference": "heading-aligned nominal completion before step 700",
+          "coast_preference": "heading-first soft ordering; no hard rejection"
+        },
+        "approach_confirmation": {
+          "enabled": true,
+          "window_steps": 20,
+          "minimum_progress_m": 250.0,
+          "replacement_deadline_step": 700,
+          "uses_own_track_only": true
+        },
+        "post_thrust_followup_gate": {
+          "enabled": true,
+          "scope": "topup and recovery waves only",
+          "heading_cosine_minimum": 0.25,
+          "distance_envelopes_m": {
+            "700_849": 10000,
+            "850_949": 5000,
+            "950_plus": 3000
+          },
+          "primary_wave_remains_soft": true
+        },
+        "metrics": {
+          "calls": 50,
+          "legal_targets": 0,
+          "observed_existing_bindings": 0,
+          "primary_assignments": 0,
+          "topup_assignments": 0,
+          "alive_confirmations": 0,
+          "insufficient_candidates": 0,
+          "knowledge_merges": 0,
+          "recovery_assignments": 0,
+          "search_keeper_borrows": 0,
+          "turn_rejections": 0,
+          "borrow_distance_rejections": 0,
+          "recovery_distance_rejections": 0,
+          "topup_distance_rejections": 0,
+          "calibrated_range_rejections": 0,
+          "calibrated_reverse_rejections": 0,
+          "phase_powered_deadline_rejections": 0,
+          "phase_coast_distance_rejections": 0,
+          "phase_coast_heading_rejections": 0,
+          "phase_coast_unknown_heading_rejections": 0,
+          "phase_soft_powered_turn_deprioritizations": 0,
+          "phase_soft_coast_deprioritizations": 0,
+          "effective_powered_late_deprioritizations": 0,
+          "effective_heading_deprioritizations": 0,
+          "approach_confirmation_checks": 0,
+          "approach_confirmation_passes": 0,
+          "approach_confirmation_retirements": 0,
+          "followup_gate_distance_rejections": 0,
+          "followup_gate_heading_rejections": 0,
+          "followup_gate_unknown_heading_rejections": 0,
+          "progress_checks": 0,
+          "progress_retirements": 0,
+          "deadline_retirements": 0,
+          "two_hit_debt_checks": 0,
+          "two_hit_debt_retry_calls": 0,
+          "two_hit_debt_assignments": 0,
+          "two_hit_debt_budget_exhausted": 0,
+          "two_hit_debt_failed_commitment_replacements": 0,
+          "two_hit_debt_confirmed_survival_topups": 0,
+          "releasable_commitment_queries": 50,
+          "releasable_commitments": 0
+        },
+        "targets": {}
+      }
+    },
+    "turn_events": []
+  },
+  "l_post_thrust_classifier": {
+    "enabled": false,
+    "mode": "off",
+    "map_tier": "E",
+    "scope": "L dark-target dispatch only; original J4.3.1 deployment and search routes",
+    "uses_hidden_target_truth": false,
+    "normal_dispatch_before_step": 600,
+    "powered_completion_deadline_step": 700,
+    "coast_policy": "nonnegative heading cosine and 10/5/3 km age envelope",
+    "state_metrics": {}
+  },
+  "l_post_thrust_soft_classifier": {
+    "enabled": true,
+    "mode": "soft_v2",
+    "map_tier": "E",
+    "scope": "L dark-target effective-commitment ordering; prior unit nominations audit-only",
+    "uses_hidden_target_truth": false,
+    "prior_dispatch_preserved": false,
+    "rejects_lifetime_feasible_candidates": false,
+    "powered_preference": "finish major turn before step 700",
+    "coast_preference": "aligned candidate inside 10/5/3 km envelope"
+  },
+  "l_search_coverage_v2b": {
+    "enabled": true,
+    "map_tier": "E",
+    "scope": "legal own-L 3D swept coverage only",
+    "uses_hidden_target_truth": false,
+    "dark_commitment_reserve_per_legal_target": 2,
+    "powered_repair_deadline_step": 700
+  },
+  "l_phase_v2e": {
+    "enabled": true,
+    "map_tier": "E",
+    "scope": "E/M L deployment depth and component repair reserve only",
+    "uses_hidden_target_truth": false,
+    "deployment": {
+      "enabled": true,
+      "scope": "E/M L initial deployment x coordinate only",
+      "uses_hidden_target_truth": false,
+      "maximum_depth_m": 10000.0,
+      "preserves": [
+        "L deployment y",
+        "L search routes and lane metadata",
+        "H/M deployment and assignments",
+        "satellite timing",
+        "runtime search, strike, and motion policies"
+      ],
+      "assignments": [
+        {
+          "unit_key": "L000",
+          "lane": 0,
+          "original_deployment_m": [
+            -62397.21670581895,
+            -39010.98984096001
+          ],
+          "deployment_m": [
+            -32747.79203,
+            -39010.98984096001
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L001",
+          "lane": 1,
+          "original_deployment_m": [
+            -62397.21670581895,
+            -35760.07402088002
+          ],
+          "deployment_m": [
+            -32747.79203,
+            -35760.07402088002
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L002",
+          "lane": 2,
+          "original_deployment_m": [
+            -62397.21670581895,
+            -32509.158200799986
+          ],
+          "deployment_m": [
+            -32747.79203,
+            -32509.158200799986
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L003",
+          "lane": 3,
+          "original_deployment_m": [
+            -62397.21670581895,
+            -29258.24238072
+          ],
+          "deployment_m": [
+            -32747.79203,
+            -29258.24238072
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L004",
+          "lane": 4,
+          "original_deployment_m": [
+            -62397.21670581895,
+            -26007.32656064001
+          ],
+          "deployment_m": [
+            -32747.79203,
+            -26007.32656064001
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L005",
+          "lane": 5,
+          "original_deployment_m": [
+            -62397.21670581895,
+            -22756.41074055998
+          ],
+          "deployment_m": [
+            -32747.79203,
+            -22756.41074055998
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L006",
+          "lane": 6,
+          "original_deployment_m": [
+            -62397.21670581895,
+            -19505.49492047999
+          ],
+          "deployment_m": [
+            -32747.79203,
+            -19505.49492047999
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L007",
+          "lane": 7,
+          "original_deployment_m": [
+            -62397.21670581895,
+            -16254.579100400006
+          ],
+          "deployment_m": [
+            -32747.79203,
+            -16254.579100400006
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L008",
+          "lane": 8,
+          "original_deployment_m": [
+            -62397.21670581895,
+            -13003.66328032002
+          ],
+          "deployment_m": [
+            -32747.79203,
+            -13003.66328032002
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L009",
+          "lane": 9,
+          "original_deployment_m": [
+            -62397.21670581895,
+            -9752.747460239982
+          ],
+          "deployment_m": [
+            -32747.79203,
+            -9752.747460239982
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L010",
+          "lane": 10,
+          "original_deployment_m": [
+            -62397.21670581895,
+            -6501.831640159995
+          ],
+          "deployment_m": [
+            -32747.79203,
+            -6501.831640159995
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L011",
+          "lane": 11,
+          "original_deployment_m": [
+            -62397.21670581895,
+            -3250.9158200800084
+          ],
+          "deployment_m": [
+            -32747.79203,
+            -3250.9158200800084
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L012",
+          "lane": 12,
+          "original_deployment_m": [
+            -62397.21670581895,
+            2.9103830456733704e-11
+          ],
+          "deployment_m": [
+            -32747.79203,
+            2.9103830456733704e-11
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L013",
+          "lane": 13,
+          "original_deployment_m": [
+            -62397.21670581895,
+            3250.9158200800084
+          ],
+          "deployment_m": [
+            -32747.79203,
+            3250.9158200800084
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L014",
+          "lane": 14,
+          "original_deployment_m": [
+            -62397.21670581895,
+            6501.831640159995
+          ],
+          "deployment_m": [
+            -32747.79203,
+            6501.831640159995
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L015",
+          "lane": 15,
+          "original_deployment_m": [
+            -62397.21670581895,
+            9752.747460239982
+          ],
+          "deployment_m": [
+            -32747.79203,
+            9752.747460239982
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L016",
+          "lane": 16,
+          "original_deployment_m": [
+            -62397.21670581895,
+            13003.66328032002
+          ],
+          "deployment_m": [
+            -32747.79203,
+            13003.66328032002
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L017",
+          "lane": 17,
+          "original_deployment_m": [
+            -62397.21670581895,
+            16254.579100400006
+          ],
+          "deployment_m": [
+            -32747.79203,
+            16254.579100400006
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L018",
+          "lane": 18,
+          "original_deployment_m": [
+            -62397.21670581895,
+            19505.494920479992
+          ],
+          "deployment_m": [
+            -32747.79203,
+            19505.494920479992
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L019",
+          "lane": 19,
+          "original_deployment_m": [
+            -62397.21670581895,
+            22756.41074056003
+          ],
+          "deployment_m": [
+            -32747.79203,
+            22756.41074056003
+          ],
+          "original_depth_m": 39649.424675818955,
+          "depth_m": 10000.0,
+          "moved": true
+        },
+        {
+          "unit_key": "L020",
+          "lane": 20,
+          "original_deployment_m": [
+            -23347.782910310452,
+            26007.32656064001
+          ],
+          "deployment_m": [
+            -23347.782910310452,
+            26007.32656064001
+          ],
+          "original_depth_m": 599.9908803104518,
+          "depth_m": 599.9908803104518,
+          "moved": false
+        },
+        {
+          "unit_key": "L021",
+          "lane": 21,
+          "original_deployment_m": [
+            -23347.782910310452,
+            29258.242380719996
+          ],
+          "deployment_m": [
+            -23347.782910310452,
+            29258.242380719996
+          ],
+          "original_depth_m": 599.9908803104518,
+          "depth_m": 599.9908803104518,
+          "moved": false
+        },
+        {
+          "unit_key": "L022",
+          "lane": 22,
+          "original_deployment_m": [
+            -23347.782910310452,
+            32509.158200799982
+          ],
+          "deployment_m": [
+            -23347.782910310452,
+            32509.158200799982
+          ],
+          "original_depth_m": 599.9908803104518,
+          "depth_m": 599.9908803104518,
+          "moved": false
+        },
+        {
+          "unit_key": "L023",
+          "lane": 23,
+          "original_deployment_m": [
+            -23347.782910310452,
+            35760.07402087997
+          ],
+          "deployment_m": [
+            -23347.782910310452,
+            35760.07402087997
+          ],
+          "original_depth_m": 599.9908803104518,
+          "depth_m": 599.9908803104518,
+          "moved": false
+        },
+        {
+          "unit_key": "L024",
+          "lane": 24,
+          "original_deployment_m": [
+            -23347.782910310452,
+            39010.989840960014
+          ],
+          "deployment_m": [
+            -23347.782910310452,
+            39010.989840960014
+          ],
+          "original_depth_m": 599.9908803104518,
+          "depth_m": 599.9908803104518,
+          "moved": false
+        },
+        {
+          "unit_key": "L025",
+          "lane": 0,
+          "original_deployment_m": [
+            -25147.75555124182,
+            -39010.98984096001
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            -39010.98984096001
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L026",
+          "lane": 1,
+          "original_deployment_m": [
+            -25147.75555124182,
+            -35760.07402088002
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            -35760.07402088002
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L027",
+          "lane": 2,
+          "original_deployment_m": [
+            -25147.75555124182,
+            -32509.158200799986
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            -32509.158200799986
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L028",
+          "lane": 3,
+          "original_deployment_m": [
+            -25147.75555124182,
+            -29258.24238072
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            -29258.24238072
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L029",
+          "lane": 4,
+          "original_deployment_m": [
+            -25147.75555124182,
+            -26007.32656064001
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            -26007.32656064001
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L030",
+          "lane": 5,
+          "original_deployment_m": [
+            -25147.75555124182,
+            -22756.41074055998
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            -22756.41074055998
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L031",
+          "lane": 6,
+          "original_deployment_m": [
+            -25147.75555124182,
+            -19505.49492047999
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            -19505.49492047999
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L032",
+          "lane": 7,
+          "original_deployment_m": [
+            -25147.75555124182,
+            -16254.579100400006
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            -16254.579100400006
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L033",
+          "lane": 8,
+          "original_deployment_m": [
+            -25147.75555124182,
+            -13003.66328032002
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            -13003.66328032002
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L034",
+          "lane": 9,
+          "original_deployment_m": [
+            -25147.75555124182,
+            -9752.747460239982
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            -9752.747460239982
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L035",
+          "lane": 10,
+          "original_deployment_m": [
+            -25147.75555124182,
+            -6501.831640159995
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            -6501.831640159995
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L036",
+          "lane": 11,
+          "original_deployment_m": [
+            -25147.75555124182,
+            -3250.9158200800084
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            -3250.9158200800084
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L037",
+          "lane": 12,
+          "original_deployment_m": [
+            -25147.75555124182,
+            2.9103830456733704e-11
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            2.9103830456733704e-11
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L038",
+          "lane": 13,
+          "original_deployment_m": [
+            -25147.75555124182,
+            3250.9158200800084
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            3250.9158200800084
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L039",
+          "lane": 14,
+          "original_deployment_m": [
+            -25147.75555124182,
+            6501.831640159995
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            6501.831640159995
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L040",
+          "lane": 15,
+          "original_deployment_m": [
+            -25147.75555124182,
+            9752.747460239982
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            9752.747460239982
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L041",
+          "lane": 16,
+          "original_deployment_m": [
+            -25147.75555124182,
+            13003.66328032002
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            13003.66328032002
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L042",
+          "lane": 17,
+          "original_deployment_m": [
+            -25147.75555124182,
+            16254.579100400006
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            16254.579100400006
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L043",
+          "lane": 18,
+          "original_deployment_m": [
+            -25147.75555124182,
+            19505.494920479992
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            19505.494920479992
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L044",
+          "lane": 19,
+          "original_deployment_m": [
+            -25147.75555124182,
+            22756.41074056003
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            22756.41074056003
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L045",
+          "lane": 20,
+          "original_deployment_m": [
+            -25147.75555124182,
+            26007.32656064001
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            26007.32656064001
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L046",
+          "lane": 21,
+          "original_deployment_m": [
+            -25147.75555124182,
+            29258.242380719996
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            29258.242380719996
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L047",
+          "lane": 22,
+          "original_deployment_m": [
+            -25147.75555124182,
+            32509.158200799982
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            32509.158200799982
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L048",
+          "lane": 23,
+          "original_deployment_m": [
+            -25147.75555124182,
+            35760.07402087997
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            35760.07402087997
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L049",
+          "lane": 24,
+          "original_deployment_m": [
+            -25147.75555124182,
+            39010.989840960014
+          ],
+          "deployment_m": [
+            -25147.75555124182,
+            39010.989840960014
+          ],
+          "original_depth_m": 2399.963521241818,
+          "depth_m": 2399.963521241818,
+          "moved": false
+        },
+        {
+          "unit_key": "L050",
+          "lane": 0,
+          "original_deployment_m": [
+            -26947.728192173192,
+            -39010.98984096001
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            -39010.98984096001
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        },
+        {
+          "unit_key": "L051",
+          "lane": 1,
+          "original_deployment_m": [
+            -26947.728192173192,
+            -35760.07402088002
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            -35760.07402088002
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        },
+        {
+          "unit_key": "L052",
+          "lane": 2,
+          "original_deployment_m": [
+            -26947.728192173192,
+            -32509.158200799986
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            -32509.158200799986
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        },
+        {
+          "unit_key": "L053",
+          "lane": 3,
+          "original_deployment_m": [
+            -26947.728192173192,
+            -29258.24238072
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            -29258.24238072
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        },
+        {
+          "unit_key": "L054",
+          "lane": 4,
+          "original_deployment_m": [
+            -26947.728192173192,
+            -26007.32656064001
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            -26007.32656064001
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        },
+        {
+          "unit_key": "L055",
+          "lane": 5,
+          "original_deployment_m": [
+            -26947.728192173192,
+            -22756.41074055998
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            -22756.41074055998
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        },
+        {
+          "unit_key": "L056",
+          "lane": 6,
+          "original_deployment_m": [
+            -26947.728192173192,
+            -19505.49492047999
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            -19505.49492047999
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        },
+        {
+          "unit_key": "L057",
+          "lane": 7,
+          "original_deployment_m": [
+            -26947.728192173192,
+            -16254.579100400006
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            -16254.579100400006
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        },
+        {
+          "unit_key": "L058",
+          "lane": 8,
+          "original_deployment_m": [
+            -26947.728192173192,
+            -13003.66328032002
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            -13003.66328032002
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        },
+        {
+          "unit_key": "L059",
+          "lane": 9,
+          "original_deployment_m": [
+            -26947.728192173192,
+            -9752.747460239982
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            -9752.747460239982
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        },
+        {
+          "unit_key": "L060",
+          "lane": 10,
+          "original_deployment_m": [
+            -26947.728192173192,
+            -6501.831640159995
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            -6501.831640159995
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        },
+        {
+          "unit_key": "L061",
+          "lane": 11,
+          "original_deployment_m": [
+            -26947.728192173192,
+            -3250.9158200800084
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            -3250.9158200800084
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        },
+        {
+          "unit_key": "L062",
+          "lane": 12,
+          "original_deployment_m": [
+            -26947.728192173192,
+            2.9103830456733704e-11
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            2.9103830456733704e-11
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        },
+        {
+          "unit_key": "L063",
+          "lane": 13,
+          "original_deployment_m": [
+            -26947.728192173192,
+            3250.9158200800084
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            3250.9158200800084
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        },
+        {
+          "unit_key": "L064",
+          "lane": 14,
+          "original_deployment_m": [
+            -26947.728192173192,
+            6501.831640159995
+          ],
+          "deployment_m": [
+            -26947.728192173192,
+            6501.831640159995
+          ],
+          "original_depth_m": 4199.936162173191,
+          "depth_m": 4199.936162173191,
+          "moved": false
+        }
+      ],
+      "tier": "E",
+      "public_front_x_m": -22747.79203,
+      "l_units": 65,
+      "moved_l_units": 20,
+      "original_maximum_depth_m": 39649.424675818955,
+      "resulting_maximum_depth_m": 10000.0
+    },
+    "component_free_search_reserve": 3,
+    "discovery_capacity_audited": true,
+    "state_metrics": {
+      "l_search_gap_repair_component_free_reserve": 150,
+      "l_search_gap_repair_component_free_reserve_blocks": 0
+    }
+  },
+  "l_phase_v2f": {
+    "enabled": true,
+    "map_tier": "E",
+    "scope": "release only 20-step no-effective-approach L commitments",
+    "uses_hidden_target_truth": false,
+    "preserves_dispatch_ledger": true,
+    "preserves_two_hit_debt": true,
+    "released_unit_resumes_existing_search_route": true,
+    "release_reasons": [
+      "no_effective_approach"
+    ],
+    "events": [],
+    "state_metrics": {}
+  },
+  "l_strike_effective_commitment_v2c": {
+    "enabled": true,
+    "map_tier": "E",
+    "scope": "legal L dark-target dispatch only",
+    "uses_hidden_target_truth": false,
+    "legal_target_track_preserved": true,
+    "prior_unit_proposal_used_for_binding": false,
+    "prior_unit_binding_preserved": false,
+    "selection_evidence": [
+      "own_position",
+      "own_velocity",
+      "remaining_life",
+      "legal_target_track"
+    ],
+    "hard_candidate_rejection": false,
+    "state_metrics": {
+      "l_effective_commitment_prior_proposals_deferred": 0
+    }
+  },
+  "l_strike_effective_commitment_v2d": {
+    "enabled": true,
+    "map_tier": "E",
+    "scope": "legal L dark-target approach confirmation and followup gating",
+    "uses_hidden_target_truth": false,
+    "approach_confirmation_window_steps": 20,
+    "approach_confirmation_minimum_progress_m": 250.0,
+    "replacement_deadline_step": 700,
+    "post_thrust_followup_heading_cosine_minimum": 0.25,
+    "post_thrust_followup_distance_envelopes_m": {
+      "700_849": 10000,
+      "850_949": 5000,
+      "950_plus": 3000
+    },
+    "followup_budget_unchanged": 2,
+    "search_corridor_priority_uses_actual_coverage": true
+  },
+  "l_strike_v4_precision": {
+    "enabled": false,
+    "scope": "L dark-target terminal phase only",
+    "distance_threshold_m": 5000.0,
+    "clears_vertical_acceleration": true,
+    "prior_distance_factor": 1.0,
+    "prior_reserve_m": 0.0,
+    "uses_hidden_target_truth": false,
+    "events": []
+  },
+  "new_public_interface": {
+    "input_scope": "per-agent public initial state and isolated runtime observation",
+    "communication_scope": "current commRangeInfo connected component",
+    "output_action_types": [
+      1,
+      2,
+      3
+    ],
+    "target_id_actions_emitted": 0,
+    "waypoint_boundary_projection": "clip final submitted coordinate only; retain true internal track",
+    "clamp_counts": {},
+    "clamp_by_target": {},
+    "max_projection_distance_m": 0.0,
+    "examples": []
+  }
+}

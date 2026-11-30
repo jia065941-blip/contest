@@ -1,0 +1,309 @@
+{
+  "status": "complete",
+  "variant": "j431_l_phase_v2f",
+  "maps": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "expected_games": 60,
+  "completed_games": 60,
+  "failed_games": 0,
+  "mean_score_completed": 92.87494510320597,
+  "population_std_completed": 7.651597370227908,
+  "dark": {
+    "total": 750,
+    "discovered": 695,
+    "destroyed": 668,
+    "discovery_rate": 0.9266666666666666,
+    "conversion_rate_of_discovered": 0.9611510791366906
+  },
+  "v2f_commitment_releases": 69,
+  "runs": [
+    {
+      "path": "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed0_20261129",
+      "seed": 0,
+      "status": "complete",
+      "completed": 12,
+      "failed": 0,
+      "total": 12,
+      "mean_score_completed": 92.58344312692138,
+      "active": {}
+    },
+    {
+      "path": "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed1_20261129",
+      "seed": 1,
+      "status": "complete",
+      "completed": 12,
+      "failed": 0,
+      "total": 12,
+      "mean_score_completed": 93.22299077733861,
+      "active": {}
+    },
+    {
+      "path": "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed2_20261129",
+      "seed": 2,
+      "status": "complete",
+      "completed": 12,
+      "failed": 0,
+      "total": 12,
+      "mean_score_completed": 94.30994729907775,
+      "active": {}
+    },
+    {
+      "path": "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed3_20261129",
+      "seed": 3,
+      "status": "complete",
+      "completed": 12,
+      "failed": 0,
+      "total": 12,
+      "mean_score_completed": 91.79292929292929,
+      "active": {}
+    },
+    {
+      "path": "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed4_20261129",
+      "seed": 4,
+      "status": "complete",
+      "completed": 12,
+      "failed": 0,
+      "total": 12,
+      "mean_score_completed": 92.46541501976286,
+      "active": {}
+    }
+  ],
+  "per_map": {
+    "E01": {
+      "completed_seeds": 5,
+      "mean_score": 97.27272727272728,
+      "population_std": 4.406981688560298,
+      "minimum_score": 88.63636363636364,
+      "maximum_score": 100.0,
+      "dark_total": 50,
+      "dark_discovered": 50,
+      "dark_destroyed": 49,
+      "v2f_commitment_releases": 2,
+      "scores_by_seed": {
+        "0": 100.0,
+        "1": 97.72727272727273,
+        "2": 100.0,
+        "3": 88.63636363636364,
+        "4": 100.0
+      }
+    },
+    "E02": {
+      "completed_seeds": 5,
+      "mean_score": 96.81818181818183,
+      "population_std": 1.8181818181818243,
+      "minimum_score": 93.18181818181817,
+      "maximum_score": 97.72727272727273,
+      "dark_total": 50,
+      "dark_discovered": 46,
+      "dark_destroyed": 45,
+      "v2f_commitment_releases": 6,
+      "scores_by_seed": {
+        "0": 97.72727272727273,
+        "1": 93.18181818181817,
+        "2": 97.72727272727273,
+        "3": 97.72727272727273,
+        "4": 97.72727272727273
+      }
+    },
+    "E03": {
+      "completed_seeds": 5,
+      "mean_score": 99.0909090909091,
+      "population_std": 1.113404428537805,
+      "minimum_score": 97.72727272727273,
+      "maximum_score": 100.0,
+      "dark_total": 50,
+      "dark_discovered": 50,
+      "dark_destroyed": 48,
+      "v2f_commitment_releases": 11,
+      "scores_by_seed": {
+        "0": 100.0,
+        "1": 97.72727272727273,
+        "2": 97.72727272727273,
+        "3": 100.0,
+        "4": 100.0
+      }
+    },
+    "E04": {
+      "completed_seeds": 5,
+      "mean_score": 98.63636363636364,
+      "population_std": 1.818181818181818,
+      "minimum_score": 95.45454545454545,
+      "maximum_score": 100.0,
+      "dark_total": 50,
+      "dark_discovered": 49,
+      "dark_destroyed": 49,
+      "v2f_commitment_releases": 0,
+      "scores_by_seed": {
+        "0": 97.72727272727273,
+        "1": 95.45454545454545,
+        "2": 100.0,
+        "3": 100.0,
+        "4": 100.0
+      }
+    },
+    "E05": {
+      "completed_seeds": 5,
+      "mean_score": 89.54545454545455,
+      "population_std": 4.8956043701222764,
+      "minimum_score": 84.0909090909091,
+      "maximum_score": 95.45454545454545,
+      "dark_total": 50,
+      "dark_discovered": 41,
+      "dark_destroyed": 38,
+      "v2f_commitment_releases": 9,
+      "scores_by_seed": {
+        "0": 95.45454545454545,
+        "1": 95.45454545454545,
+        "2": 86.36363636363636,
+        "3": 84.0909090909091,
+        "4": 86.36363636363636
+      }
+    },
+    "E06": {
+      "completed_seeds": 5,
+      "mean_score": 95.45454545454545,
+      "population_std": 4.767312946227964,
+      "minimum_score": 86.36363636363636,
+      "maximum_score": 100.0,
+      "dark_total": 50,
+      "dark_discovered": 46,
+      "dark_destroyed": 45,
+      "v2f_commitment_releases": 4,
+      "scores_by_seed": {
+        "0": 95.45454545454545,
+        "1": 100.0,
+        "2": 97.72727272727273,
+        "3": 97.72727272727273,
+        "4": 86.36363636363636
+      }
+    },
+    "M01": {
+      "completed_seeds": 5,
+      "mean_score": 84.92753623188405,
+      "population_std": 6.8958708715190244,
+      "minimum_score": 72.46376811594203,
+      "maximum_score": 91.30434782608695,
+      "dark_total": 75,
+      "dark_discovered": 71,
+      "dark_destroyed": 66,
+      "v2f_commitment_releases": 12,
+      "scores_by_seed": {
+        "0": 72.46376811594203,
+        "1": 82.6086956521739,
+        "2": 91.30434782608695,
+        "3": 88.40579710144928,
+        "4": 89.85507246376811
+      }
+    },
+    "M02": {
+      "completed_seeds": 5,
+      "mean_score": 95.65217391304347,
+      "population_std": 3.666408881354641,
+      "minimum_score": 88.40579710144928,
+      "maximum_score": 98.55072463768117,
+      "dark_total": 75,
+      "dark_discovered": 69,
+      "dark_destroyed": 65,
+      "v2f_commitment_releases": 6,
+      "scores_by_seed": {
+        "0": 97.10144927536231,
+        "1": 97.10144927536231,
+        "2": 98.55072463768117,
+        "3": 88.40579710144928,
+        "4": 97.10144927536231
+      }
+    },
+    "M03": {
+      "completed_seeds": 5,
+      "mean_score": 90.14492753623188,
+      "population_std": 3.2276894856985643,
+      "minimum_score": 84.05797101449275,
+      "maximum_score": 92.7536231884058,
+      "dark_total": 75,
+      "dark_discovered": 66,
+      "dark_destroyed": 60,
+      "v2f_commitment_releases": 9,
+      "scores_by_seed": {
+        "0": 92.7536231884058,
+        "1": 91.30434782608695,
+        "2": 92.7536231884058,
+        "3": 89.85507246376811,
+        "4": 84.05797101449275
+      }
+    },
+    "M04": {
+      "completed_seeds": 5,
+      "mean_score": 75.07246376811594,
+      "population_std": 3.478260869565213,
+      "minimum_score": 68.11594202898551,
+      "maximum_score": 76.81159420289855,
+      "dark_total": 75,
+      "dark_discovered": 70,
+      "dark_destroyed": 69,
+      "v2f_commitment_releases": 6,
+      "scores_by_seed": {
+        "0": 68.11594202898551,
+        "1": 76.81159420289855,
+        "2": 76.81159420289855,
+        "3": 76.81159420289855,
+        "4": 76.81159420289855
+      }
+    },
+    "M05": {
+      "completed_seeds": 5,
+      "mean_score": 96.52173913043478,
+      "population_std": 1.965892748731963,
+      "minimum_score": 92.7536231884058,
+      "maximum_score": 98.55072463768117,
+      "dark_total": 75,
+      "dark_discovered": 72,
+      "dark_destroyed": 69,
+      "v2f_commitment_releases": 4,
+      "scores_by_seed": {
+        "0": 97.10144927536231,
+        "1": 97.10144927536231,
+        "2": 98.55072463768117,
+        "3": 92.7536231884058,
+        "4": 97.10144927536231
+      }
+    },
+    "M06": {
+      "completed_seeds": 5,
+      "mean_score": 95.36231884057972,
+      "population_std": 1.4199940537873454,
+      "minimum_score": 94.20289855072464,
+      "maximum_score": 97.10144927536231,
+      "dark_total": 75,
+      "dark_discovered": 65,
+      "dark_destroyed": 65,
+      "v2f_commitment_releases": 0,
+      "scores_by_seed": {
+        "0": 97.10144927536231,
+        "1": 94.20289855072464,
+        "2": 94.20289855072464,
+        "3": 97.10144927536231,
+        "4": 94.20289855072464
+      }
+    }
+  },
+  "updated_at_epoch": 1795982947.9036682
+}

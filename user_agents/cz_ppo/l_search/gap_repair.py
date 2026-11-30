@@ -53,6 +53,8 @@ class ComponentGapRepair:
         split_oversized_holes: bool = False,
         powered_deadline_step: int | None = None,
         powered_turn_reserve_steps: int = 20,
+        extraction_corridor_priority: bool = False,
+        extraction_priority_steps: int = 250,
     ):
         self.enabled = bool(enabled)
         self.adapter = adapter
@@ -77,6 +79,8 @@ class ComponentGapRepair:
             None if powered_deadline_step is None else int(powered_deadline_step)
         )
         self.powered_turn_reserve_steps = max(0, int(powered_turn_reserve_steps))
+        self.extraction_corridor_priority = bool(extraction_corridor_priority)
+        self.extraction_priority_steps = max(1, int(extraction_priority_steps))
         self.x_min, self.x_max = float(adapter.x_min), float(adapter.x_max)
         self.y_min, self.y_max = float(adapter.y_min), float(adapter.y_max)
         self.nx = max(1, int((self.x_max - self.x_min) // self.cell_size_m))
@@ -94,6 +98,7 @@ class ComponentGapRepair:
         self.timed_out: set[str] = set()
         self._triggered_components: set[tuple[str, ...]] = set()
         self._last_trigger_step: dict[tuple[str, ...], int] = {}
+        self.extraction_corridors: list[dict] = []
         self.metrics = {
             "observation_calls": 0,
             "covered_cell_writes": 0,
@@ -110,6 +115,9 @@ class ComponentGapRepair:
             "oversized_holes_split": 0,
             "powered_deadline_rejections": 0,
             "repeat_component_triggers": 0,
+            "search_extractions": 0,
+            "extraction_corridor_cells": 0,
+            "extraction_corridor_prioritized_assignments": 0,
         }
 
     def observe(self, step: int, current: dict[str, dict]) -> None:
@@ -159,6 +167,89 @@ class ComponentGapRepair:
                     if inside:
                         cells.add((ix, iy))
             self.metrics["covered_cell_writes"] += len(cells) - before
+
+    def note_search_extraction(
+        self,
+        step: int,
+        unit_key: str,
+        position,
+        waypoints,
+        waypoint_index: int = 0,
+    ) -> None:
+        """Record the remaining legal search corridor when an L is retasked.
+
+        The corridor is only a priority mask.  A cell is repairable only when
+        the normal per-unit swept-coverage ledger still proves it unseen.
+        """
+
+        if not self.enabled or not self.extraction_corridor_priority:
+            return
+        remaining = list(waypoints or [])[max(0, int(waypoint_index)):]
+        old_points = [list(position[:2])] + [list(point[:2]) for point in remaining]
+        if len(old_points) < 2:
+            return
+        points = [self.adapter.to_new_point(point)[:2] for point in old_points]
+        cells: set[tuple[int, int]] = set()
+        half_step = max(1.0, self.cell_size_m / 2.0)
+        corridor_radius_cells = max(1, int(2000.0 // self.cell_size_m))
+        for first, second in zip(points, points[1:]):
+            x0, y0 = float(first[0]), float(first[1])
+            x1, y1 = float(second[0]), float(second[1])
+            samples = max(1, int(ceil(hypot(x1 - x0, y1 - y0) / half_step)))
+            for index in range(samples + 1):
+                ratio = index / samples
+                x = x0 + (x1 - x0) * ratio
+                y = y0 + (y1 - y0) * ratio
+                ix = int((x - self.x_min) // self.cell_size_m)
+                iy = int((y - self.y_min) // self.cell_size_m)
+                for dx in range(-corridor_radius_cells, corridor_radius_cells + 1):
+                    for dy in range(-corridor_radius_cells, corridor_radius_cells + 1):
+                        cell = (ix + dx, iy + dy)
+                        if 0 <= cell[0] < self.nx and 0 <= cell[1] < self.ny:
+                            cells.add(cell)
+        if not cells:
+            return
+        self.extraction_corridors.append({
+            "step": int(step),
+            "unit_key": str(unit_key),
+            "cells": cells,
+        })
+        self.metrics["search_extractions"] += 1
+        self.metrics["extraction_corridor_cells"] += len(cells)
+
+    def _active_extraction_debt(self, step: int) -> set[tuple[int, int]]:
+        if not self.extraction_corridor_priority:
+            return set()
+        cutoff = int(step) - self.extraction_priority_steps
+        self.extraction_corridors = [
+            row for row in self.extraction_corridors if int(row["step"]) >= cutoff
+        ]
+        debt: set[tuple[int, int]] = set()
+        for row in self.extraction_corridors:
+            debt.update(row["cells"])
+        covered: set[tuple[int, int]] = set()
+        for cells in self.covered_by_unit.values():
+            covered.update(cells)
+        return debt - covered
+
+    def _hole_priority(
+        self,
+        step: int,
+        cells: list[tuple[int, int]],
+        debt: set[tuple[int, int]] | None = None,
+    ):
+        if not self.extraction_corridor_priority:
+            return (-len(cells), min(cells))
+        if debt is None:
+            debt = self._active_extraction_debt(step)
+        overlap = sum(cell in debt for cell in cells)
+        return (
+            overlap == 0,
+            -overlap,
+            -max(cell[0] for cell in cells),
+            -len(cells),
+            min(cells),
+        )
 
     def assign(
         self,
@@ -243,7 +334,10 @@ class ComponentGapRepair:
                 self.metrics["oversized_holes_split"] += int(bool(pieces))
             else:
                 self.metrics["holes_rejected_geometry"] += 1
-        feasible_holes.sort(key=lambda cells: (-len(cells), min(cells)))
+        extraction_debt = self._active_extraction_debt(step)
+        feasible_holes.sort(
+            key=lambda cells: self._hole_priority(step, cells, extraction_debt)
+        )
         if not feasible_holes:
             return ()
 
@@ -285,6 +379,9 @@ class ComponentGapRepair:
             self.completed.discard(key)
             self.timed_out.discard(key)
             created.append(assignment)
+            if self.extraction_corridor_priority:
+                if any(cell in extraction_debt for cell in hole):
+                    self.metrics["extraction_corridor_prioritized_assignments"] += 1
             available.remove(key)
         if created:
             if component_signature in self._triggered_components:
@@ -453,6 +550,8 @@ class ComponentGapRepair:
             "repeat_cooldown_steps": self.repeat_cooldown_steps,
             "split_oversized_holes": self.split_oversized_holes,
             "powered_deadline_step": self.powered_deadline_step,
+            "extraction_corridor_priority": self.extraction_corridor_priority,
+            "extraction_priority_steps": self.extraction_priority_steps,
             "uses_hidden_target_truth": False,
             "representative_policy": "feasible eastbound short scan segment",
             "completed_unit_keys": sorted(self.completed),
@@ -470,6 +569,14 @@ class ComponentGapRepair:
                     "route_distance_m": row.route_distance_m,
                 }
                 for row in self.assignment_history
+            ],
+            "extraction_corridors": [
+                {
+                    "step": int(row["step"]),
+                    "unit_key": row["unit_key"],
+                    "cell_count": len(row["cells"]),
+                }
+                for row in self.extraction_corridors
             ],
             "metrics": dict(self.metrics),
         }

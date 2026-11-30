@@ -1,0 +1,82 @@
+{
+  "map": "M01",
+  "artifact": "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed2_20261129/M01",
+  "command": [
+    "/home/ubuntu/yunpan/contest-cz/releases/merged_hp_seed2_20261101/.venv/bin/python",
+    "-B",
+    "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed2_20261129/frozen_workspace/tools/run_cz_ultra.py",
+    "--map",
+    "M01",
+    "--seed",
+    "2",
+    "--out",
+    "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed2_20261129/M01"
+  ],
+  "exit_code": 0,
+  "score": 91.30434782608695,
+  "steps": 1450,
+  "elapsed_seconds": 3339.601550122956,
+  "objectives": {
+    "mother": {
+      "total": 6,
+      "discovered": 6,
+      "destroyed": 5,
+      "missing_weight": 5.0
+    },
+    "sentinel": {
+      "total": 12,
+      "discovered": 12,
+      "destroyed": 12,
+      "missing_weight": 0.0
+    },
+    "dark": {
+      "total": 15,
+      "discovered": 15,
+      "destroyed": 14,
+      "missing_weight": 1.0
+    }
+  },
+  "units": {
+    "H": {
+      "total": 24,
+      "terminal_reasons": {
+        "objective_impact": 23,
+        "terminated_without_objective_hit": 1
+      }
+    },
+    "M": {
+      "total": 37,
+      "terminal_reasons": {
+        "terminated_without_objective_hit": 37
+      }
+    },
+    "L": {
+      "total": 98,
+      "terminal_reasons": {
+        "objective_impact": 29,
+        "terminated_without_objective_hit": 65,
+        "intercepted": 4
+      }
+    }
+  },
+  "attribution_summary": {
+    "objective_count": 33,
+    "destroyed_count": 31,
+    "missed_count": 2,
+    "missing_weight": 6.0,
+    "missing_weight_by_kind": {
+      "mother": 5.0,
+      "dark": 1.0
+    },
+    "missed_primary_causes": {
+      "hit_but_insufficient_damage": 1,
+      "dispatched_but_did_not_reach_damage_radius": 1
+    },
+    "red_terminal_reasons": {
+      "objective_impact": 52,
+      "terminated_without_objective_hit": 103,
+      "intercepted": 4
+    }
+  },
+  "status": "complete"
+}

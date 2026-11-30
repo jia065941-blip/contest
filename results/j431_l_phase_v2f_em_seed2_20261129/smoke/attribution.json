@@ -1,0 +1,8114 @@
+{
+  "status": "complete",
+  "map": "E01",
+  "seed": 2,
+  "steps": 50,
+  "termination_reason": "smoke_limit",
+  "truth_scope": {
+    "mode": "trusted_post_hoc_evaluator",
+    "fed_back_to_red_policy": false,
+    "red_runtime_observation_unchanged": true,
+    "note": "Engine health and hit relations are used only after actions for attribution."
+  },
+  "summary": {
+    "objective_count": 21,
+    "destroyed_count": 0,
+    "missed_count": 21,
+    "missing_weight": 44.0,
+    "missing_weight_by_kind": {
+      "mother": 20.0,
+      "sentinel": 14.0,
+      "dark": 10.0
+    },
+    "missed_primary_causes": {
+      "dispatched_but_did_not_reach_damage_radius": 11,
+      "undiscovered_or_uncovered": 10
+    },
+    "red_terminal_reasons": {
+      "survived_to_end": 104
+    }
+  },
+  "objectives": [
+    {
+      "id": 52,
+      "name": "母巢_52",
+      "type": 9400,
+      "kind": "mother",
+      "weight": 5.0,
+      "position": [
+        37944.125376,
+        10069.392329,
+        0.0
+      ],
+      "initial_health": 24.0,
+      "final_health": 24.0,
+      "public_at_initialization": true,
+      "discovered_step": 0,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 5.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 12,
+      "assigned_unit_ids": [
+        2581,
+        2582,
+        2621,
+        2622,
+        2623,
+        2624
+      ],
+      "assigned_roles": {
+        "H": 2,
+        "M": 4
+      },
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "dispatched_but_did_not_reach_damage_radius",
+      "contributing_causes": []
+    },
+    {
+      "id": 53,
+      "name": "母巢_53",
+      "type": 9400,
+      "kind": "mother",
+      "weight": 5.0,
+      "position": [
+        35075.954496,
+        -7330.95225,
+        0.0
+      ],
+      "initial_health": 24.0,
+      "final_health": 24.0,
+      "public_at_initialization": true,
+      "discovered_step": 0,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 5.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 12,
+      "assigned_unit_ids": [
+        2578,
+        2580,
+        2617,
+        2618,
+        2619,
+        2620
+      ],
+      "assigned_roles": {
+        "H": 2,
+        "M": 4
+      },
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "dispatched_but_did_not_reach_damage_radius",
+      "contributing_causes": []
+    },
+    {
+      "id": 54,
+      "name": "哨卫巢_54",
+      "type": 9600,
+      "kind": "sentinel",
+      "weight": 2.0,
+      "position": [
+        18215.163461,
+        35166.91896,
+        0.0
+      ],
+      "initial_health": 12.0,
+      "final_health": 12.0,
+      "public_at_initialization": true,
+      "discovered_step": 0,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 2.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 2,
+      "assigned_unit_ids": [
+        2589
+      ],
+      "assigned_roles": {
+        "H": 1
+      },
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "dispatched_but_did_not_reach_damage_radius",
+      "contributing_causes": []
+    },
+    {
+      "id": 106,
+      "name": "哨卫巢_106",
+      "type": 9600,
+      "kind": "sentinel",
+      "weight": 2.0,
+      "position": [
+        18350.920337,
+        28144.415751,
+        0.0
+      ],
+      "initial_health": 12.0,
+      "final_health": 12.0,
+      "public_at_initialization": true,
+      "discovered_step": 0,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 2.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 2,
+      "assigned_unit_ids": [
+        2590
+      ],
+      "assigned_roles": {
+        "H": 1
+      },
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "dispatched_but_did_not_reach_damage_radius",
+      "contributing_causes": []
+    },
+    {
+      "id": 168,
+      "name": "暗巢_168",
+      "type": 9500,
+      "kind": "dark",
+      "weight": 1.0,
+      "position": [
+        29255.128769,
+        29574.88725,
+        0.0
+      ],
+      "initial_health": 2.0,
+      "final_health": 2.0,
+      "public_at_initialization": false,
+      "discovered_step": null,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 1.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 0,
+      "assigned_unit_ids": [],
+      "assigned_roles": {},
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "undiscovered_or_uncovered",
+      "contributing_causes": [
+        "no_legal_red_detection"
+      ]
+    },
+    {
+      "id": 2552,
+      "name": "target_added_2552",
+      "type": 9400,
+      "kind": "mother",
+      "weight": 5.0,
+      "position": [
+        48805.371134,
+        -31403.527399,
+        0.0
+      ],
+      "initial_health": 24.0,
+      "final_health": 24.0,
+      "public_at_initialization": true,
+      "discovered_step": 0,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 5.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 12,
+      "assigned_unit_ids": [
+        2583,
+        2584,
+        2625,
+        2626,
+        2627,
+        2628
+      ],
+      "assigned_roles": {
+        "H": 2,
+        "M": 4
+      },
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "dispatched_but_did_not_reach_damage_radius",
+      "contributing_causes": []
+    },
+    {
+      "id": 2553,
+      "name": "site_added_2553",
+      "type": 9600,
+      "kind": "sentinel",
+      "weight": 2.0,
+      "position": [
+        8046.817528,
+        11282.550006,
+        0.0
+      ],
+      "initial_health": 12.0,
+      "final_health": 12.0,
+      "public_at_initialization": true,
+      "discovered_step": 0,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 2.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 2,
+      "assigned_unit_ids": [
+        2586
+      ],
+      "assigned_roles": {
+        "H": 1
+      },
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "dispatched_but_did_not_reach_damage_radius",
+      "contributing_causes": []
+    },
+    {
+      "id": 2555,
+      "name": "site_added_2555",
+      "type": 9600,
+      "kind": "sentinel",
+      "weight": 2.0,
+      "position": [
+        6705.113766,
+        -9663.027852,
+        0.0
+      ],
+      "initial_health": 12.0,
+      "final_health": 12.0,
+      "public_at_initialization": true,
+      "discovered_step": 0,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 2.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 14,
+      "assigned_unit_ids": [
+        2585,
+        2629,
+        2630,
+        2631,
+        2632,
+        2633,
+        2634
+      ],
+      "assigned_roles": {
+        "H": 1,
+        "M": 6
+      },
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "dispatched_but_did_not_reach_damage_radius",
+      "contributing_causes": []
+    },
+    {
+      "id": 2557,
+      "name": "site_added_2557",
+      "type": 9600,
+      "kind": "sentinel",
+      "weight": 2.0,
+      "position": [
+        17049.157345,
+        -29981.251728,
+        0.0
+      ],
+      "initial_health": 12.0,
+      "final_health": 12.0,
+      "public_at_initialization": true,
+      "discovered_step": 0,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 2.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 2,
+      "assigned_unit_ids": [
+        2588
+      ],
+      "assigned_roles": {
+        "H": 1
+      },
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "dispatched_but_did_not_reach_damage_radius",
+      "contributing_causes": []
+    },
+    {
+      "id": 2570,
+      "name": "ship_added_2570",
+      "type": 9500,
+      "kind": "dark",
+      "weight": 1.0,
+      "position": [
+        18911.08519,
+        9256.663374,
+        0.0
+      ],
+      "initial_health": 2.0,
+      "final_health": 2.0,
+      "public_at_initialization": false,
+      "discovered_step": null,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 1.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 0,
+      "assigned_unit_ids": [],
+      "assigned_roles": {},
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "undiscovered_or_uncovered",
+      "contributing_causes": [
+        "no_legal_red_detection"
+      ]
+    },
+    {
+      "id": 2573,
+      "name": "ship_added_2573",
+      "type": 9500,
+      "kind": "dark",
+      "weight": 1.0,
+      "position": [
+        17241.174348,
+        -10949.09056,
+        0.0
+      ],
+      "initial_health": 2.0,
+      "final_health": 2.0,
+      "public_at_initialization": false,
+      "discovered_step": null,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 1.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 0,
+      "assigned_unit_ids": [],
+      "assigned_roles": {},
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "undiscovered_or_uncovered",
+      "contributing_causes": [
+        "no_legal_red_detection"
+      ]
+    },
+    {
+      "id": 2575,
+      "name": "ship_added_2575",
+      "type": 9500,
+      "kind": "dark",
+      "weight": 1.0,
+      "position": [
+        30599.854434,
+        -32216.256354,
+        0.0
+      ],
+      "initial_health": 2.0,
+      "final_health": 2.0,
+      "public_at_initialization": false,
+      "discovered_step": null,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 1.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 0,
+      "assigned_unit_ids": [],
+      "assigned_roles": {},
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "undiscovered_or_uncovered",
+      "contributing_causes": [
+        "no_legal_red_detection"
+      ]
+    },
+    {
+      "id": 2883,
+      "name": "暗巢_2883",
+      "type": 9500,
+      "kind": "dark",
+      "weight": 1.0,
+      "position": [
+        6685.441882,
+        15189.17046,
+        0.0
+      ],
+      "initial_health": 2.0,
+      "final_health": 2.0,
+      "public_at_initialization": false,
+      "discovered_step": null,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 1.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 0,
+      "assigned_unit_ids": [],
+      "assigned_roles": {},
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "undiscovered_or_uncovered",
+      "contributing_causes": [
+        "no_legal_red_detection"
+      ]
+    },
+    {
+      "id": 2884,
+      "name": "暗巢_2884",
+      "type": 9500,
+      "kind": "dark",
+      "weight": 1.0,
+      "position": [
+        23945.997016,
+        32582.311503,
+        0.0
+      ],
+      "initial_health": 2.0,
+      "final_health": 2.0,
+      "public_at_initialization": false,
+      "discovered_step": null,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 1.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 0,
+      "assigned_unit_ids": [],
+      "assigned_roles": {},
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "undiscovered_or_uncovered",
+      "contributing_causes": [
+        "no_legal_red_detection"
+      ]
+    },
+    {
+      "id": 2885,
+      "name": "暗巢_2885",
+      "type": 9500,
+      "kind": "dark",
+      "weight": 1.0,
+      "position": [
+        5433.073899,
+        -3024.165211,
+        0.0
+      ],
+      "initial_health": 2.0,
+      "final_health": 2.0,
+      "public_at_initialization": false,
+      "discovered_step": null,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 1.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 0,
+      "assigned_unit_ids": [],
+      "assigned_roles": {},
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "undiscovered_or_uncovered",
+      "contributing_causes": [
+        "no_legal_red_detection"
+      ]
+    },
+    {
+      "id": 2886,
+      "name": "暗巢_2886",
+      "type": 9500,
+      "kind": "dark",
+      "weight": 1.0,
+      "position": [
+        22188.769845,
+        -24151.035761,
+        0.0
+      ],
+      "initial_health": 2.0,
+      "final_health": 2.0,
+      "public_at_initialization": false,
+      "discovered_step": null,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 1.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 0,
+      "assigned_unit_ids": [],
+      "assigned_roles": {},
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "undiscovered_or_uncovered",
+      "contributing_causes": [
+        "no_legal_red_detection"
+      ]
+    },
+    {
+      "id": 2887,
+      "name": "哨卫巢_2887",
+      "type": 9600,
+      "kind": "sentinel",
+      "weight": 2.0,
+      "position": [
+        40339.177276,
+        -5705.861925,
+        0.0
+      ],
+      "initial_health": 12.0,
+      "final_health": 12.0,
+      "public_at_initialization": true,
+      "discovered_step": 0,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 2.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 2,
+      "assigned_unit_ids": [
+        2592
+      ],
+      "assigned_roles": {
+        "H": 1
+      },
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "dispatched_but_did_not_reach_damage_radius",
+      "contributing_causes": []
+    },
+    {
+      "id": 2889,
+      "name": "哨卫巢_2889",
+      "type": 9600,
+      "kind": "sentinel",
+      "weight": 2.0,
+      "position": [
+        36192.857561,
+        -31420.591526,
+        0.0
+      ],
+      "initial_health": 12.0,
+      "final_health": 12.0,
+      "public_at_initialization": true,
+      "discovered_step": 0,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 2.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 2,
+      "assigned_unit_ids": [
+        2591
+      ],
+      "assigned_roles": {
+        "H": 1
+      },
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "dispatched_but_did_not_reach_damage_radius",
+      "contributing_causes": []
+    },
+    {
+      "id": 2891,
+      "name": "母巢_2891",
+      "type": 9400,
+      "kind": "mother",
+      "weight": 5.0,
+      "position": [
+        26874.283296,
+        37813.074866,
+        0.0
+      ],
+      "initial_health": 24.0,
+      "final_health": 24.0,
+      "public_at_initialization": true,
+      "discovered_step": 0,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 5.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 16,
+      "assigned_unit_ids": [
+        2576,
+        2577,
+        2611,
+        2612,
+        2613,
+        2614,
+        2615,
+        2616
+      ],
+      "assigned_roles": {
+        "H": 2,
+        "M": 6
+      },
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "dispatched_but_did_not_reach_damage_radius",
+      "contributing_causes": []
+    },
+    {
+      "id": 2892,
+      "name": "暗巢_2892",
+      "type": 9500,
+      "kind": "dark",
+      "weight": 1.0,
+      "position": [
+        46339.156484,
+        -1705.870572,
+        0.0
+      ],
+      "initial_health": 2.0,
+      "final_health": 2.0,
+      "public_at_initialization": false,
+      "discovered_step": null,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 1.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 0,
+      "assigned_unit_ids": [],
+      "assigned_roles": {},
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "undiscovered_or_uncovered",
+      "contributing_causes": [
+        "no_legal_red_detection"
+      ]
+    },
+    {
+      "id": 2893,
+      "name": "暗巢_2893",
+      "type": 9500,
+      "kind": "dark",
+      "weight": 1.0,
+      "position": [
+        42284.291401,
+        -27621.765126,
+        0.0
+      ],
+      "initial_health": 2.0,
+      "final_health": 2.0,
+      "public_at_initialization": false,
+      "discovered_step": null,
+      "discovered_by": [],
+      "track_refresh_by_unit": {},
+      "health_changes": [],
+      "hit_events": [],
+      "outside_map_distance_m": 0.0,
+      "destroyed": false,
+      "missing_score_weight": 1.0,
+      "damage_delivered": 0.0,
+      "assignment_count": 0,
+      "assigned_unit_ids": [],
+      "assigned_roles": {},
+      "intercepted_assigned_unit_ids": [],
+      "arrived_within_100m_unit_ids": [],
+      "boundary_clamp": {},
+      "primary_cause": "undiscovered_or_uncovered",
+      "contributing_causes": [
+        "no_legal_red_detection"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": 2576,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -22837.23236593778,
+        10408.886381721244,
+        2507.7718100501224
+      ],
+      "final_position": [
+        -13082.021971241438,
+        11570.42134084198,
+        2998.7528956177644
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2576,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2576,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": [
+            12.187477933385674,
+            2.6719665296141204
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2891": {
+          "horizontal_m": 47803.58976740632,
+          "spatial_m": 47897.55435906358,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2577,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -22838.060679914735,
+        8874.821806632694,
+        2530.9964817767964
+      ],
+      "final_position": [
+        -13111.311799213048,
+        10262.614353615554,
+        3020.5803231192754
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2577,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2577,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": [
+            12.187477933385674,
+            2.6719665296141204
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2891": {
+          "horizontal_m": 48557.96216443582,
+          "spatial_m": 48651.82005897822,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2578,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -22838.401680138915,
+        -8159.880419392888,
+        2540.557612562552
+      ],
+      "final_position": [
+        -13229.747998660818,
+        -6013.730429122948,
+        3072.5631016013213
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2578,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 53,
+          "target_ref": "T002",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2578,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 53,
+          "target_ref": "T002",
+          "last_point": [
+            12.261216545925992,
+            2.2637017603412763
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "53": {
+          "horizontal_m": 48323.658458648126,
+          "spatial_m": 48421.241318675384,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2580,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -22840.252074049313,
+        -702.6451190307203,
+        2592.4398605139927
+      ],
+      "final_position": [
+        -13045.79868504704,
+        299.80239038487537,
+        3104.666677887179
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2580,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 53,
+          "target_ref": "T002",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2580,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 53,
+          "target_ref": "T002",
+          "last_point": [
+            12.261216545925992,
+            2.2637017603412763
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "53": {
+          "horizontal_m": 48723.00838001863,
+          "spatial_m": 48821.824021436856,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2581,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -22838.401680138915,
+        8159.880419392888,
+        2540.557612562552
+      ],
+      "final_position": [
+        -12985.188028811976,
+        8483.320043030446,
+        3049.31339302985
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2581,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 52,
+          "target_ref": "T003",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2581,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 52,
+          "target_ref": "T003",
+          "last_point": [
+            12.287003356450624,
+            2.4210636112581083
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "52": {
+          "horizontal_m": 50954.00464322586,
+          "spatial_m": 51045.165308291376,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2582,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -22839.95853628686,
+        3313.3462825495626,
+        2584.209505404718
+      ],
+      "final_position": [
+        -13042.639690791624,
+        4411.798308888088,
+        3089.384749438427
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2582,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 52,
+          "target_ref": "T003",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2582,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 52,
+          "target_ref": "T003",
+          "last_point": [
+            12.287003356450624,
+            2.4210636112581083
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "52": {
+          "horizontal_m": 51299.693781470174,
+          "spatial_m": 51392.634493696394,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2583,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -22814.092578643867,
+        -30566.762423311855,
+        1858.967155441083
+      ],
+      "final_position": [
+        -14099.331549995904,
+        -26044.307960443733,
+        2549.588062579371
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2583,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2552,
+          "target_ref": "T004",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2583,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2552,
+          "target_ref": "T004",
+          "last_point": [
+            12.384653356447496,
+            2.0459988887353346
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2552": {
+          "horizontal_m": 63132.581546714224,
+          "spatial_m": 63184.04270099665,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2584,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -22823.987573500686,
+        -24108.597206920203,
+        2136.4078526650555
+      ],
+      "final_position": [
+        -13782.630765062942,
+        -20271.25469311652,
+        2766.614015172608
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2584,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2552,
+          "target_ref": "T004",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2584,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2552,
+          "target_ref": "T004",
+          "last_point": [
+            12.384653356447496,
+            2.0459988887353346
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2552": {
+          "horizontal_m": 63570.31915379429,
+          "spatial_m": 63630.49292928835,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2585,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -22796.950676914283,
+        39315.04383926751,
+        1378.3341448717752
+      ],
+      "final_position": [
+        -14586.013767655055,
+        33969.20913287763,
+        2164.810934784822
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2585,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2555,
+          "target_ref": "T005",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2585,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2555,
+          "target_ref": "T005",
+          "last_point": [
+            12.00614335644815,
+            2.242611388737279
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2555": {
+          "horizontal_m": 48549.81169849053,
+          "spatial_m": 48598.051631132825,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2586,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -40936.91354030602,
+        40661.360139486176,
+        388.4081150091253
+      ],
+      "final_position": [
+        -31940.151363579138,
+        36733.18518505744,
+        1379.5584234686569
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2586,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2553,
+          "target_ref": "T006",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2586,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2553,
+          "target_ref": "T006",
+          "last_point": [
+            12.018206187478247,
+            2.4320349306270983
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2553": {
+          "horizontal_m": 47399.28809753996,
+          "spatial_m": 47419.35990286411,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2588,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -39043.601887274985,
+        -40668.93761037178,
+        506.5475501808338
+      ],
+      "final_position": [
+        -30355.54141275186,
+        -36136.890505135794,
+        1491.1297204695643
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2588,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2557,
+          "target_ref": "T007",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2588,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2557,
+          "target_ref": "T007",
+          "last_point": [
+            12.099143356444742,
+            2.0588613887327574
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2557": {
+          "horizontal_m": 47802.69190189794,
+          "spatial_m": 47825.94296938688,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2589,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -38645.93769658443,
+        40670.48339597638,
+        530.6476711578667
+      ],
+      "final_position": [
+        -29273.221354928224,
+        37752.47759749904,
+        1447.3795306934976
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2589,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 54,
+          "target_ref": "T008",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2589,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 54,
+          "target_ref": "T008",
+          "last_point": [
+            12.109626545920488,
+            2.6480357396638334
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "54": {
+          "horizontal_m": 47558.71955691856,
+          "spatial_m": 47580.738890852655,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2590,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -37390.666493051875,
+        40675.258660441046,
+        605.0980552705936
+      ],
+      "final_position": [
+        -28120.69083056925,
+        37420.12048930156,
+        1518.7804101021961
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2590,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 106,
+          "target_ref": "T009",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2590,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 106,
+          "target_ref": "T009",
+          "last_point": [
+            12.110847092737709,
+            2.5845269914306908
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "106": {
+          "horizontal_m": 47388.282759579895,
+          "spatial_m": 47412.6147437157,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2591,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -22802.60504364431,
+        -36661.52125374079,
+        1536.8740401055663
+      ],
+      "final_position": [
+        -14326.7625320144,
+        -31733.614711171387,
+        2286.1669777798465
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2591,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2889,
+          "target_ref": "T010",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2591,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2889,
+          "target_ref": "T010",
+          "last_point": [
+            12.271258265515424,
+            2.045844567503545
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2889": {
+          "horizontal_m": 50520.5898407467,
+          "spatial_m": 50572.290409939415,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2592,
+      "role": "H",
+      "type": 21000,
+      "initial_position": [
+        -22840.14936942723,
+        -2040.1272637336228,
+        2589.560178172402
+      ],
+      "final_position": [
+        -13081.82978630318,
+        -702.3786131366886,
+        3103.5848746716047
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2592,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2887,
+          "target_ref": "T011",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2592,
+          "role": "H",
+          "kind": "attack",
+          "target_id": 2887,
+          "target_ref": "T011",
+          "last_point": [
+            12.308536504971386,
+            2.2783984360472083
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2887": {
+          "horizontal_m": 53654.811907253395,
+          "spatial_m": 53744.49813587462,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2611,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22798.31621476777,
+        38690.9449359872,
+        1416.62176195886
+      ],
+      "final_position": [
+        -17249.32315036753,
+        36578.62392260905,
+        1833.984532594867
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2611,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2611,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": [
+            12.187477933385674,
+            2.6719665296141204
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2891": {
+          "horizontal_m": 44140.87125290534,
+          "spatial_m": 44178.95442664258,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2612,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22802.60504364431,
+        36661.52125374079,
+        1536.8740401055663
+      ],
+      "final_position": [
+        -17193.550082582562,
+        34712.609332437336,
+        1940.1620050222614
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2612,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2612,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": [
+            12.187477933385674,
+            2.6719665296141204
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2891": {
+          "horizontal_m": 44176.76793527709,
+          "spatial_m": 44219.35157612623,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2613,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22793.798199410423,
+        40719.18514906682,
+        1289.9434413585811
+      ],
+      "final_position": [
+        -17308.605827720814,
+        38447.85373043876,
+        1722.0138657153584
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2613,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2613,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": [
+            12.187477933385674,
+            2.6719665296141204
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2891": {
+          "horizontal_m": 44187.44884608915,
+          "spatial_m": 44220.99012097605,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2614,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22806.664292408484,
+        34630.97531912074,
+        1650.6892389646732
+      ],
+      "final_position": [
+        -17141.61926470644,
+        32849.60790584625,
+        2040.5799336421303
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2614,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2614,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": [
+            12.187477933385674,
+            2.6719665296141204
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2891": {
+          "horizontal_m": 44294.87196615587,
+          "spatial_m": 44341.84985951448,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2615,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22810.49358812054,
+        32599.368525038568,
+        1758.0569018690846
+      ],
+      "final_position": [
+        -17093.843390773432,
+        30989.40013015767,
+        2135.2708088973536
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2615,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2615,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": [
+            12.187477933385674,
+            2.6719665296141204
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2891": {
+          "horizontal_m": 44494.47944683398,
+          "spatial_m": 44545.68534293822,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2616,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22814.092578643867,
+        30566.762423311855,
+        1858.967155441083
+      ],
+      "final_position": [
+        -17050.514142077154,
+        29131.750036572725,
+        2224.265673921816
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2616,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2616,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2891,
+          "target_ref": "T001",
+          "last_point": [
+            12.187477933385674,
+            2.6719665296141204
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2891": {
+          "horizontal_m": 44774.47074807406,
+          "spatial_m": 44829.68423442582,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2617,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22839.217218097365,
+        -6120.130323132928,
+        2563.4240640442817
+      ],
+      "final_position": [
+        -17028.93964440244,
+        -4841.90747736388,
+        2873.5394814801402
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2617,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 53,
+          "target_ref": "T002",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2617,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 53,
+          "target_ref": "T002",
+          "last_point": [
+            12.261216545925992,
+            2.2637017603412763
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "53": {
+          "horizontal_m": 52164.31095358906,
+          "spatial_m": 52243.39734755347,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2618,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22837.353260845997,
+        -10199.37913733342,
+        2511.1615205161274
+      ],
+      "final_position": [
+        -17118.62995835663,
+        -8560.857754499291,
+        2831.9880584265106
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2618,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 53,
+          "target_ref": "T002",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2618,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 53,
+          "target_ref": "T002",
+          "last_point": [
+            12.261216545925992,
+            2.2637017603412763
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "53": {
+          "horizontal_m": 52209.07309953859,
+          "spatial_m": 52285.82475466973,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2619,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22839.79979918367,
+        -4080.1916572593886,
+        2579.7587569989264
+      ],
+      "final_position": [
+        -16991.621546480797,
+        -2987.6396578938065,
+        2885.9360784623773
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2619,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 53,
+          "target_ref": "T002",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2619,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 53,
+          "target_ref": "T002",
+          "last_point": [
+            12.261216545925992,
+            2.2637017603412763
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "53": {
+          "horizontal_m": 52248.41470525463,
+          "spatial_m": 52328.05620564593,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2620,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22836.07205730704,
+        -12238.563703203177,
+        2475.2385101176797
+      ],
+      "final_position": [
+        -17170.296745153366,
+        -10426.238810161503,
+        2802.776635881141
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2620,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 53,
+          "target_ref": "T002",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2620,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 53,
+          "target_ref": "T002",
+          "last_point": [
+            12.261216545925992,
+            2.2637017603412763
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "53": {
+          "horizontal_m": 52337.8597923457,
+          "spatial_m": 52412.85266529459,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2621,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22836.07205730704,
+        12238.563703203177,
+        2475.2385101176797
+      ],
+      "final_position": [
+        -16886.883034990216,
+        12037.116654547068,
+        2781.8442818254234
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2621,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 52,
+          "target_ref": "T003",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2621,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 52,
+          "target_ref": "T003",
+          "last_point": [
+            12.287003356450624,
+            2.4210636112581083
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "52": {
+          "horizontal_m": 54866.304982087415,
+          "spatial_m": 54936.78257775709,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2622,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22839.217218097365,
+        6120.130323132928,
+        2563.4240640442817
+      ],
+      "final_position": [
+        -16899.228575227815,
+        6513.594322427045,
+        2862.0272883222437
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2622,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 52,
+          "target_ref": "T003",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2622,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 52,
+          "target_ref": "T003",
+          "last_point": [
+            12.287003356450624,
+            2.4210636112581083
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "52": {
+          "horizontal_m": 54958.50409248058,
+          "spatial_m": 55032.97531737046,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2623,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22834.558188131945,
+        14277.371395951206,
+        2432.7919070095754
+      ],
+      "final_position": [
+        -16895.606131931723,
+        13878.185574261224,
+        2744.123067476228
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2623,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 52,
+          "target_ref": "T003",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2623,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 52,
+          "target_ref": "T003",
+          "last_point": [
+            12.287003356450624,
+            2.4210636112581083
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "52": {
+          "horizontal_m": 54971.83877083963,
+          "spatial_m": 55040.28769234989,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2624,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22839.79979918367,
+        4080.1916572593886,
+        2579.7587569989264
+      ],
+      "final_position": [
+        -16916.084092003537,
+        4670.286596741364,
+        2877.7792439996265
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2624,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 52,
+          "target_ref": "T003",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2624,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 52,
+          "target_ref": "T003",
+          "last_point": [
+            12.287003356450624,
+            2.4210636112581083
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "52": {
+          "horizontal_m": 55125.24762376431,
+          "spatial_m": 55200.31285199866,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2625,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22810.49358812054,
+        -32599.368525038568,
+        1758.0569018690846
+      ],
+      "final_position": [
+        -17736.977615172804,
+        -29514.115800309934,
+        2188.039277461823
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2625,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2552,
+          "target_ref": "T004",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2625,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2552,
+          "target_ref": "T004",
+          "last_point": [
+            12.384653356447496,
+            2.0459988887353346
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2552": {
+          "horizontal_m": 66569.16743692836,
+          "spatial_m": 66605.11668877638,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2626,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22817.46093272011,
+        -28533.218723387305,
+        1953.410711696837
+      ],
+      "final_position": [
+        -17604.499276182825,
+        -25686.400635233113,
+        2357.8526793756523
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2626,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2552,
+          "target_ref": "T004",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2626,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2552,
+          "target_ref": "T004",
+          "last_point": [
+            12.384653356447496,
+            2.0459988887353346
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2552": {
+          "horizontal_m": 66655.50559653911,
+          "spatial_m": 66697.19556014251,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2627,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22806.664292408484,
+        -34630.97531912074,
+        1650.6892389646732
+      ],
+      "final_position": [
+        -17804.077421812337,
+        -31433.674771904403,
+        2094.1557500316762
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2627,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2552,
+          "target_ref": "T004",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2627,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2552,
+          "target_ref": "T004",
+          "last_point": [
+            12.384653356447496,
+            2.0459988887353346
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2552": {
+          "horizontal_m": 66609.45537814811,
+          "spatial_m": 66642.3666602477,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2628,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22820.5983400682,
+        -26498.79927500668,
+        2041.3788708242587
+      ],
+      "final_position": [
+        -17539.595878451983,
+        -23778.571430622767,
+        2433.831068131048
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2628,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2552,
+          "target_ref": "T004",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2628,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2552,
+          "target_ref": "T004",
+          "last_point": [
+            12.384653356447496,
+            2.0459988887353346
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2552": {
+          "horizontal_m": 66781.69360987362,
+          "spatial_m": 66826.0288740191,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2629,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22816.549981299868,
+        -29097.232483276806,
+        1927.8690109859222
+      ],
+      "final_position": [
+        -17820.932084293174,
+        -25872.7554820811,
+        2344.2629165526478
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2629,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2555,
+          "target_ref": "T005",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2629,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2555,
+          "target_ref": "T005",
+          "last_point": [
+            12.00614335644815,
+            2.242611388737279
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2555": {
+          "horizontal_m": 29398.676754100645,
+          "spatial_m": 29491.99490563535,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2630,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22814.862385599343,
+        -30114.14827768095,
+        1880.551378732361
+      ],
+      "final_position": [
+        -17867.59292857692,
+        -26816.90553525241,
+        2303.8439430863596
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2630,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2555,
+          "target_ref": "T005",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2630,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2555,
+          "target_ref": "T005",
+          "last_point": [
+            12.00614335644815,
+            2.242611388737279
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2555": {
+          "horizontal_m": 29967.873362480866,
+          "spatial_m": 30056.299352777714,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2631,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22836.411541193138,
+        11732.810404943539,
+        2484.7571250759065
+      ],
+      "final_position": [
+        -16976.24892040799,
+        10848.539467930359,
+        2800.9776845404876
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2631,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2555,
+          "target_ref": "T005",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2631,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2555,
+          "target_ref": "T005",
+          "last_point": [
+            12.00614335644815,
+            2.242611388737279
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2555": {
+          "horizontal_m": 31329.40045077837,
+          "spatial_m": 31454.360724620135,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2632,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22835.756938077924,
+        12689.987174535108,
+        2466.4030433084818
+      ],
+      "final_position": [
+        -16988.587897724752,
+        11721.456910951656,
+        2785.1673416406848
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2632,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2555,
+          "target_ref": "T005",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2632,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2555,
+          "target_ref": "T005",
+          "last_point": [
+            12.00614335644815,
+            2.242611388737279
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2555": {
+          "horizontal_m": 31916.8871775821,
+          "spatial_m": 32038.177916783072,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2633,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22809.79333791533,
+        -32980.25905158614,
+        1738.4229447043501
+      ],
+      "final_position": [
+        -17996.96444492255,
+        -29492.519343174576,
+        2181.732946720999
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2633,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2555,
+          "target_ref": "T005",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2633,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2555,
+          "target_ref": "T005",
+          "last_point": [
+            12.00614335644815,
+            2.242611388737279
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2555": {
+          "horizontal_m": 31676.511814546426,
+          "spatial_m": 31751.556802586976,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2634,
+      "role": "M",
+      "type": 21001,
+      "initial_position": [
+        -22808.095008719192,
+        -33886.213784986954,
+        1690.8043614599853
+      ],
+      "final_position": [
+        -18037.04476207173,
+        -30342.48879827243,
+        2140.6031715131367
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2634,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2555,
+          "target_ref": "T005",
+          "last_point": null,
+          "waypoint_index": null
+        },
+        {
+          "step": 1,
+          "unit_id": 2634,
+          "role": "M",
+          "kind": "attack",
+          "target_id": 2555,
+          "target_ref": "T005",
+          "last_point": [
+            12.00614335644815,
+            2.242611388737279
+          ],
+          "waypoint_index": null
+        }
+      ],
+      "minimum_distance_by_target": {
+        "2555": {
+          "horizontal_m": 32246.155021283383,
+          "spatial_m": 32317.126969991186,
+          "step": 50
+        }
+      }
+    },
+    {
+      "id": 2660,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32745.822537893277,
+        -39008.62791126562,
+        -38.35889291595667
+      ],
+      "final_position": [
+        -28594.215215029555,
+        -36376.58448992996,
+        407.0059603028931
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2660,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2660,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            1.9771999999999998
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2661,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32755.61290655873,
+        -35768.67168505897,
+        152.32361957700923
+      ],
+      "final_position": [
+        -28524.700658573973,
+        -33262.97160382097,
+        581.1053673202172
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2661,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2661,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.0065999999999997
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2663,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32764.5596809154,
+        -32525.91555237648,
+        326.5758332915604
+      ],
+      "final_position": [
+        -28455.532044091822,
+        -30153.998506047017,
+        739.6296667252667
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2663,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2663,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.036
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2664,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32772.66075831552,
+        -29280.610525590844,
+        484.3567959233187
+      ],
+      "final_position": [
+        -28387.2597908064,
+        -27050.041871435613,
+        882.6182580308989
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2664,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2664,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.0654
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2665,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32779.914232169176,
+        -26033.008618768406,
+        625.6293736962601
+      ],
+      "final_position": [
+        -28320.485593008827,
+        -23951.409266302344,
+        1010.1171968216076
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2665,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2665,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.0947999999999998
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2667,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32786.31839319423,
+        -22783.36275015557,
+        750.3602757078595
+      ],
+      "final_position": [
+        -28255.85663196525,
+        -20858.325787135334,
+        1122.1781948916614
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2667,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2667,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.1242
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2668,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32791.87173054068,
+        -19531.926642832677,
+        858.5200758262538
+      ],
+      "final_position": [
+        -28194.05682883528,
+        -17770.92103776687,
+        1218.857350889221
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2668,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2668,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.1536
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2669,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32796.57293277813,
+        -16278.954729626048,
+        950.0832319245674
+      ],
+      "final_position": [
+        -28135.794922686597,
+        -14689.217254857978,
+        1300.2136138387955
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2669,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2669,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.183
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2670,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32800.420888770284,
+        -13024.702047364572,
+        1025.0281029114499
+      ],
+      "final_position": [
+        -28081.789353387932,
+        -11613.119503811275,
+        1366.3070027278736
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2670,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2670,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.2123999999999997
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2672,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32803.414688401,
+        -9769.424140575637,
+        1083.33696287293
+      ],
+      "final_position": [
+        -28032.75018865328,
+        -8542.408973835863,
+        1417.196628362965
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2672,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2672,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.2418
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2673,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32805.55362317725,
+        -6513.376959711251,
+        1124.9960128159262
+      ],
+      "final_position": [
+        -27989.358640154813,
+        -5476.740352600321,
+        1452.9385906701907
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2673,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2673,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.2712
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2674,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32806.83718669749,
+        -3256.816759997345,
+        1149.9953897899948
+      ],
+      "final_position": [
+        -27952.245038911573,
+        -2415.644151786898,
+        1473.5838488057257
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2674,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2674,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.3005999999999998
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2676,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32807.265074986695,
+        0.0,
+        1158.3291734134777
+      ],
+      "final_position": [
+        -27921.966441450146,
+        641.4654080701886,
+        1479.1761819047854
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2676,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2676,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.33
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2677,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32806.83718669749,
+        3256.816759997345,
+        1149.9953897899948
+      ],
+      "final_position": [
+        -27898.985266142507,
+        3695.276722190395,
+        1469.7503695381806
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2677,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2677,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.3594
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2678,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32805.55362317725,
+        6513.376959711251,
+        1124.9960128159262
+      ],
+      "final_position": [
+        -27883.650463868784,
+        6746.561575156627,
+        1445.3307205437682
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2678,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2678,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.3888
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2680,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32803.414688401,
+        9769.424140575637,
+        1083.33696287293
+      ],
+      "final_position": [
+        -27876.18267092094,
+        9796.151114424229,
+        1405.930063869618
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2680,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2680,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.4181999999999997
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2681,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32800.420888770284,
+        13024.702047364572,
+        1025.0281029114499
+      ],
+      "final_position": [
+        -27876.664559844277,
+        12844.908257375366,
+        1351.5492864652538
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2681,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2681,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.4476
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2682,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32796.57293277813,
+        16278.954729626048,
+        950.0832319245674
+      ],
+      "final_position": [
+        -27885.037210943527,
+        15893.698146097555,
+        1282.1774628162384
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2682,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2682,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.477
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2684,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32791.87173054068,
+        19531.926642832677,
+        858.5200758262538
+      ],
+      "final_position": [
+        -27901.10281956974,
+        18943.358479755487,
+        1197.7925738723948
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2684,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2684,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.5063999999999997
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2685,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -32786.31839319423,
+        22783.36275015557,
+        750.3602757078595
+      ],
+      "final_position": [
+        -27924.53350167611,
+        21994.671569149137,
+        1098.3627657071688
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2685,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2685,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.5358
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2686,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -23385.780559106854,
+        26049.937342453424,
+        1038.0180962605402
+      ],
+      "final_position": [
+        -18586.475671512217,
+        24928.25338143646,
+        1329.763258877117
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2686,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2686,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.5652
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2688,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -23380.599070478474,
+        29299.64257848899,
+        896.4704192792066
+      ],
+      "final_position": [
+        -18637.38657187136,
+        27964.332523271714,
+        1201.796659029927
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2688,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2688,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.5946
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2689,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -23374.81210517072,
+        32547.046449363406,
+        738.3823571732268
+      ],
+      "final_position": [
+        -18695.574840598165,
+        31006.26531211673,
+        1058.7766075609252
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2689,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2689,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.6239999999999997
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2690,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -23368.42102691803,
+        35791.89645308796,
+        563.7911643799395
+      ],
+      "final_position": [
+        -18759.99253391089,
+        34054.54425278904,
+        900.6111342958175
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2690,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2690,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.6533999999999995
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2692,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -23361.427339685615,
+        39033.94109262651,
+        372.73792615411804
+      ],
+      "final_position": [
+        -18829.571625801393,
+        37109.45057859411,
+        727.2106248368509
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2692,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2692,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.6828
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2693,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25159.766473761603,
+        -39029.74727667524,
+        304.6288195166737
+      ],
+      "final_position": [
+        -21139.67968948631,
+        -36195.54538950198,
+        707.750679465849
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2693,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2693,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            1.9771999999999998
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2694,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25167.296908909557,
+        -35788.04863762802,
+        495.6206038366072
+      ],
+      "final_position": [
+        -21058.08653578569,
+        -33081.808049379295,
+        880.4731162358075
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2694,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2694,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.0065999999999997
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2695,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25174.17848506521,
+        -32543.54553910236,
+        670.1556052115745
+      ],
+      "final_position": [
+        -20976.37207411533,
+        -29974.05692117384,
+        1037.5814755838364
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2695,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2695,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.036
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2697,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25180.40958318616,
+        -29296.48939779427,
+        828.1927604369819
+      ],
+      "final_position": [
+        -20895.179776969697,
+        -26872.828871825168,
+        1179.1313860310242
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2697,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2697,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.0654
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2698,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25185.98873519134,
+        -26047.132634811867,
+        969.6948350881227
+      ],
+      "final_position": [
+        -20815.237157473544,
+        -23778.583452669092,
+        1305.188074924145
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2698,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2698,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.0947999999999998
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2699,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25190.914624924546,
+        -22795.728577900187,
+        1094.6284479569645
+      ],
+      "final_position": [
+        -20737.351987887632,
+        -20691.68129841418,
+        1415.8253068910913
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2699,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2699,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.1242
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2701,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25195.18608902108,
+        -19542.531361829533,
+        1202.9640930327587
+      ],
+      "final_position": [
+        -20662.40386105059,
+        -17612.36161068883,
+        1511.1238695964216
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2701,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2701,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.1536
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2702,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25198.802117669016,
+        -16287.795833042026,
+        1294.6761588101276
+      ],
+      "final_position": [
+        -20591.33031420978,
+        -14540.71996967464,
+        1591.169572445005
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2702,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2702,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.183
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2703,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25201.761855283235,
+        -13031.777443634703,
+        1369.7429453838618
+      ],
+      "final_position": [
+        -20525.10700228038,
+        -11476.68808138448,
+        1656.0507569668814
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2703,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2703,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.2123999999999997
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2705,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25204.064601065147,
+        -9774.732154785243,
+        1428.1466786450706
+      ],
+      "final_position": [
+        -20464.72184486637,
+        -8420.017419811618,
+        1705.8553609729745
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2705,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2705,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.2418
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2706,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25205.709809467422,
+        -6516.9163347033855,
+        1469.873522068467
+      ],
+      "final_position": [
+        -20411.14367019678,
+        -5370.268862798451,
+        1740.6676338811405
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2706,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2706,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.2712
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2707,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25206.697090555135,
+        -3258.586657204686,
+        1494.9135858712718
+      ],
+      "final_position": [
+        -20365.286599660634,
+        -2326.8103816025073,
+        1760.5646587837487
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2707,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2707,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.3005999999999998
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2709,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25207.026210263935,
+        0.0,
+        1503.26093356153
+      ],
+      "final_position": [
+        -20327.97216971308,
+        711.1755222613469,
+        1765.612891841028
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2709,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2709,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.33
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2710,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25206.697090555135,
+        3258.586657204686,
+        1494.9135858712718
+      ],
+      "final_position": [
+        -20299.891847804887,
+        3744.673627554518,
+        1755.8649698398076
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2710,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2710,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.3594
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2711,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25205.709809467422,
+        6516.9163347033855,
+        1469.873522068467
+      ],
+      "final_position": [
+        -20281.57301921421,
+        6774.807027894652,
+        1731.3570515712722
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2711,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2711,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.3888
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2712,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25204.064601065147,
+        9774.732154785243,
+        1428.1466786450706
+      ],
+      "final_position": [
+        -20273.351570601568,
+        9802.798529139774,
+        1692.1069400303998
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2712,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2712,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.4181999999999997
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2714,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25201.761855283235,
+        13031.777443634703,
+        1369.7429453838618
+      ],
+      "final_position": [
+        -20275.353797441745,
+        12829.924711541904,
+        1638.113177487999
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2714,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2714,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.4476
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2715,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25198.802117669016,
+        16287.795833042026,
+        1294.6761588101276
+      ],
+      "final_position": [
+        -20287.489528645943,
+        15857.46591231676,
+        1569.355219399184
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2715,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2715,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.477
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2716,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25195.18608902108,
+        19542.531361829533,
+        1202.9640930327587
+      ],
+      "final_position": [
+        -20309.457205193172,
+        18886.655938168704,
+        1485.7946875521914
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2716,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2716,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.5063999999999997
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2718,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25190.914624924546,
+        22795.728577900187,
+        1094.6284479569645
+      ],
+      "final_position": [
+        -20340.7603634756,
+        21918.635355728962,
+        1387.3775956605562
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2718,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2718,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.5358
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2719,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25185.98873519134,
+        26047.132634811867,
+        969.6948350881227
+      ],
+      "final_position": [
+        -20380.733784959542,
+        24954.411714364855,
+        1274.0373492894694
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2719,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2719,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.5652
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2720,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25180.40958318616,
+        29296.48939779427,
+        828.1927604369819
+      ],
+      "final_position": [
+        -20428.57668346197,
+        27994.82916668753,
+        1145.6982603345998
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2720,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2720,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.5946
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2722,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25174.17848506521,
+        32543.54553910236,
+        670.1556052115745
+      ],
+      "final_position": [
+        -20483.389835218837,
+        31040.548772394734,
+        1002.2792939382605
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2722,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2722,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.6239999999999997
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2723,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25167.296908909557,
+        35788.04863762802,
+        495.6206038366072
+      ],
+      "final_position": [
+        -20544.213543371097,
+        34092.03962899621,
+        843.6977778511122
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2723,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2723,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.6533999999999995
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2724,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -25159.766473761603,
+        39029.74727667524,
+        304.6288195166737
+      ],
+      "final_position": [
+        -20610.06370115907,
+        37149.57993766446,
+        669.8728477933444
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2724,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2724,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.6828
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2726,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -26957.50859994231,
+        -39025.24364552512,
+        231.48809178834782
+      ],
+      "final_position": [
+        -22903.422129229664,
+        -36241.05671552851,
+        644.319396630954
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2726,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2726,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            1.9771999999999998
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2727,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -26965.57524495691,
+        -35783.91656834974,
+        422.41389698768035
+      ],
+      "final_position": [
+        -22824.784709028423,
+        -33127.4611707291,
+        817.3946773464792
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2727,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2727,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.0065999999999997
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2728,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -26972.946827042244,
+        -32539.786003021516,
+        596.8885692567565
+      ],
+      "final_position": [
+        -22746.167142089464,
+        -30019.51572869455,
+        974.8670749367215
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2728,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2728,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.036
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2730,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -26979.621612271556,
+        -29293.10327998008,
+        754.8710690608248
+      ],
+      "final_position": [
+        -22668.19152280218,
+        -26917.7123530316,
+        1116.7882036272435
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2730,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2730,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.0654
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2731,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -26985.59802839218,
+        -26044.12073349696,
+        896.324183456134
+      ],
+      "final_position": [
+        -22591.55494611764,
+        -23822.467029376672,
+        1243.2184449790977
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2731,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2731,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.0947999999999998
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2732,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -26990.874665857184,
+        -22793.091603956225,
+        1021.214550508
+      ],
+      "final_position": [
+        -22517.02494367728,
+        -20734.100428806072,
+        1354.2258827773853
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2732,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2732,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.1242
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2734,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -26995.450278753327,
+        -19540.269938299534,
+        1129.5126812545582
+      ],
+      "final_position": [
+        -22445.43071233857,
+        -17652.818081532903,
+        1449.8848358597606
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2734,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2734,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.1536
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2735,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -26999.323785616136,
+        -16285.910494729342,
+        1221.1929789976216
+      ],
+      "final_position": [
+        -22377.64953751162,
+        -14578.691196335067,
+        1530.2739672527648
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2735,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2735,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.183
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2736,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -27002.49427015159,
+        -13030.268636750332,
+        1296.2337563849985
+      ],
+      "final_position": [
+        -22314.588069041165,
+        -11511.639544108679,
+        1595.473977814801
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2736,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2736,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.2123999999999997
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2737,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -27004.96098183539,
+        -9773.60023665285,
+        1354.617249593232
+      ],
+      "final_position": [
+        -22257.158498553945,
+        -8451.418091795254,
+        1645.5649303793907
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2737,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2737,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.2418
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2739,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -27006.723336410643,
+        -6516.161573522961,
+        1396.3296301080845
+      ],
+      "final_position": [
+        -22206.25020064241,
+        -5397.609142227616,
+        1680.623297032155
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2739,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2739,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.2712
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2740,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -27007.78091627445,
+        -3258.209231874967,
+        1421.3610138734803
+      ],
+      "final_position": [
+        -22162.697998037736,
+        -2349.6216605077607,
+        1700.7188696376047
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2740,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2740,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.3005999999999998
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2741,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -27008.133470754365,
+        0.0,
+        1429.7054678358138
+      ],
+      "final_position": [
+        -22127.24881690354,
+        693.3008798789942,
+        1705.9117171194405
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2741,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2741,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.33
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2743,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -27007.78091627445,
+        3258.209231874967,
+        1421.3610138734803
+      ],
+      "final_position": [
+        -22100.529011450282,
+        3732.063397801965,
+        1696.2494033094495
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2743,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2743,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.3594
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    },
+    {
+      "id": 2744,
+      "role": "L",
+      "type": 21002,
+      "initial_position": [
+        -27006.723336410643,
+        6516.161573522961,
+        1396.3296301080845
+      ],
+      "final_position": [
+        -22083.014944027727,
+        6767.692942175166,
+        1671.7646879447625
+      ],
+      "terminal_step": null,
+      "terminal_reason": "survived_to_end",
+      "interceptor_hits": [],
+      "objective_hits": [],
+      "assignments": [
+        {
+          "step": 0,
+          "unit_id": 2744,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": null,
+          "waypoint_index": 0
+        },
+        {
+          "step": 1,
+          "unit_id": 2744,
+          "role": "L",
+          "kind": "search",
+          "target_id": null,
+          "target_ref": null,
+          "last_point": [
+            12.506403782109599,
+            2.3888
+          ],
+          "waypoint_index": 0
+        }
+      ],
+      "minimum_distance_by_target": {}
+    }
+  ],
+  "assignment_events": [
+    {
+      "step": 0,
+      "unit_id": 2576,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2577,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2578,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 53,
+      "target_ref": "T002",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2580,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 53,
+      "target_ref": "T002",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2581,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 52,
+      "target_ref": "T003",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2582,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 52,
+      "target_ref": "T003",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2583,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2552,
+      "target_ref": "T004",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2584,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2552,
+      "target_ref": "T004",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2585,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2555,
+      "target_ref": "T005",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2586,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2553,
+      "target_ref": "T006",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2588,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2557,
+      "target_ref": "T007",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2589,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 54,
+      "target_ref": "T008",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2590,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 106,
+      "target_ref": "T009",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2591,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2889,
+      "target_ref": "T010",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2592,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2887,
+      "target_ref": "T011",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2611,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2612,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2613,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2614,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2615,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2616,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2617,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 53,
+      "target_ref": "T002",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2618,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 53,
+      "target_ref": "T002",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2619,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 53,
+      "target_ref": "T002",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2620,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 53,
+      "target_ref": "T002",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2621,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 52,
+      "target_ref": "T003",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2622,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 52,
+      "target_ref": "T003",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2623,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 52,
+      "target_ref": "T003",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2624,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 52,
+      "target_ref": "T003",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2625,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2552,
+      "target_ref": "T004",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2626,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2552,
+      "target_ref": "T004",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2627,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2552,
+      "target_ref": "T004",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2628,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2552,
+      "target_ref": "T004",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2629,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2555,
+      "target_ref": "T005",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2630,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2555,
+      "target_ref": "T005",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2631,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2555,
+      "target_ref": "T005",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2632,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2555,
+      "target_ref": "T005",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2633,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2555,
+      "target_ref": "T005",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2634,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2555,
+      "target_ref": "T005",
+      "last_point": null,
+      "waypoint_index": null
+    },
+    {
+      "step": 0,
+      "unit_id": 2660,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2661,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2663,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2664,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2665,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2667,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2668,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2669,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2670,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2672,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2673,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2674,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2676,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2677,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2678,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2680,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2681,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2682,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2684,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2685,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2686,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2688,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2689,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2690,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2692,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2693,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2694,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2695,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2697,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2698,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2699,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2701,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2702,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2703,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2705,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2706,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2707,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2709,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2710,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2711,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2712,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2714,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2715,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2716,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2718,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2719,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2720,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2722,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2723,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2724,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2726,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2727,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2728,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2730,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2731,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2732,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2734,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2735,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2736,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2737,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2739,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2740,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2741,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2743,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 0,
+      "unit_id": 2744,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": null,
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2576,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": [
+        12.187477933385674,
+        2.6719665296141204
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2577,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": [
+        12.187477933385674,
+        2.6719665296141204
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2578,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 53,
+      "target_ref": "T002",
+      "last_point": [
+        12.261216545925992,
+        2.2637017603412763
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2580,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 53,
+      "target_ref": "T002",
+      "last_point": [
+        12.261216545925992,
+        2.2637017603412763
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2581,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 52,
+      "target_ref": "T003",
+      "last_point": [
+        12.287003356450624,
+        2.4210636112581083
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2582,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 52,
+      "target_ref": "T003",
+      "last_point": [
+        12.287003356450624,
+        2.4210636112581083
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2583,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2552,
+      "target_ref": "T004",
+      "last_point": [
+        12.384653356447496,
+        2.0459988887353346
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2584,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2552,
+      "target_ref": "T004",
+      "last_point": [
+        12.384653356447496,
+        2.0459988887353346
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2585,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2555,
+      "target_ref": "T005",
+      "last_point": [
+        12.00614335644815,
+        2.242611388737279
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2586,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2553,
+      "target_ref": "T006",
+      "last_point": [
+        12.018206187478247,
+        2.4320349306270983
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2588,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2557,
+      "target_ref": "T007",
+      "last_point": [
+        12.099143356444742,
+        2.0588613887327574
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2589,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 54,
+      "target_ref": "T008",
+      "last_point": [
+        12.109626545920488,
+        2.6480357396638334
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2590,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 106,
+      "target_ref": "T009",
+      "last_point": [
+        12.110847092737709,
+        2.5845269914306908
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2591,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2889,
+      "target_ref": "T010",
+      "last_point": [
+        12.271258265515424,
+        2.045844567503545
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2592,
+      "role": "H",
+      "kind": "attack",
+      "target_id": 2887,
+      "target_ref": "T011",
+      "last_point": [
+        12.308536504971386,
+        2.2783984360472083
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2611,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": [
+        12.187477933385674,
+        2.6719665296141204
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2612,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": [
+        12.187477933385674,
+        2.6719665296141204
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2613,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": [
+        12.187477933385674,
+        2.6719665296141204
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2614,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": [
+        12.187477933385674,
+        2.6719665296141204
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2615,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": [
+        12.187477933385674,
+        2.6719665296141204
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2616,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2891,
+      "target_ref": "T001",
+      "last_point": [
+        12.187477933385674,
+        2.6719665296141204
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2617,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 53,
+      "target_ref": "T002",
+      "last_point": [
+        12.261216545925992,
+        2.2637017603412763
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2618,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 53,
+      "target_ref": "T002",
+      "last_point": [
+        12.261216545925992,
+        2.2637017603412763
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2619,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 53,
+      "target_ref": "T002",
+      "last_point": [
+        12.261216545925992,
+        2.2637017603412763
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2620,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 53,
+      "target_ref": "T002",
+      "last_point": [
+        12.261216545925992,
+        2.2637017603412763
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2621,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 52,
+      "target_ref": "T003",
+      "last_point": [
+        12.287003356450624,
+        2.4210636112581083
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2622,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 52,
+      "target_ref": "T003",
+      "last_point": [
+        12.287003356450624,
+        2.4210636112581083
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2623,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 52,
+      "target_ref": "T003",
+      "last_point": [
+        12.287003356450624,
+        2.4210636112581083
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2624,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 52,
+      "target_ref": "T003",
+      "last_point": [
+        12.287003356450624,
+        2.4210636112581083
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2625,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2552,
+      "target_ref": "T004",
+      "last_point": [
+        12.384653356447496,
+        2.0459988887353346
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2626,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2552,
+      "target_ref": "T004",
+      "last_point": [
+        12.384653356447496,
+        2.0459988887353346
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2627,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2552,
+      "target_ref": "T004",
+      "last_point": [
+        12.384653356447496,
+        2.0459988887353346
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2628,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2552,
+      "target_ref": "T004",
+      "last_point": [
+        12.384653356447496,
+        2.0459988887353346
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2629,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2555,
+      "target_ref": "T005",
+      "last_point": [
+        12.00614335644815,
+        2.242611388737279
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2630,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2555,
+      "target_ref": "T005",
+      "last_point": [
+        12.00614335644815,
+        2.242611388737279
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2631,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2555,
+      "target_ref": "T005",
+      "last_point": [
+        12.00614335644815,
+        2.242611388737279
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2632,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2555,
+      "target_ref": "T005",
+      "last_point": [
+        12.00614335644815,
+        2.242611388737279
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2633,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2555,
+      "target_ref": "T005",
+      "last_point": [
+        12.00614335644815,
+        2.242611388737279
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2634,
+      "role": "M",
+      "kind": "attack",
+      "target_id": 2555,
+      "target_ref": "T005",
+      "last_point": [
+        12.00614335644815,
+        2.242611388737279
+      ],
+      "waypoint_index": null
+    },
+    {
+      "step": 1,
+      "unit_id": 2660,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        1.9771999999999998
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2661,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.0065999999999997
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2663,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.036
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2664,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.0654
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2665,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.0947999999999998
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2667,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.1242
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2668,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.1536
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2669,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.183
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2670,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.2123999999999997
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2672,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.2418
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2673,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.2712
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2674,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.3005999999999998
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2676,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.33
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2677,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.3594
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2678,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.3888
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2680,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.4181999999999997
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2681,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.4476
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2682,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.477
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2684,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.5063999999999997
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2685,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.5358
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2686,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.5652
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2688,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.5946
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2689,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.6239999999999997
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2690,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.6533999999999995
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2692,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.6828
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2693,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        1.9771999999999998
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2694,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.0065999999999997
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2695,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.036
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2697,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.0654
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2698,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.0947999999999998
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2699,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.1242
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2701,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.1536
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2702,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.183
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2703,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.2123999999999997
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2705,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.2418
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2706,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.2712
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2707,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.3005999999999998
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2709,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.33
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2710,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.3594
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2711,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.3888
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2712,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.4181999999999997
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2714,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.4476
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2715,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.477
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2716,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.5063999999999997
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2718,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.5358
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2719,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.5652
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2720,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.5946
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2722,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.6239999999999997
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2723,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.6533999999999995
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2724,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.6828
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2726,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        1.9771999999999998
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2727,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.0065999999999997
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2728,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.036
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2730,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.0654
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2731,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.0947999999999998
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2732,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.1242
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2734,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.1536
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2735,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.183
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2736,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.2123999999999997
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2737,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.2418
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2739,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.2712
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2740,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.3005999999999998
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2741,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.33
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2743,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.3594
+      ],
+      "waypoint_index": 0
+    },
+    {
+      "step": 1,
+      "unit_id": 2744,
+      "role": "L",
+      "kind": "search",
+      "target_id": null,
+      "target_ref": null,
+      "last_point": [
+        12.506403782109599,
+        2.3888
+      ],
+      "waypoint_index": 0
+    }
+  ],
+  "discovery_events": [],
+  "damage_events": []
+}

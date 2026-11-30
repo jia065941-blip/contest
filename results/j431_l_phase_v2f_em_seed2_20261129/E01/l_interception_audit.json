@@ -1,0 +1,178 @@
+{
+  "status": "complete",
+  "scope": "trusted post-hoc attribution only",
+  "fed_back_to_policy": false,
+  "definitions": {
+    "all_l_interception_rate": "unique intercepted L / all deployed L",
+    "dark_assigned_l_interception_rate": "unique intercepted L assigned at least once to a dark nest / unique L assigned at least once to a dark nest",
+    "intercepted": "terminal_reason is intercepted or interceptor_hits is non-empty"
+  },
+  "all_l": {
+    "total": 65,
+    "intercepted": 5,
+    "interception_rate": 0.07692307692307693,
+    "intercepted_unit_ids": [
+      2702,
+      2703,
+      2706,
+      2712,
+      2715
+    ]
+  },
+  "dark_assigned_l": {
+    "total": 30,
+    "intercepted": 0,
+    "interception_rate": 0.0,
+    "assigned_unit_ids": [
+      2660,
+      2663,
+      2669,
+      2672,
+      2673,
+      2677,
+      2678,
+      2681,
+      2682,
+      2684,
+      2686,
+      2689,
+      2692,
+      2693,
+      2695,
+      2697,
+      2707,
+      2709,
+      2722,
+      2723,
+      2724,
+      2726,
+      2727,
+      2728,
+      2730,
+      2734,
+      2735,
+      2739,
+      2740,
+      2744
+    ],
+    "intercepted_unit_ids": []
+  },
+  "interceptor_hit_count": 5,
+  "events": [
+    {
+      "unit_id": 2702,
+      "terminal_step": 220,
+      "terminal_reason": "intercepted",
+      "dark_assigned": false,
+      "target_ids": [],
+      "interceptor_hit_count": 1,
+      "interceptor_hits": [
+        {
+          "recorded_step": 220,
+          "engine_step": 219,
+          "target_id": 2702,
+          "source_id": 2826,
+          "source_type": 24000,
+          "source_role": null,
+          "source_position": {
+            "x": -4170.831705574847,
+            "y": -11093.916526108116,
+            "z": 1892.6926865236833
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": 2703,
+      "terminal_step": 214,
+      "terminal_reason": "intercepted",
+      "dark_assigned": false,
+      "target_ids": [],
+      "interceptor_hit_count": 1,
+      "interceptor_hits": [
+        {
+          "recorded_step": 214,
+          "engine_step": 213,
+          "target_id": 2703,
+          "source_id": 2792,
+          "source_type": 24000,
+          "source_role": null,
+          "source_position": {
+            "x": -4597.030168739757,
+            "y": -8496.182444965556,
+            "z": 1930.1286310607568
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": 2706,
+      "terminal_step": 212,
+      "terminal_reason": "intercepted",
+      "dark_assigned": false,
+      "target_ids": [],
+      "interceptor_hit_count": 1,
+      "interceptor_hits": [
+        {
+          "recorded_step": 212,
+          "engine_step": 211,
+          "target_id": 2706,
+          "source_id": 2811,
+          "source_type": 24000,
+          "source_role": null,
+          "source_position": {
+            "x": -4537.0431486040015,
+            "y": -3231.593242259851,
+            "z": 1980.777192908991
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": 2712,
+      "terminal_step": 230,
+      "terminal_reason": "intercepted",
+      "dark_assigned": false,
+      "target_ids": [],
+      "interceptor_hit_count": 1,
+      "interceptor_hits": [
+        {
+          "recorded_step": 230,
+          "engine_step": 229,
+          "target_id": 2712,
+          "source_id": 2831,
+          "source_type": 24000,
+          "source_role": null,
+          "source_position": {
+            "x": -2901.5115353175743,
+            "y": 9815.708165575528,
+            "z": 1916.7474663676694
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": 2715,
+      "terminal_step": 228,
+      "terminal_reason": "intercepted",
+      "dark_assigned": false,
+      "target_ids": [],
+      "interceptor_hit_count": 1,
+      "interceptor_hits": [
+        {
+          "recorded_step": 228,
+          "engine_step": 227,
+          "target_id": 2715,
+          "source_id": 2797,
+          "source_type": 24000,
+          "source_role": null,
+          "source_position": {
+            "x": -3037.1378444921684,
+            "y": 14846.007113537878,
+            "z": 1817.2088437294587
+          }
+        }
+      ]
+    }
+  ]
+}

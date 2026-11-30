@@ -1,0 +1,85 @@
+{
+  "map": "M04",
+  "artifact": "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed2_20261129/M04",
+  "command": [
+    "/home/ubuntu/yunpan/contest-cz/releases/merged_hp_seed2_20261101/.venv/bin/python",
+    "-B",
+    "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed2_20261129/frozen_workspace/tools/run_cz_ultra.py",
+    "--map",
+    "M04",
+    "--seed",
+    "2",
+    "--out",
+    "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed2_20261129/M04"
+  ],
+  "exit_code": 0,
+  "score": 76.81159420289855,
+  "steps": 1165,
+  "elapsed_seconds": 3069.3163976459764,
+  "objectives": {
+    "mother": {
+      "total": 6,
+      "discovered": 6,
+      "destroyed": 3,
+      "missing_weight": 15.0
+    },
+    "sentinel": {
+      "total": 12,
+      "discovered": 12,
+      "destroyed": 12,
+      "missing_weight": 0.0
+    },
+    "dark": {
+      "total": 15,
+      "discovered": 14,
+      "destroyed": 14,
+      "missing_weight": 1.0
+    }
+  },
+  "units": {
+    "H": {
+      "total": 24,
+      "terminal_reasons": {
+        "terminated_without_objective_hit": 8,
+        "objective_impact": 16
+      }
+    },
+    "M": {
+      "total": 37,
+      "terminal_reasons": {
+        "terminated_without_objective_hit": 27,
+        "objective_impact": 9,
+        "intercepted": 1
+      }
+    },
+    "L": {
+      "total": 98,
+      "terminal_reasons": {
+        "terminated_without_objective_hit": 64,
+        "objective_impact": 29,
+        "intercepted": 5
+      }
+    }
+  },
+  "attribution_summary": {
+    "objective_count": 33,
+    "destroyed_count": 29,
+    "missed_count": 4,
+    "missing_weight": 16.0,
+    "missing_weight_by_kind": {
+      "mother": 15.0,
+      "dark": 1.0
+    },
+    "missed_primary_causes": {
+      "hit_but_insufficient_damage": 2,
+      "undiscovered_or_uncovered": 1,
+      "boundary_constrained_no_hit": 1
+    },
+    "red_terminal_reasons": {
+      "terminated_without_objective_hit": 99,
+      "objective_impact": 54,
+      "intercepted": 6
+    }
+  },
+  "status": "complete"
+}

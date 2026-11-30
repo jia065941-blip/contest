@@ -1,0 +1,82 @@
+{
+  "map": "M02",
+  "artifact": "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed2_20261129/M02",
+  "command": [
+    "/home/ubuntu/yunpan/contest-cz/releases/merged_hp_seed2_20261101/.venv/bin/python",
+    "-B",
+    "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed2_20261129/frozen_workspace/tools/run_cz_ultra.py",
+    "--map",
+    "M02",
+    "--seed",
+    "2",
+    "--out",
+    "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed2_20261129/M02"
+  ],
+  "exit_code": 0,
+  "score": 98.55072463768117,
+  "steps": 1164,
+  "elapsed_seconds": 3723.0671210869914,
+  "objectives": {
+    "mother": {
+      "total": 6,
+      "discovered": 6,
+      "destroyed": 6,
+      "missing_weight": 0.0
+    },
+    "sentinel": {
+      "total": 12,
+      "discovered": 12,
+      "destroyed": 12,
+      "missing_weight": 0.0
+    },
+    "dark": {
+      "total": 15,
+      "discovered": 14,
+      "destroyed": 14,
+      "missing_weight": 1.0
+    }
+  },
+  "units": {
+    "H": {
+      "total": 24,
+      "terminal_reasons": {
+        "terminated_without_objective_hit": 2,
+        "objective_impact": 22
+      }
+    },
+    "M": {
+      "total": 37,
+      "terminal_reasons": {
+        "terminated_without_objective_hit": 31,
+        "objective_impact": 4,
+        "intercepted": 2
+      }
+    },
+    "L": {
+      "total": 98,
+      "terminal_reasons": {
+        "objective_impact": 28,
+        "terminated_without_objective_hit": 66,
+        "intercepted": 4
+      }
+    }
+  },
+  "attribution_summary": {
+    "objective_count": 33,
+    "destroyed_count": 32,
+    "missed_count": 1,
+    "missing_weight": 1.0,
+    "missing_weight_by_kind": {
+      "dark": 1.0
+    },
+    "missed_primary_causes": {
+      "undiscovered_or_uncovered": 1
+    },
+    "red_terminal_reasons": {
+      "terminated_without_objective_hit": 99,
+      "objective_impact": 54,
+      "intercepted": 6
+    }
+  },
+  "status": "complete"
+}

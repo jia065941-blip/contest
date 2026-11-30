@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "map": "M03",
+  "seed": 2,
+  "step": 1443,
+  "smoke_limit": 0,
+  "official_max_steps": 3000,
+  "elapsed_seconds": 4182.815645780996,
+  "termination_reason": "environment_done",
+  "full_game": true
+}

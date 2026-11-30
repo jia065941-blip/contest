@@ -31,6 +31,7 @@ from .l_search.gap_repair import ComponentGapRepair
 from .l_search.rolling_coverage import RollingCoverageRepair
 from .l_search.shadow_trace import LSearchShadowRecorder
 from .l_search.strike_conversion import LStrikeConversionSkill
+from .l_search.frontier_compression import apply_l_frontier_compression
 
 
 FINAL_ROOT = Path(__file__).resolve().parents[2]
@@ -258,6 +259,12 @@ class Group:
         joint_v431 = state.l_search_v5_joint_v431_enabled
         post_thrust_classifier = state.l_post_thrust_classifier_enabled
         post_thrust_soft_classifier = state.l_post_thrust_soft_classifier_enabled
+        effective_commitment_classifier = (
+            state.l_strike_effective_commitment_v2c_enabled
+        )
+        effective_commitment_v2d = (
+            state.l_strike_effective_commitment_v2d_enabled
+        )
         debt_profile = joint_v43 or joint_v431
         dense_h_profile = (
             joint_v4 or joint_v41 or joint_v42 or joint_v43 or joint_v431
@@ -341,6 +348,12 @@ class Group:
             ),
             post_thrust_classifier=post_thrust_classifier,
             post_thrust_soft_classifier=post_thrust_soft_classifier,
+            effective_commitment_classifier=effective_commitment_classifier,
+            approach_confirmation_enabled=effective_commitment_v2d,
+            approach_confirmation_window_steps=20,
+            approach_confirmation_min_progress_m=250.0,
+            post_thrust_followup_gate=effective_commitment_v2d,
+            post_thrust_followup_heading_minimum=0.25,
             travel_time_factor=(
                 1.3 if os.environ.get("CZ_L_STRIKE_V4_PRECISION", "0") == "1" else 1.0
             ),
@@ -518,7 +531,17 @@ class Group:
                 task["target_id"] = None
             else:
                 raise ValueError("Unsupported Astra task")
-        if state.l_post_thrust_classifier_enabled and step >= 600:
+        if state.l_strike_effective_commitment_v2c_enabled:
+            # V2C preserves the legal dark-target track exposed to the frozen
+            # upper policy, but lets the L strike skill choose the actual
+            # three commitments using own position, velocity and remaining
+            # life.  The upper policy's unit nominations are audit-only here.
+            # This prevents a distance-only prior nomination from permanently
+            # consuming the primary wave with post-thrust, wrong-way units.
+            state.metrics["l_effective_commitment_prior_proposals_deferred"] += sum(
+                len(rows) for rows in proposals.values()
+            )
+        elif state.l_post_thrust_classifier_enabled and step >= 600:
             state.metrics["l_phase_prior_calls_skipped"] += 1
         else:
             self._dispatch_prior(step, current, proposals, lane_guard)
@@ -540,7 +563,7 @@ class Group:
             }
             for entity_id, (_, task) in current.items()
         }
-        if state.l_search_v5_enabled:
+        if state.l_search_v5_enabled or state.l_phase_v2e_enabled:
             for target_id, target in strike_targets.items():
                 if target_id in self.l_search_discovery_logged:
                     continue
@@ -580,6 +603,18 @@ class Group:
             entity_id = state.id_by_key[assignment.unit_key]
             task = current[entity_id][1]
             target = self.targets[assignment.target_id]
+            if (
+                state.l_strike_effective_commitment_v2d_enabled
+                and task.get("kind") == "search"
+                and task.get("target_id") is None
+            ):
+                state.l_search_gap_repair.note_search_extraction(
+                    step,
+                    assignment.unit_key,
+                    strike_reports[assignment.unit_key]["position"],
+                    task.get("waypoints") or [],
+                    int(task.get("waypoint_index", 0)),
+                )
             task.update(
                 kind="attack",
                 target_id=assignment.target_id,
@@ -611,6 +646,38 @@ class Group:
                 "eta_steps": assignment.eta_steps,
                 "borrowed_search_keeper": assignment.borrowed_search_keeper,
             })
+        if state.l_phase_v2f_enabled:
+            for release in self.l_strike_conversion.releasable_commitments(
+                strike_reports
+            ):
+                entity_id = state.id_by_key[release.unit_key]
+                task = current[entity_id][1]
+                if task.get("target_id") != release.target_id:
+                    continue
+                task.update(
+                    kind="search",
+                    target_id=None,
+                    target_ref=None,
+                    binding="v2f_released_commitment",
+                    l_strike_released_target_id=release.target_id,
+                    l_strike_released_step=step,
+                    l_strike_release_reason=release.reason,
+                    l_search_lifecycle_phase="strike_ready",
+                )
+                state.metrics["l_phase_v2f_commitment_releases"] += 1
+                state.l_phase_v2f_release_events.append({
+                    "step": step,
+                    "group": self.key,
+                    "event": "l_strike_commitment_release",
+                    "target_id": release.target_id,
+                    "unit_key": release.unit_key,
+                    "entity_id": entity_id,
+                    "reason": release.reason,
+                    "confirmation_step": release.confirmation_step,
+                })
+                state.l_strike_events.append(
+                    copy.deepcopy(state.l_phase_v2f_release_events[-1])
+                )
         strike_knowledge = self.l_strike_conversion.export_knowledge()
         for _, task in current.values():
             task["l_strike_knowledge"] = copy.deepcopy(strike_knowledge)
@@ -653,8 +720,18 @@ class Group:
                 )
             )
         )
-        repair_budget = max(0, free_searchers - attack_reserve)
+        component_free_reserve = 3 if state.l_phase_v2e_enabled else 0
+        repair_budget = max(
+            0, free_searchers - attack_reserve - component_free_reserve
+        )
         state.metrics["l_search_gap_repair_attack_reserve"] += attack_reserve
+        state.metrics["l_search_gap_repair_component_free_reserve"] += (
+            component_free_reserve
+        )
+        state.metrics["l_search_gap_repair_component_free_reserve_blocks"] += int(
+            component_free_reserve > 0
+            and free_searchers - attack_reserve <= component_free_reserve
+        )
         state.metrics["l_search_gap_repair_budget"] += repair_budget
         repair_protected_keys = (
             lane_guard.protected_keys
@@ -833,6 +910,19 @@ class EpisodeState:
         self.plan = compiled["plan"]
         self.frontier_plan = compiled.get("frontier_plan", {"enabled": False})
         self.frontier_enabled = bool(self.frontier_plan.get("enabled", False))
+        self.l_frontier_compression = compiled.get(
+            "l_frontier_compression", {"enabled": False}
+        )
+        self.l_phase_v2e_enabled = bool(
+            self.l_frontier_compression.get("enabled", False)
+            and self.map_tier in ("E", "M")
+        )
+        self.l_phase_v2f_enabled = bool(
+            os.environ.get("CZ_L_RECYCLE_INEFFECTIVE_V2F", "0") == "1"
+            and self.l_phase_v2e_enabled
+            and self.map_tier in ("E", "M")
+        )
+        self.l_phase_v2f_release_events = []
         self.frontier_deployment_by_key = {
             row["unit_key"]: row["deployment_m"]
             for row in self.frontier_plan.get("assignments", [])
@@ -904,6 +994,19 @@ class EpisodeState:
             os.environ.get("CZ_L_SEARCH_COVERAGE_V2B", "0") == "1"
             and self.map_tier in ("E", "M")
         )
+        self.l_strike_effective_commitment_v2c_enabled = (
+            os.environ.get("CZ_L_STRIKE_EFFECTIVE_COMMITMENT_V2C", "0") == "1"
+            and self.map_tier in ("E", "M")
+        )
+        self.l_strike_effective_commitment_v2d_enabled = (
+            os.environ.get("CZ_L_STRIKE_EFFECTIVE_COMMITMENT_V2D", "0") == "1"
+            and self.map_tier in ("E", "M")
+        )
+        if (
+            self.l_strike_effective_commitment_v2d_enabled
+            and not self.l_strike_effective_commitment_v2c_enabled
+        ):
+            raise ValueError("V2D requires the V2C effective-commitment base")
         if (
             self.l_post_thrust_classifier_enabled
             and self.l_post_thrust_soft_classifier_enabled
@@ -1012,6 +1115,10 @@ class EpisodeState:
                 trigger_progress=(
                     0.45 if self.l_search_coverage_v2b_enabled else 0.55
                 ),
+                extraction_corridor_priority=(
+                    self.l_strike_effective_commitment_v2d_enabled
+                ),
+                extraction_priority_steps=250,
             )
         self.l_search_gap_repair = repair_class(self.adapter, **repair_options)
         self.l_attack_turn_events = []
@@ -1571,9 +1678,15 @@ class EpisodeState:
                 "enabled": self.l_post_thrust_soft_classifier_enabled,
                 "mode": "soft_v2" if self.l_post_thrust_soft_classifier_enabled else "off",
                 "map_tier": self.map_tier,
-                "scope": "L dark-target candidate ordering only; J4.3.1 prior dispatch retained",
+                "scope": (
+                    "L dark-target effective-commitment ordering; prior unit nominations audit-only"
+                    if self.l_strike_effective_commitment_v2c_enabled
+                    else "L dark-target candidate ordering only; J4.3.1 prior dispatch retained"
+                ),
                 "uses_hidden_target_truth": False,
-                "prior_dispatch_preserved": True,
+                "prior_dispatch_preserved": (
+                    not self.l_strike_effective_commitment_v2c_enabled
+                ),
                 "rejects_lifetime_feasible_candidates": False,
                 "powered_preference": "finish major turn before step 700",
                 "coast_preference": "aligned candidate inside 10/5/3 km envelope",
@@ -1589,6 +1702,70 @@ class EpisodeState:
                 "powered_repair_deadline_step": (
                     700 if self.l_search_coverage_v2b_enabled else None
                 ),
+            },
+            "l_phase_v2e": {
+                "enabled": self.l_phase_v2e_enabled,
+                "map_tier": self.map_tier,
+                "scope": "E/M L deployment depth and component repair reserve only",
+                "uses_hidden_target_truth": False,
+                "deployment": self.l_frontier_compression,
+                "component_free_search_reserve": (
+                    3 if self.l_phase_v2e_enabled else 0
+                ),
+                "discovery_capacity_audited": self.l_phase_v2e_enabled,
+                "state_metrics": {
+                    key: value for key, value in sorted(self.metrics.items())
+                    if key.startswith("l_search_gap_repair_component_free_reserve")
+                },
+            },
+            "l_phase_v2f": {
+                "enabled": self.l_phase_v2f_enabled,
+                "map_tier": self.map_tier,
+                "scope": "release only 20-step no-effective-approach L commitments",
+                "uses_hidden_target_truth": False,
+                "preserves_dispatch_ledger": True,
+                "preserves_two_hit_debt": True,
+                "released_unit_resumes_existing_search_route": True,
+                "release_reasons": ["no_effective_approach"],
+                "events": self.l_phase_v2f_release_events,
+                "state_metrics": {
+                    key: value for key, value in sorted(self.metrics.items())
+                    if key.startswith("l_phase_v2f_")
+                },
+            },
+            "l_strike_effective_commitment_v2c": {
+                "enabled": self.l_strike_effective_commitment_v2c_enabled,
+                "map_tier": self.map_tier,
+                "scope": "legal L dark-target dispatch only",
+                "uses_hidden_target_truth": False,
+                "legal_target_track_preserved": True,
+                "prior_unit_proposal_used_for_binding": False,
+                "prior_unit_binding_preserved": False,
+                "selection_evidence": [
+                    "own_position", "own_velocity", "remaining_life", "legal_target_track"
+                ],
+                "hard_candidate_rejection": False,
+                "state_metrics": {
+                    key: value for key, value in sorted(self.metrics.items())
+                    if key.startswith("l_effective_commitment_")
+                },
+            },
+            "l_strike_effective_commitment_v2d": {
+                "enabled": self.l_strike_effective_commitment_v2d_enabled,
+                "map_tier": self.map_tier,
+                "scope": "legal L dark-target approach confirmation and followup gating",
+                "uses_hidden_target_truth": False,
+                "approach_confirmation_window_steps": 20,
+                "approach_confirmation_minimum_progress_m": 250.0,
+                "replacement_deadline_step": 700,
+                "post_thrust_followup_heading_cosine_minimum": 0.25,
+                "post_thrust_followup_distance_envelopes_m": {
+                    "700_849": 10000,
+                    "850_949": 5000,
+                    "950_plus": 3000,
+                },
+                "followup_budget_unchanged": 2,
+                "search_corridor_priority_uses_actual_coverage": True,
             },
             "l_strike_v4_precision": {
                 "enabled": self.l_strike_v4_precision_enabled,
@@ -1658,6 +1835,13 @@ def _compile_from_deployment(observation, map_name, adapter):
     }
     choice = CHOICES[map_name]
     plan = compile_plan(case, choice)
+    plan, l_frontier_compression = apply_l_frontier_compression(
+        plan,
+        observation,
+        adapter,
+        enabled=os.environ.get("CZ_L_PHASE_V2E", "0") == "1",
+        maximum_depth_m=10_000.0,
+    )
     if os.environ.get("CZ_ULTRA_FRONTIER_V1", "0") == "1":
         plan, frontier_plan = apply_frontier_plan(plan, observation, adapter)
     else:
@@ -1691,6 +1875,7 @@ def _compile_from_deployment(observation, map_name, adapter):
         "candidate_id": choice,
         "legacy_initial_observation": {"entities": legacy_entities},
         "frontier_plan": frontier_plan,
+        "l_frontier_compression": l_frontier_compression,
     }
     if os.environ.get("CZ_L_SEARCH_V1_ACTIVE", "0") == "1":
         compiled["l_search_v1_route_override"] = install_search_route_override(

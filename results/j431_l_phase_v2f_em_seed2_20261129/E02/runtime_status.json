@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "map": "E02",
+  "seed": 2,
+  "step": 1188,
+  "smoke_limit": 0,
+  "official_max_steps": 3000,
+  "elapsed_seconds": 1249.950003349979,
+  "termination_reason": "environment_done",
+  "full_game": true
+}

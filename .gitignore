@@ -110,8 +110,11 @@ venv.bak/
 /Results/
 /results/*
 !/results/migration/
-!/results/j431_l_phase_v2b_em_seed2_20261128/
-/results/j431_l_phase_v2b_em_seed2_20261128/frozen_workspace/
+!/results/L_SEARCH_WEEKLY_REPORT_20261130.md
+!/results/j431_l_phase_v2f_em_5seed_20261129/
+!/results/j431_l_phase_v2f_em_seed2_20261129/
+/results/j431_l_phase_v2f_em_seed2_20261129/frozen_workspace/
+/results/j431_l_phase_v2f_em_seed2_20261129/**/Results/
 /preview/
 # Local pre-refactor snapshots; never import or package these copies.
 /backup/

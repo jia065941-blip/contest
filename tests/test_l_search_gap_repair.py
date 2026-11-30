@@ -195,6 +195,27 @@ class ComponentGapRepairTest(unittest.TestCase):
         self.assertEqual(repair.assign(10, current, frozenset(), repair_budget=2), ())
         self.assertGreater(repair.metrics["powered_deadline_rejections"], 0)
 
+    def test_extracted_search_corridor_is_prioritized_only_while_uncovered(self):
+        repair = ComponentGapRepair(
+            _Adapter(), enabled=True, extraction_corridor_priority=True,
+            extraction_priority_steps=250,
+        )
+        repair.note_search_extraction(
+            10, "L000", [5_000.0, 5_000.0, 0.0],
+            [[15_000.0, 5_000.0]], 0,
+        )
+        debt = repair._active_extraction_debt(10)
+        self.assertTrue(debt)
+        debt_hole = [min(debt)]
+        ordinary_hole = [(0, 9)]
+        self.assertLess(
+            repair._hole_priority(10, debt_hole, debt),
+            repair._hole_priority(10, ordinary_hole, debt),
+        )
+        repair.covered_by_unit["L001"] = set(debt)
+        self.assertEqual(repair._active_extraction_debt(11), set())
+        self.assertEqual(repair.metrics["search_extractions"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()

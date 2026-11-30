@@ -28,6 +28,14 @@ class StrikeAssignment:
     borrowed_search_keeper: bool = False
 
 
+@dataclass(frozen=True)
+class CommitmentRelease:
+    unit_key: str
+    target_id: int
+    reason: str
+    confirmation_step: int
+
+
 @dataclass
 class TargetStrikeState:
     target_id: int
@@ -93,6 +101,12 @@ class LStrikeConversionSkill:
         deferred_primary_keys: frozenset[str] = frozenset(),
         post_thrust_classifier: bool = False,
         post_thrust_soft_classifier: bool = False,
+        effective_commitment_classifier: bool = False,
+        approach_confirmation_enabled: bool = False,
+        approach_confirmation_window_steps: int = 20,
+        approach_confirmation_min_progress_m: float = 250.0,
+        post_thrust_followup_gate: bool = False,
+        post_thrust_followup_heading_minimum: float = 0.25,
         maximum_turn_allowance_steps: int = 60,
         distance_fn: Callable[[list[float], list[float]], float] | None = None,
     ) -> None:
@@ -145,6 +159,18 @@ class LStrikeConversionSkill:
         self.deferred_primary_keys = frozenset(str(key) for key in deferred_primary_keys)
         self.post_thrust_classifier = bool(post_thrust_classifier)
         self.post_thrust_soft_classifier = bool(post_thrust_soft_classifier)
+        self.effective_commitment_classifier = bool(effective_commitment_classifier)
+        self.approach_confirmation_enabled = bool(approach_confirmation_enabled)
+        self.approach_confirmation_window_steps = max(
+            15, min(30, int(approach_confirmation_window_steps))
+        )
+        self.approach_confirmation_min_progress_m = float(
+            approach_confirmation_min_progress_m
+        )
+        self.post_thrust_followup_gate = bool(post_thrust_followup_gate)
+        self.post_thrust_followup_heading_minimum = float(
+            post_thrust_followup_heading_minimum
+        )
         if self.post_thrust_classifier and self.post_thrust_soft_classifier:
             raise ValueError("hard and soft post-thrust classifiers are mutually exclusive")
         self.maximum_turn_allowance_steps = int(maximum_turn_allowance_steps)
@@ -183,6 +209,14 @@ class LStrikeConversionSkill:
             "phase_coast_unknown_heading_rejections": 0,
             "phase_soft_powered_turn_deprioritizations": 0,
             "phase_soft_coast_deprioritizations": 0,
+            "effective_powered_late_deprioritizations": 0,
+            "effective_heading_deprioritizations": 0,
+            "approach_confirmation_checks": 0,
+            "approach_confirmation_passes": 0,
+            "approach_confirmation_retirements": 0,
+            "followup_gate_distance_rejections": 0,
+            "followup_gate_heading_rejections": 0,
+            "followup_gate_unknown_heading_rejections": 0,
             "progress_checks": 0,
             "progress_retirements": 0,
             "deadline_retirements": 0,
@@ -192,6 +226,8 @@ class LStrikeConversionSkill:
             "two_hit_debt_budget_exhausted": 0,
             "two_hit_debt_failed_commitment_replacements": 0,
             "two_hit_debt_confirmed_survival_topups": 0,
+            "releasable_commitment_queries": 0,
+            "releasable_commitments": 0,
         }
 
     def merge_knowledge(self, reports: Mapping[str, Mapping]) -> None:
@@ -256,6 +292,12 @@ class LStrikeConversionSkill:
                         existing.get("last_step", -1)
                     ):
                         state.progress_by_key[str(key)] = {
+                            "dispatch_step": int(progress.get(
+                                "dispatch_step", progress.get("last_progress_step", 0)
+                            )),
+                            "initial_distance_m": float(progress.get(
+                                "initial_distance_m", progress["best_distance_m"]
+                            )),
                             "best_distance_m": float(progress["best_distance_m"]),
                             "last_progress_step": int(progress["last_progress_step"]),
                             "last_step": int(progress["last_step"]),
@@ -266,6 +308,12 @@ class LStrikeConversionSkill:
                                 "away_start_distance_m"
                             ),
                             "away_samples": int(progress.get("away_samples", 0)),
+                            "approach_confirmation_checked": bool(
+                                progress.get("approach_confirmation_checked", False)
+                            ),
+                            "approach_confirmation_step": progress.get(
+                                "approach_confirmation_step"
+                            ),
                         }
                 confirmation = row.get("alive_confirmation_step")
                 if confirmation is not None:
@@ -337,6 +385,20 @@ class LStrikeConversionSkill:
                 "eta_steps": eta,
                 "borrowed_search_keeper": False,
             })
+            state.progress_by_key.setdefault(key, {
+                "dispatch_step": int(step),
+                "initial_distance_m": distance,
+                "best_distance_m": distance,
+                "last_progress_step": int(step),
+                "last_step": int(step),
+                "last_distance_m": distance,
+                "retired_reason": None,
+                "away_start_step": None,
+                "away_start_distance_m": None,
+                "away_samples": 0,
+                "approach_confirmation_checked": False,
+                "approach_confirmation_step": None,
+            })
             self.metrics["observed_existing_bindings"] += 1
             self._refresh_expected_two_hit(state)
 
@@ -380,7 +442,9 @@ class LStrikeConversionSkill:
             speed * target_norm
         )))
 
-    def _candidate_geometry(self, step, state, key, report, protected_keys):
+    def _candidate_geometry(
+        self, step, state, key, report, protected_keys, wave: str | None = None
+    ):
         distance = self._distance(report["position"], state.position)
         straight_eta = int(ceil(distance / L_SPEED_MPS))
         borrowed = key in protected_keys
@@ -427,7 +491,26 @@ class LStrikeConversionSkill:
             # V2 never turns a legal, lifetime-feasible candidate into an
             # empty dispatch.  It only consumes the most controllable
             # candidate first, while preserving the frozen prior handoff.
-            if 600 <= int(step) < 700:
+            if self.effective_commitment_classifier and int(step) < 700:
+                # V2C ranks an assignment as an effective commitment only
+                # after accounting for both its major turn and its nominal
+                # arrival.  This remains a soft order: when no powered-phase
+                # completion exists, the least-late legal candidate is still
+                # dispatched rather than silently dropping the target.
+                completion_lateness = max(
+                    0, int(step) + eta + self.arrival_grace_steps - 700
+                )
+                heading_penalty = (
+                    0.5 if heading_cosine is None
+                    else max(0.0, (1.0 - heading_cosine) / 2.0)
+                )
+                phase_rank = heading_penalty
+                if completion_lateness:
+                    phase_rank += 100.0 + float(completion_lateness) / 60.0
+                    self.metrics["effective_powered_late_deprioritizations"] += 1
+                if heading_penalty:
+                    self.metrics["effective_heading_deprioritizations"] += 1
+            elif 600 <= int(step) < 700:
                 turn_lateness = max(0, int(step) + turn_allowance - 700)
                 if turn_lateness:
                     self.metrics["phase_soft_powered_turn_deprioritizations"] += 1
@@ -440,12 +523,37 @@ class LStrikeConversionSkill:
                 )
                 heading_penalty = (
                     0.5 if heading_cosine is None
-                    else max(0.0, -heading_cosine) * 4.0
+                    else (
+                        max(0.0, 0.5 - heading_cosine) * 2.0
+                        if self.effective_commitment_classifier
+                        else max(0.0, -heading_cosine) * 4.0
+                    )
                 )
                 distance_penalty = max(0.0, distance - maximum_distance) / maximum_distance
                 phase_rank = heading_penalty + distance_penalty
                 if phase_rank > 0.0:
                     self.metrics["phase_soft_coast_deprioritizations"] += 1
+                    if self.effective_commitment_classifier and heading_penalty:
+                        self.metrics["effective_heading_deprioritizations"] += 1
+        if (
+            self.post_thrust_followup_gate
+            and wave in {"topup", "recovery"}
+            and int(step) >= 700
+        ):
+            maximum_distance = (
+                10_000.0 if int(step) < 850
+                else 5_000.0 if int(step) < 950
+                else 3_000.0
+            )
+            if distance > maximum_distance:
+                self.metrics["followup_gate_distance_rejections"] += 1
+                return None
+            if heading_cosine is None:
+                self.metrics["followup_gate_unknown_heading_rejections"] += 1
+                return None
+            if heading_cosine < self.post_thrust_followup_heading_minimum:
+                self.metrics["followup_gate_heading_rejections"] += 1
+                return None
         flight = report.get("ultra_flight_budget") or {}
         if flight.get("calibrated_frontier"):
             if distance > float(flight.get("remaining_range_m", 0.0)):
@@ -476,6 +584,8 @@ class LStrikeConversionSkill:
                     continue
                 distance = self._distance(report["position"], state.position)
                 progress = state.progress_by_key.setdefault(key, {
+                    "dispatch_step": int(step),
+                    "initial_distance_m": distance,
                     "best_distance_m": distance,
                     "last_progress_step": int(step),
                     "last_step": int(step),
@@ -484,6 +594,8 @@ class LStrikeConversionSkill:
                     "away_start_step": None,
                     "away_start_distance_m": None,
                     "away_samples": 0,
+                    "approach_confirmation_checked": False,
+                    "approach_confirmation_step": None,
                 })
                 self.metrics["progress_checks"] += 1
                 previous_step = int(progress["last_step"])
@@ -497,6 +609,27 @@ class LStrikeConversionSkill:
                     )
                 progress["last_step"] = int(step)
                 progress["last_distance_m"] = distance
+                if (
+                    self.approach_confirmation_enabled
+                    and int(step) < 700
+                    and not progress.get("approach_confirmation_checked", False)
+                    and int(step) - int(progress.get("dispatch_step", step))
+                    >= self.approach_confirmation_window_steps
+                ):
+                    progress["approach_confirmation_checked"] = True
+                    progress["approach_confirmation_step"] = int(step)
+                    self.metrics["approach_confirmation_checks"] += 1
+                    improvement = (
+                        float(progress.get("initial_distance_m", distance))
+                        - float(progress["best_distance_m"])
+                    )
+                    if improvement < self.approach_confirmation_min_progress_m:
+                        state.ineffective_keys.add(key)
+                        progress["retired_reason"] = "no_effective_approach"
+                        self.metrics["approach_confirmation_retirements"] += 1
+                        self.metrics["progress_retirements"] += 1
+                        continue
+                    self.metrics["approach_confirmation_passes"] += 1
                 moving_away = (
                     int(step) > previous_step
                     and int(step) - previous_step <= 5
@@ -604,7 +737,9 @@ class LStrikeConversionSkill:
                 or remaining < self.minimum_remaining_steps
             ):
                 continue
-            geometry = self._candidate_geometry(step, state, key, report, protected_keys)
+            geometry = self._candidate_geometry(
+                step, state, key, report, protected_keys, wave
+            )
             if geometry is None:
                 continue
             if (
@@ -840,6 +975,8 @@ class LStrikeConversionSkill:
                 self.metrics["search_keeper_borrows"] += int(borrowed)
                 state.assigned_keys.add(key)
                 state.progress_by_key[key] = {
+                    "dispatch_step": int(step),
+                    "initial_distance_m": distance,
                     "best_distance_m": distance,
                     "last_progress_step": int(step),
                     "last_step": int(step),
@@ -848,6 +985,8 @@ class LStrikeConversionSkill:
                     "away_start_step": None,
                     "away_start_distance_m": None,
                     "away_samples": 0,
+                    "approach_confirmation_checked": False,
+                    "approach_confirmation_step": None,
                 }
                 state.dispatches.append({
                     "step": int(step),
@@ -869,6 +1008,41 @@ class LStrikeConversionSkill:
                 state.topup_sent = True
             self._refresh_expected_two_hit(state)
         return tuple(created)
+
+    def releasable_commitments(
+        self,
+        reports: Mapping[str, Mapping],
+    ) -> tuple[CommitmentRelease, ...]:
+        """Return still-bound Ls disproved by the 20-step own-track check.
+
+        Retirement and replacement keep the historical dispatch ledger intact.
+        This query only exposes units whose current task is still bound to the
+        retired target, so the runtime may return them to their existing search
+        route without treating other retirement reasons as reusable capacity.
+        """
+
+        rows: list[CommitmentRelease] = []
+        for target_id, state in sorted(self.targets.items()):
+            for key in sorted(state.ineffective_keys):
+                progress = state.progress_by_key.get(key) or {}
+                if progress.get("retired_reason") != "no_effective_approach":
+                    continue
+                report = reports.get(key)
+                task = (report or {}).get("task") or {}
+                if task.get("target_id") != target_id:
+                    continue
+                confirmation_step = progress.get("approach_confirmation_step")
+                if confirmation_step is None:
+                    continue
+                rows.append(CommitmentRelease(
+                    unit_key=key,
+                    target_id=target_id,
+                    reason="no_effective_approach",
+                    confirmation_step=int(confirmation_step),
+                ))
+        self.metrics["releasable_commitment_queries"] += 1
+        self.metrics["releasable_commitments"] += len(rows)
+        return tuple(rows)
 
     def audit(self) -> dict:
         return {
@@ -923,6 +1097,31 @@ class LStrikeConversionSkill:
                 "rejects_lifetime_feasible_candidates": False,
                 "powered_preference": "finish major turn before step 700",
                 "coast_preference": "aligned candidate inside 10/5/3 km envelope",
+            },
+            "effective_commitment_classifier": {
+                "enabled": self.effective_commitment_classifier,
+                "mode": "soft_v2c" if self.effective_commitment_classifier else "off",
+                "rejects_lifetime_feasible_candidates": False,
+                "powered_preference": "heading-aligned nominal completion before step 700",
+                "coast_preference": "heading-first soft ordering; no hard rejection",
+            },
+            "approach_confirmation": {
+                "enabled": self.approach_confirmation_enabled,
+                "window_steps": self.approach_confirmation_window_steps,
+                "minimum_progress_m": self.approach_confirmation_min_progress_m,
+                "replacement_deadline_step": 700,
+                "uses_own_track_only": True,
+            },
+            "post_thrust_followup_gate": {
+                "enabled": self.post_thrust_followup_gate,
+                "scope": "topup and recovery waves only",
+                "heading_cosine_minimum": self.post_thrust_followup_heading_minimum,
+                "distance_envelopes_m": {
+                    "700_849": 10000,
+                    "850_949": 5000,
+                    "950_plus": 3000,
+                },
+                "primary_wave_remains_soft": True,
             },
             "metrics": dict(self.metrics),
             "targets": {

@@ -1,0 +1,83 @@
+{
+  "map": "M06",
+  "artifact": "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed2_20261129/M06",
+  "command": [
+    "/home/ubuntu/yunpan/contest-cz/releases/merged_hp_seed2_20261101/.venv/bin/python",
+    "-B",
+    "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed2_20261129/frozen_workspace/tools/run_cz_ultra.py",
+    "--map",
+    "M06",
+    "--seed",
+    "2",
+    "--out",
+    "/home/ubuntu/yunpan/competition-ultra/results/j431_l_phase_v2f_em_seed2_20261129/M06"
+  ],
+  "exit_code": 0,
+  "score": 94.20289855072464,
+  "steps": 1451,
+  "elapsed_seconds": 3296.377012016019,
+  "objectives": {
+    "mother": {
+      "total": 6,
+      "discovered": 6,
+      "destroyed": 6,
+      "missing_weight": 0.0
+    },
+    "sentinel": {
+      "total": 12,
+      "discovered": 12,
+      "destroyed": 11,
+      "missing_weight": 2.0
+    },
+    "dark": {
+      "total": 15,
+      "discovered": 13,
+      "destroyed": 13,
+      "missing_weight": 2.0
+    }
+  },
+  "units": {
+    "H": {
+      "total": 24,
+      "terminal_reasons": {
+        "objective_impact": 23,
+        "terminated_without_objective_hit": 1
+      }
+    },
+    "M": {
+      "total": 37,
+      "terminal_reasons": {
+        "terminated_without_objective_hit": 35,
+        "intercepted": 2
+      }
+    },
+    "L": {
+      "total": 98,
+      "terminal_reasons": {
+        "terminated_without_objective_hit": 68,
+        "objective_impact": 26,
+        "intercepted": 4
+      }
+    }
+  },
+  "attribution_summary": {
+    "objective_count": 33,
+    "destroyed_count": 30,
+    "missed_count": 3,
+    "missing_weight": 4.0,
+    "missing_weight_by_kind": {
+      "sentinel": 2.0,
+      "dark": 2.0
+    },
+    "missed_primary_causes": {
+      "arrived_but_no_effective_hit": 1,
+      "undiscovered_or_uncovered": 2
+    },
+    "red_terminal_reasons": {
+      "objective_impact": 49,
+      "terminated_without_objective_hit": 104,
+      "intercepted": 6
+    }
+  },
+  "status": "complete"
+}

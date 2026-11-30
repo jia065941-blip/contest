@@ -21,7 +21,8 @@ FLAGS = {name: '0' for name in (
     'CZ_L_SEARCH_V5_JOINT', 'CZ_L_SEARCH_V5_TOPUP_RETRY',
     'CZ_L_SEARCH_V5_JOINT_V2', 'CZ_L_SEARCH_V5_JOINT_V3',
     'CZ_L_SEARCH_V5_JOINT_V4', 'CZ_L_SEARCH_V5_JOINT_V41',
-    'CZ_L_SEARCH_V5_JOINT_V42', 'CZ_L_SEARCH_V5_JOINT_V43')}
+    'CZ_L_SEARCH_V5_JOINT_V42', 'CZ_L_SEARCH_V5_JOINT_V43',
+    'CZ_L_PHASE_V2E', 'CZ_L_RECYCLE_INEFFECTIVE_V2F')}
 FLAGS.update({name: '1' for name in (
     'CZ_L_SEARCH_SHADOW', 'CZ_L_SEARCH_V1_GAP_REPAIR', 'CZ_L_STRIKE_V3',
     'CZ_L_SEARCH_V5', 'CZ_L_SEARCH_V5_JOINT_V431')})
@@ -77,13 +78,26 @@ def main():
                         help='Keep J4.3.1 prior dispatch and softly rank L candidates around step 700')
     parser.add_argument('--l-phase-v2b', action='store_true',
                         help='V2 soft dispatch plus legal 3D swept-coverage gap closure')
+    parser.add_argument('--l-phase-v2c', action='store_true',
+                        help='V2B coverage plus effective-commitment L strike dispatch')
+    parser.add_argument('--l-phase-v2d', action='store_true',
+                        help='V2C plus 20-step approach confirmation and corridor debt repair')
+    parser.add_argument('--l-phase-v2e', action='store_true',
+                        help='V2D plus E/M L deployment-depth compression and component reserve')
+    parser.add_argument('--l-phase-v2f', action='store_true',
+                        help='V2E plus release of 20-step ineffective L commitments')
     parser.add_argument('--smoke-steps', type=int, default=0,
                         help='Run and audit a capped game before starting full games')
     args = parser.parse_args()
     if sum((args.frontier, args.ultra_flight, args.l_phase_v1, args.l_phase_v2,
-            args.l_phase_v2b)) > 1:
+            args.l_phase_v2b, args.l_phase_v2c, args.l_phase_v2d,
+            args.l_phase_v2e, args.l_phase_v2f)) > 1:
         parser.error('--frontier, --ultra-flight and L-phase variants are mutually exclusive')
-    variant = ('j431_l_phase_v2b' if args.l_phase_v2b else
+    variant = ('j431_l_phase_v2f' if args.l_phase_v2f else
+               'j431_l_phase_v2e' if args.l_phase_v2e else
+               'j431_l_phase_v2d' if args.l_phase_v2d else
+               'j431_l_phase_v2c' if args.l_phase_v2c else
+               'j431_l_phase_v2b' if args.l_phase_v2b else
                'j431_l_phase_v2' if args.l_phase_v2 else
                'j431_l_phase_v1' if args.l_phase_v1 else
                'j431_frontier_v1' if args.frontier else
@@ -91,8 +105,12 @@ def main():
     FLAGS['CZ_ULTRA_FLIGHT_V1'] = '1' if args.ultra_flight else '0'
     FLAGS['CZ_ULTRA_FRONTIER_V1'] = '1' if args.frontier else '0'
     FLAGS['CZ_L_POST_THRUST_CLASSIFIER_V1'] = '1' if args.l_phase_v1 else '0'
-    FLAGS['CZ_L_POST_THRUST_CLASSIFIER_V2'] = '1' if (args.l_phase_v2 or args.l_phase_v2b) else '0'
-    FLAGS['CZ_L_SEARCH_COVERAGE_V2B'] = '1' if args.l_phase_v2b else '0'
+    FLAGS['CZ_L_POST_THRUST_CLASSIFIER_V2'] = '1' if (args.l_phase_v2 or args.l_phase_v2b or args.l_phase_v2c or args.l_phase_v2d or args.l_phase_v2e or args.l_phase_v2f) else '0'
+    FLAGS['CZ_L_SEARCH_COVERAGE_V2B'] = '1' if (args.l_phase_v2b or args.l_phase_v2c or args.l_phase_v2d or args.l_phase_v2e or args.l_phase_v2f) else '0'
+    FLAGS['CZ_L_STRIKE_EFFECTIVE_COMMITMENT_V2C'] = '1' if (args.l_phase_v2c or args.l_phase_v2d or args.l_phase_v2e or args.l_phase_v2f) else '0'
+    FLAGS['CZ_L_STRIKE_EFFECTIVE_COMMITMENT_V2D'] = '1' if (args.l_phase_v2d or args.l_phase_v2e or args.l_phase_v2f) else '0'
+    FLAGS['CZ_L_PHASE_V2E'] = '1' if (args.l_phase_v2e or args.l_phase_v2f) else '0'
+    FLAGS['CZ_L_RECYCLE_INEFFECTIVE_V2F'] = '1' if args.l_phase_v2f else '0'
     if args.workers < 1 or len(set(args.maps)) != len(args.maps) or args.smoke_steps < 0:
         parser.error('workers must be positive and maps unique')
     output = args.out.resolve()
@@ -185,6 +203,55 @@ def main():
                 assert adapter['l_search_v1_gap_repair']['conservative_coverage']
                 assert adapter['l_search_v1_gap_repair']['powered_deadline_step'] == 700
                 assert not adapter['l_post_thrust_classifier']['enabled']
+                assert not adapter['frontier_plan']['enabled']
+                assert not adapter['ultra_flight']['enabled']
+            if args.l_phase_v2c:
+                assert adapter['l_post_thrust_soft_classifier']['enabled']
+                assert adapter['l_search_coverage_v2b']['enabled']
+                assert adapter['l_strike_effective_commitment_v2c']['enabled']
+                assert adapter['l_strike_effective_commitment_v2c']['legal_target_track_preserved']
+                assert not adapter['l_strike_effective_commitment_v2c']['prior_unit_proposal_used_for_binding']
+                assert not adapter['l_strike_effective_commitment_v2c']['prior_unit_binding_preserved']
+                assert adapter['l_search_v1_gap_repair']['conservative_coverage']
+                assert adapter['l_search_v1_gap_repair']['powered_deadline_step'] == 700
+                assert not adapter['l_post_thrust_classifier']['enabled']
+                assert not adapter['frontier_plan']['enabled']
+                assert not adapter['ultra_flight']['enabled']
+            if args.l_phase_v2d:
+                assert adapter['l_post_thrust_soft_classifier']['enabled']
+                assert adapter['l_search_coverage_v2b']['enabled']
+                assert adapter['l_strike_effective_commitment_v2c']['enabled']
+                assert adapter['l_strike_effective_commitment_v2d']['enabled']
+                assert adapter['l_search_v1_gap_repair']['extraction_corridor_priority']
+                groups = adapter['l_strike_v3']['groups']
+                assert groups
+                assert all(row['approach_confirmation']['enabled'] for row in groups.values())
+                assert all(row['post_thrust_followup_gate']['enabled'] for row in groups.values())
+                assert not adapter['l_post_thrust_classifier']['enabled']
+                assert not adapter['frontier_plan']['enabled']
+                assert not adapter['ultra_flight']['enabled']
+            if args.l_phase_v2e:
+                assert adapter['l_post_thrust_soft_classifier']['enabled']
+                assert adapter['l_search_coverage_v2b']['enabled']
+                assert adapter['l_strike_effective_commitment_v2c']['enabled']
+                assert adapter['l_strike_effective_commitment_v2d']['enabled']
+                assert adapter['l_phase_v2e']['enabled']
+                assert adapter['l_phase_v2e']['deployment']['enabled']
+                assert adapter['l_phase_v2e']['deployment']['resulting_maximum_depth_m'] <= 10000.001
+                assert adapter['l_phase_v2e']['component_free_search_reserve'] == 3
+                assert adapter['l_phase_v2e']['discovery_capacity_audited']
+                assert not adapter['frontier_plan']['enabled']
+                assert not adapter['ultra_flight']['enabled']
+            if args.l_phase_v2f:
+                assert adapter['l_post_thrust_soft_classifier']['enabled']
+                assert adapter['l_search_coverage_v2b']['enabled']
+                assert adapter['l_strike_effective_commitment_v2c']['enabled']
+                assert adapter['l_strike_effective_commitment_v2d']['enabled']
+                assert adapter['l_phase_v2e']['enabled']
+                assert adapter['l_phase_v2e']['deployment']['enabled']
+                assert adapter['l_phase_v2f']['enabled']
+                assert adapter['l_phase_v2f']['preserves_dispatch_ledger']
+                assert adapter['l_phase_v2f']['preserves_two_hit_debt']
                 assert not adapter['frontier_plan']['enabled']
                 assert not adapter['ultra_flight']['enabled']
             assert load(smoke/'attribution.json')['status'] == 'complete'
