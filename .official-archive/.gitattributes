@@ -1,0 +1,23 @@
+scenarios/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+# 所有文本文件：仓库内统一存 LF，工作区也统一检出 LF
+* text=auto eol=lf
+
+# Windows 专用脚本必须 CRLF，否则 cmd/bat 可能出错
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# 二进制文件显式声明，避免被当作文本转换
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.pdf  binary
+*.zip  binary
+*.gz   binary
+*.exe  binary
+*.dll  binary
+*.so   binary
+*.woff binary
+*.woff2 binary

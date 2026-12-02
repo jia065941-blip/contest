@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "smoke_only": true,
+  "rows": [
+    {
+      "map": "E01",
+      "steps": 600,
+      "inventory": {
+        "H": 15,
+        "M": 24,
+        "L": 65
+      },
+      "elapsed_seconds": 705.0132009779918,
+      "motion_calls": {
+        "H": 4643,
+        "M": 10660,
+        "L": 35605
+      },
+      "motion_nonzero": {
+        "H": 479,
+        "M": 1568,
+        "L": 202
+      },
+      "motion_audit": {
+        "encoded_85": 50908,
+        "mask_restricted": 47772,
+        "mask_unrestricted": 3136
+      },
+      "action_rows": 101817,
+      "partial_score": 86.36363636363636,
+      "full_game": false,
+      "artifact": "results/smoke_e01_seed2"
+    },
+    {
+      "map": "M01",
+      "steps": 5,
+      "inventory": {
+        "H": 24,
+        "M": 37,
+        "L": 98
+      },
+      "elapsed_seconds": 14.043164315022295,
+      "motion_calls": {
+        "H": 120,
+        "M": 185,
+        "L": 490
+      },
+      "motion_nonzero": {
+        "H": 0,
+        "M": 0,
+        "L": 0
+      },
+      "motion_audit": {
+        "encoded_85": 795,
+        "mask_restricted": 795
+      },
+      "action_rows": 1590,
+      "partial_score": 0.0,
+      "full_game": false,
+      "artifact": "results/smoke_m01_seed2"
+    },
+    {
+      "map": "H01",
+      "steps": 5,
+      "inventory": {
+        "H": 40,
+        "M": 66,
+        "L": 164
+      },
+      "elapsed_seconds": 31.99935498801642,
+      "motion_calls": {
+        "H": 200,
+        "M": 330,
+        "L": 820
+      },
+      "motion_nonzero": {
+        "H": 0,
+        "M": 0,
+        "L": 0
+      },
+      "motion_audit": {
+        "encoded_85": 1350,
+        "mask_restricted": 1350
+      },
+      "action_rows": 2700,
+      "partial_score": 0.0,
+      "full_game": false,
+      "artifact": "results/smoke_h01_seed2_r2"
+    }
+  ],
+  "tests": {
+    "tests": 63,
+    "failures": 0,
+    "errors": 0,
+    "status": "passed"
+  }
+}

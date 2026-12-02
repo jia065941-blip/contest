@@ -1,0 +1,235 @@
+{
+  "schema_version": 2,
+  "name": "清道夫保留13/17与原蓝方20图",
+  "version": "20261117_clearer_13_of_17_expected_height",
+  "geometry_revision": "local_xyz_m_20261103",
+  "max_steps": 3000,
+  "all_units_depart_at_start": true,
+  "grid_required": false,
+  "cases": [
+    {
+      "id": "E01",
+      "difficulty": "easy",
+      "title": "单门扇形",
+      "scenario": "E01.json",
+      "files_sha256": {
+        "E01.json": "35e8217e3ae0b49f5b9ddd3b747c859c2ee461fc9181bf2ce5d1549bcbd97a29",
+        "images/E01.png": "30eb085e2102ab32c34c5f167b6d2d4a2699f2a9984d4af0840400153199ff95"
+      }
+    },
+    {
+      "id": "E02",
+      "difficulty": "easy",
+      "title": "偏置新月",
+      "scenario": "E02.json",
+      "files_sha256": {
+        "E02.json": "272b6d95ec27ccfda050ea3d33b3efc09b725ea115db73b3917b6d48d282c829",
+        "images/E02.png": "536c80852ed032fb70036f3014f11d12baa6e34bc1821b64ca5aa0f3e46237fb"
+      }
+    },
+    {
+      "id": "E03",
+      "difficulty": "easy",
+      "title": "三路栅栏",
+      "scenario": "E03.json",
+      "files_sha256": {
+        "E03.json": "7a6cf0c16bff14c9ecbd6e4c123fdcb8aec73d2920e14e9feedff6bc5b1a9288",
+        "images/E03.png": "d9ba4d19d06fc502e32d3b92207bf6537993439e91952cd3ae9a4a27ee148f4e"
+      }
+    },
+    {
+      "id": "E04",
+      "difficulty": "easy",
+      "title": "楔形漏斗",
+      "scenario": "E04.json",
+      "files_sha256": {
+        "E04.json": "c92d4880302addaf5646cfc02c7b2ffaee9cf4f445db5059625ab6df984116a7",
+        "images/E04.png": "308e9e0f3b6d2fada5b6683d25f24c6ddb56d85f81cad493d84ce26c6a0539bb"
+      }
+    },
+    {
+      "id": "E05",
+      "difficulty": "easy",
+      "title": "双层错门",
+      "scenario": "E05.json",
+      "files_sha256": {
+        "E05.json": "4c906d56a22453567031ff09c566184565c4eaeda3b38f6a2193b51fc385f4cf",
+        "images/E05.png": "11dc95063a165b019dc039e6aaa22059198562105b9e7b2f93d7c97ffdb89193"
+      }
+    },
+    {
+      "id": "E06",
+      "difficulty": "easy",
+      "title": "三岛接续",
+      "scenario": "E06.json",
+      "files_sha256": {
+        "E06.json": "0be4574b51325b8732988d4f18356f2b4f3e362290d8715f9b55992a0bc8df72",
+        "images/E06.png": "033757c13ad4ea4b514c9ef3712122d977698faaed579a4105e97d7d709f8aef"
+      }
+    },
+    {
+      "id": "H01",
+      "difficulty": "hard",
+      "title": "鱼骨走廊",
+      "scenario": "H01.json",
+      "files_sha256": {
+        "H01.json": "d4d5b56f417f093690d2712f1e540ba2776c6162af4b78c14b036d97a400a51f",
+        "images/H01.png": "76eba31ac26b046e93f21ff3e59e8b3897c4459da4ef9155b8bc9739aea123ac"
+      }
+    },
+    {
+      "id": "H02",
+      "difficulty": "hard",
+      "title": "三叉收束",
+      "scenario": "H02.json",
+      "files_sha256": {
+        "H02.json": "9a64f427aed09c252aa2afcdd68134b1aad7fb133bf7c3c2e0776115f5ace07e",
+        "images/H02.png": "f16d19c78676514397f66186078749b8914e806d9dfc42722a808f76af63457c"
+      }
+    },
+    {
+      "id": "H03",
+      "difficulty": "hard",
+      "title": "三层错位门",
+      "scenario": "H03.json",
+      "files_sha256": {
+        "H03.json": "12c2b87fc7f965b1cbed14a8e35e17acc54a5be2612a7226026cc663fcc603b2",
+        "images/H03.png": "e1e23b82f2b32a53674bda5bcc01c5e77b614c20c12b21690f096a9da0cac93a"
+      }
+    },
+    {
+      "id": "H04",
+      "difficulty": "hard",
+      "title": "S形防带",
+      "scenario": "H04.json",
+      "files_sha256": {
+        "H04.json": "90d4af2e0bd75b41bf41aaf40321c0c7a0c46b1c8b42853ee47459fd361d3472",
+        "images/H04.png": "45cf602b8a2f733018e345db29bb70d36dcea36712aeea10ee336d8ad59d2410"
+      }
+    },
+    {
+      "id": "H05",
+      "difficulty": "hard",
+      "title": "钩形纵深",
+      "scenario": "H05.json",
+      "files_sha256": {
+        "H05.json": "4b6b07aaf649c187a34a0e8acae37aada68810301b166669601852a7cb4c7d1b",
+        "images/H05.png": "c909dd497b321319ecb2ea42762026b0f514a80c652ec14ba012e252257044c7"
+      }
+    },
+    {
+      "id": "H06",
+      "difficulty": "hard",
+      "title": "偏置双环",
+      "scenario": "H06.json",
+      "files_sha256": {
+        "H06.json": "1268938d8cb86761a2c0e45cccd92a8f3c5c657b6ddf95967b2b8616a517ebe5",
+        "images/H06.png": "ba3236cf8bad8fdf6f92549c08481a95aa1841af96ce179fd80203be5089e374"
+      }
+    },
+    {
+      "id": "H07",
+      "difficulty": "hard",
+      "title": "五岛棋盘",
+      "scenario": "H07.json",
+      "files_sha256": {
+        "H07.json": "9d0867124e8d3c6523170d4709cb245b7fce4ed72ae9007784b8abbb90a740b4",
+        "images/H07.png": "a044ec047464242a88c7dd88b38ece7ca564fcb85204caecc97cd6786258d112"
+      }
+    },
+    {
+      "id": "H08",
+      "difficulty": "hard",
+      "title": "双弧包络",
+      "scenario": "H08.json",
+      "files_sha256": {
+        "H08.json": "446893b7b7fd0635e1b6f97e137ed867c30eb29cbe9bb9d783202a64fce281d9",
+        "images/H08.png": "97975718451971b671dff8f39e45caea44ee11c3e51b35912f607fc79a43242f"
+      }
+    },
+    {
+      "id": "M01",
+      "difficulty": "medium",
+      "title": "弧门侧切",
+      "scenario": "M01.json",
+      "files_sha256": {
+        "M01.json": "ef03e98479f36bcb9872554d0c7f8998dad4241bc0fb65726bda5f64cd014a7c",
+        "images/M01.png": "5b35a37221ebd1b72d88be7d4e7f7efe4d9fce800ad337c4fd0f3972434b04ff"
+      }
+    },
+    {
+      "id": "M02",
+      "difficulty": "medium",
+      "title": "菱堡外环",
+      "scenario": "M02.json",
+      "files_sha256": {
+        "M02.json": "957c0ebf51fd29fd12b8b0c6977db8a5b6a1f257e4c3ba990f455fc1c3c396f5",
+        "images/M02.png": "c8f088bb824ce5e572b274c424380e963f41cadd2b59d3384b34bc2db66905df"
+      }
+    },
+    {
+      "id": "M03",
+      "difficulty": "medium",
+      "title": "双门分流",
+      "scenario": "M03.json",
+      "files_sha256": {
+        "M03.json": "deadcacf31d1a2dc0a091503e7faec56f362507fb2fbcd8eb5edfe47abd17a0c",
+        "images/M03.png": "37555c2a451f36335a8b6792ea2f4e4ae1e3c0ac627d870320478ea1f3a75898"
+      }
+    },
+    {
+      "id": "M04",
+      "difficulty": "medium",
+      "title": "断续阶梯",
+      "scenario": "M04.json",
+      "files_sha256": {
+        "M04.json": "02c0e7b4a9b3961f576500ebeeda8167e2adf22e83efcbdea76dc8677c722063",
+        "images/M04.png": "2ecf511d836115e58c60ebf77af95733b69fe5ff7de28a68c86344d2b6a08965"
+      }
+    },
+    {
+      "id": "M05",
+      "difficulty": "medium",
+      "title": "沙漏双颈",
+      "scenario": "M05.json",
+      "files_sha256": {
+        "M05.json": "92664c84198bbbce518eda18b5b8975542936a7993e4745361f3d51ab404ae9e",
+        "images/M05.png": "df4da8d43bc06e979f4f6d3c73bba0d52eac5a60fee5ba63bfa7f083d16e23d1"
+      }
+    },
+    {
+      "id": "M06",
+      "difficulty": "medium",
+      "title": "北窗南堡",
+      "scenario": "M06.json",
+      "files_sha256": {
+        "M06.json": "e83ff0d9462d321f3c8faf0fd5bad81c69b918811df5ec4b047fafffb6a6b3aa",
+        "images/M06.png": "c85946af91dafc8ddf0b80b1037902980ec8d0703f1a82375b7eaaf78b13b2cb"
+      }
+    }
+  ],
+  "scoring": "destroyed_objective_weight_ratio",
+  "interceptor_counts": {
+    "easy": 78,
+    "medium": 146,
+    "hard": 348
+  },
+  "ratio_denominator": "毁灭者数量＋突击者数量",
+  "coordinate_system": {
+    "x": "east",
+    "y": "north",
+    "z": "height",
+    "unit": "metre"
+  },
+  "manual_sha256": "c6959078079bb6069cbd260e44e46ed12bed698f05f6347566baff152e820cd3",
+  "heavy_counts": {
+    "easy": 15,
+    "medium": 24,
+    "hard": 40
+  },
+  "clearer_counts": {
+    "easy": 65,
+    "medium": 98,
+    "hard": 164
+  }
+}
