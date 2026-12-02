@@ -1,0 +1,39 @@
+{
+  "schema_version": "qwen-motion-soft-chunk-evaluation-v1",
+  "status": "complete",
+  "base_model": "/home/ubuntu/yunpan/contest-cz/runtime/qwen3-4b/model",
+  "adapter": "/home/ubuntu/yunpan/contest-cz/runtime/qwen3-4b/adapters/motion_soft_h4_dagger_e04_weighted_v2_20261107/adapter",
+  "input": "/home/ubuntu/yunpan/contest-cz/runtime/qwen3-4b/data/motion_soft_h4_dagger_e04_v1_20261107/test.jsonl",
+  "input_sha256": "86a83d236150e5f54f855d298e7cf44704c694cdb301333bb96a5f69f5eba625",
+  "seed": 20261108,
+  "original_rows": 500,
+  "evaluated_rows": 1000,
+  "mirror_augmentation": true,
+  "temperature": 2.0,
+  "metrics": {
+    "rows": 1000,
+    "horizon": 4,
+    "maps": [
+      "M01",
+      "M02"
+    ],
+    "teacher_forced_position_accuracy": [
+      0.848,
+      0.886,
+      0.862,
+      0.87
+    ],
+    "autoregressive_position_accuracy": [
+      0.845,
+      0.824,
+      0.762,
+      0.709
+    ],
+    "exact_chunk_accuracy": 0.638,
+    "mean_temperature_kl": 0.15304969054460527,
+    "mirror_pairs": 500,
+    "mirror_consistency": 0.858,
+    "elapsed_seconds": 195.57057166099548
+  },
+  "scope": "offline held-out sequence-distillation evaluation; not native score evidence"
+}

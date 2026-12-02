@@ -1,0 +1,295 @@
+{
+  "status": "complete",
+  "partitions": {
+    "development17": {
+      "planned": 1,
+      "completed": 1,
+      "means": {
+        "a_current": 100.0,
+        "b_sat_cache": 100.0,
+        "c_h_relay": 100.0,
+        "d_terminal": 100.0,
+        "e_packaging": 100.0
+      },
+      "gains": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "harms": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "ties": {
+        "b_sat_cache": 1,
+        "c_h_relay": 1,
+        "d_terminal": 1,
+        "e_packaging": 1
+      }
+    },
+    "adapted_M06": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "harms": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "ties": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      }
+    },
+    "remaining_test2": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "harms": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "ties": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      }
+    },
+    "all_requested": {
+      "planned": 1,
+      "completed": 1,
+      "means": {
+        "a_current": 100.0,
+        "b_sat_cache": 100.0,
+        "c_h_relay": 100.0,
+        "d_terminal": 100.0,
+        "e_packaging": 100.0
+      },
+      "gains": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "harms": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "ties": {
+        "b_sat_cache": 1,
+        "c_h_relay": 1,
+        "d_terminal": 1,
+        "e_packaging": 1
+      }
+    }
+  },
+  "rows": [
+    {
+      "map": "M04",
+      "seed": 2,
+      "status": "complete",
+      "policies": {
+        "a_current": {
+          "score": 100.0,
+          "steps": 3000,
+          "termination": "time_limit",
+          "native_summary_sha256": "6293a05dfd39502da5d3c3c0cc62c239f7510386d228cd06654c511e2230e55b",
+          "execution_sha256": "c560bfe3adc3c91c2941c9d6081f7c93d3f18fd42c48a7b678d9d6687f1c1a82",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 31,
+            "M_shadow_issued": 0,
+            "M_shadow_receipts": 0,
+            "chronological_HP_records": 20358,
+            "strategy_choice": "KEEP",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        },
+        "b_sat_cache": {
+          "score": 100.0,
+          "steps": 3000,
+          "termination": "time_limit",
+          "native_summary_sha256": "6293a05dfd39502da5d3c3c0cc62c239f7510386d228cd06654c511e2230e55b",
+          "execution_sha256": "c2949d4b701255d4b5899e7dff3b1657f238f156eb6d95804d3120548c73b31c",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 31,
+            "M_shadow_issued": 164,
+            "M_shadow_receipts": 164,
+            "chronological_HP_records": 20358,
+            "strategy_choice": "KEEP",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        },
+        "c_h_relay": {
+          "score": 100.0,
+          "steps": 3000,
+          "termination": "time_limit",
+          "native_summary_sha256": "6293a05dfd39502da5d3c3c0cc62c239f7510386d228cd06654c511e2230e55b",
+          "execution_sha256": "779cd04611c86f83849780568ecd9010b649fabfd89622e031657efd947f1fb9",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 31,
+            "M_shadow_issued": 131,
+            "M_shadow_receipts": 131,
+            "chronological_HP_records": 20358,
+            "strategy_choice": "KEEP",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        },
+        "d_terminal": {
+          "score": 100.0,
+          "steps": 3000,
+          "termination": "time_limit",
+          "native_summary_sha256": "6293a05dfd39502da5d3c3c0cc62c239f7510386d228cd06654c511e2230e55b",
+          "execution_sha256": "578fad3cbf04293d432f9a05cb055b0c2d9256c2eee334cfc2cb4f06cd375d25",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 31,
+            "M_shadow_issued": 521,
+            "M_shadow_receipts": 521,
+            "chronological_HP_records": 20344,
+            "strategy_choice": "KEEP",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        },
+        "e_packaging": {
+          "score": 100.0,
+          "steps": 3000,
+          "termination": "time_limit",
+          "native_summary_sha256": "6293a05dfd39502da5d3c3c0cc62c239f7510386d228cd06654c511e2230e55b",
+          "execution_sha256": "4e6231bb9f2bae65571da0dc11b77d587425bf6a054897577b78bdc9fb7d98c8",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 31,
+            "M_shadow_issued": 730,
+            "M_shadow_receipts": 730,
+            "chronological_HP_records": 20344,
+            "strategy_choice": "KEEP",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        }
+      },
+      "actual_trajectories": 2,
+      "event_triggered": true,
+      "gains": {
+        "a_current": 0.0,
+        "b_sat_cache": 0.0,
+        "c_h_relay": 0.0,
+        "d_terminal": 0.0,
+        "e_packaging": 0.0
+      },
+      "no_divergence_note": null,
+      "archive": {
+        "path": "M04.tar.gz",
+        "sha256": "d4a23e832f8eec956bd7d0640f2790997ec8d4992a41ad1fbb77de13b150fed1",
+        "files": {
+          "branches/a_current/branch_audit.json": "5a3eb0af0859ffc08af1aa2db66ac91156823ab084426f2ea9a5f5f9db7466c5",
+          "branches/a_current/combat_metrics.json": "7b3bf61623303692f2506054d55495fa5ba7486256816f6ab18e42de0adedf89",
+          "branches/a_current/console.log": "38ac62443ccaca7d21beb0f9269058866fae500fa02108048c78809b116b6b9a",
+          "branches/a_current/execution.json": "c560bfe3adc3c91c2941c9d6081f7c93d3f18fd42c48a7b678d9d6687f1c1a82",
+          "branches/a_current/legal_terminal_trace.json": "a5206c50335eb6d31ec55d325bf419f86091e9f45581a8d4cd27e3f56de2d11c",
+          "branches/a_current/native/episode/summary.json": "6293a05dfd39502da5d3c3c0cc62c239f7510386d228cd06654c511e2230e55b",
+          "branches/b_sat_cache/branch_audit.json": "3c8db8d628eb33742823ad8be4a24f5b8fccef134d0e1a7f49123bada4a80547",
+          "branches/b_sat_cache/combat_metrics.json": "cb496556d707db1afe829aaefa82e1717166b9fae9a72a2502b0ad2482035c99",
+          "branches/b_sat_cache/console.log": "e1b51dd1091fdaf9054196be437c2802e6a932f93b13a81f83e5bcd104c71aa4",
+          "branches/b_sat_cache/execution.json": "c2949d4b701255d4b5899e7dff3b1657f238f156eb6d95804d3120548c73b31c",
+          "branches/b_sat_cache/legal_terminal_trace.json": "ac7a02b5135d9f2876431c0092b21ae5157757801779d6a46bdc4671b9cac68c",
+          "branches/b_sat_cache/native/episode/summary.json": "6293a05dfd39502da5d3c3c0cc62c239f7510386d228cd06654c511e2230e55b",
+          "branches/c_h_relay/branch_audit.json": "01bff3e2478d4bfb02febd3527384f9d1d995364811fbddde1fcdd25085b017b",
+          "branches/c_h_relay/combat_metrics.json": "8f464a7dcc44333043904efd449cf0cc6109348c4981b09da3e1f01e448c04cc",
+          "branches/c_h_relay/console.log": "b990757042ac33b13e9b5cb30d8f7d81fa38941161677b39e02a289ae0ce349f",
+          "branches/c_h_relay/execution.json": "779cd04611c86f83849780568ecd9010b649fabfd89622e031657efd947f1fb9",
+          "branches/c_h_relay/legal_terminal_trace.json": "82e556a2c08417e4c989d405f909be58d19ce8b5413fe76f5771b81e0ae01ab8",
+          "branches/c_h_relay/native/episode/summary.json": "6293a05dfd39502da5d3c3c0cc62c239f7510386d228cd06654c511e2230e55b",
+          "branches/d_terminal/branch_audit.json": "401df0ed49d736d83ee0f03f2e2544155f7d1e3719f3b1fe4d815e6fc61bb688",
+          "branches/d_terminal/combat_metrics.json": "c60488a0211b17405235d63a0b1516f1ae7a5b67f860d2ff0bf166d759d0e127",
+          "branches/d_terminal/console.log": "18b27178835bc63c352c7b8d80885e17b57043a7e6d64c56e848ad80f676d070",
+          "branches/d_terminal/execution.json": "578fad3cbf04293d432f9a05cb055b0c2d9256c2eee334cfc2cb4f06cd375d25",
+          "branches/d_terminal/legal_terminal_trace.json": "81529a8049f82c439ef44cbe2103a0882bc5f9c1d3f851102db538c0961d6bd2",
+          "branches/d_terminal/native/episode/summary.json": "6293a05dfd39502da5d3c3c0cc62c239f7510386d228cd06654c511e2230e55b",
+          "branches/e_packaging/branch_audit.json": "bf9d59e4d3a447933060ccd7e3c2dfba9e1b66af6195e44c32a19d3d398eba17",
+          "branches/e_packaging/combat_metrics.json": "191ff13889217be2774eba90433aaa09a4267b068969490a4b133ed84e40dd65",
+          "branches/e_packaging/console.log": "cd80d143c342c160c9865559dbb008aa0a910875e1c2cf9830037a11882dfc49",
+          "branches/e_packaging/execution.json": "4e6231bb9f2bae65571da0dc11b77d587425bf6a054897577b78bdc9fb7d98c8",
+          "branches/e_packaging/legal_terminal_trace.json": "38c24f5faa141a43bf51007ac567f299ca8b8baf72fc9222cb2a7330cff7f966",
+          "branches/e_packaging/native/episode/summary.json": "6293a05dfd39502da5d3c3c0cc62c239f7510386d228cd06654c511e2230e55b",
+          "children.json": "ec779f9556251957eaa3f2a1ab50a11dbfa60f20cd81086053a47a4a0ee5d39b",
+          "comparison.json": "f5aac82e81bf16dad3ebb2c6a966ac2eb505edf5929fa2b903edf90bd55f22e8",
+          "root_console.log": "b8209b8b7bcfe0aa2f7885bec4e09e35d99ae2eeca4e0adbb2ab6240eb9537b2",
+          "snapshot.json": "588029dbabb5f6b29cb51473e29bb742ed770a7fa442a42e8b4d4b1565538948"
+        },
+        "validated_by_reopening": true
+      }
+    }
+  ],
+  "failures": [],
+  "missing_maps": [],
+  "admission": {
+    "b_sat_cache": {
+      "mean": 100.0,
+      "mean_gain": 0.0,
+      "regressed_maps": [],
+      "accepted": true
+    },
+    "c_h_relay": {
+      "mean": 100.0,
+      "mean_gain": 0.0,
+      "regressed_maps": [],
+      "accepted": true
+    },
+    "d_terminal": {
+      "mean": 100.0,
+      "mean_gain": 0.0,
+      "regressed_maps": [],
+      "accepted": true
+    },
+    "e_packaging": {
+      "mean": 100.0,
+      "mean_gain": 0.0,
+      "regressed_maps": [],
+      "accepted": true
+    }
+  },
+  "external_model_API_calls": 0,
+  "retries": 0,
+  "limitation": "Fresh roots on this host, official address tie ordering retained. Historical99.4278 is a reference, never substituted for current returns."
+}

@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "rows": 2943,
+  "new_rows": 0,
+  "previously_scored_rows": 2943,
+  "qwen_ppo_agreement": 0.41216445803601764,
+  "qwen_knowledge_agreement": 0.0010193679918450561,
+  "qwen_action_counts": {
+    "0": 0,
+    "1": 2936,
+    "2": 7
+  },
+  "confidence_margin_mean": 0.9590534762310507,
+  "model_forward_ms_mean_per_batch": null,
+  "batches": 0,
+  "knowledge_version": "mission-rules-v1",
+  "knowledge_sha256": "9daf3f796dbfb387e23473e45e2caf97976d4e7e482c89745398cf20cb384b16",
+  "prompt_profiles": [
+    "unknown"
+  ]
+}

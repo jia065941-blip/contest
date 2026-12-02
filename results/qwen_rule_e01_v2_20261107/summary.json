@@ -1,0 +1,125 @@
+{
+  "status": "complete",
+  "partitions": {
+    "development17": {
+      "planned": 1,
+      "completed": 1,
+      "means": {
+        "merged": 84.0909090909091,
+        "merged_hp": 84.0909090909091
+      },
+      "gains": 0,
+      "harms": 0,
+      "ties": 1
+    },
+    "adapted_M06": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": 0,
+      "harms": 0,
+      "ties": 0
+    },
+    "remaining_test2": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": 0,
+      "harms": 0,
+      "ties": 0
+    },
+    "all_requested": {
+      "planned": 1,
+      "completed": 1,
+      "means": {
+        "merged": 84.0909090909091,
+        "merged_hp": 84.0909090909091
+      },
+      "gains": 0,
+      "harms": 0,
+      "ties": 1
+    }
+  },
+  "rows": [
+    {
+      "map": "E01",
+      "seed": 2,
+      "status": "complete",
+      "policies": {
+        "merged": {
+          "score": 84.0909090909091,
+          "steps": 3000,
+          "termination": "time_limit",
+          "native_summary_sha256": "d6ceebdb24a3efd80d93c69165e66ebc44fd1c7095ffa4bce12831265be5be5b",
+          "execution_sha256": "56e412c2b9fd9871ad7471196af070af1e195f034e3038f32a808173f2e977c5",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 22,
+            "chronological_HP_records": 13518,
+            "strategy_choice": "KEEP",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        },
+        "merged_hp": {
+          "score": 84.0909090909091,
+          "steps": 3000,
+          "termination": "time_limit",
+          "native_summary_sha256": "d6ceebdb24a3efd80d93c69165e66ebc44fd1c7095ffa4bce12831265be5be5b",
+          "execution_sha256": "56e412c2b9fd9871ad7471196af070af1e195f034e3038f32a808173f2e977c5",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 22,
+            "chronological_HP_records": 13518,
+            "strategy_choice": "KEEP",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        }
+      },
+      "actual_trajectories": 1,
+      "event_triggered": false,
+      "hp_gain": 0.0,
+      "no_divergence_note": "One actual command-equivalent trajectory, not two simulations",
+      "archive": {
+        "path": "E01.tar.gz",
+        "sha256": "bbb109d458ec3e7a6d9f60c653e978689c6ee10533f565e4d61af7517117b730",
+        "files": {
+          "combat_metrics.json": "bf83e13d6d4160cb726cb7c57e6f2315368ae561a143536568025ce66a1d5717",
+          "comparison.json": "ba8ca3b366cc25f81477abde8db99ab2709a1d0a5ed8391e1f49e3fd58b96bdb",
+          "execution.json": "56e412c2b9fd9871ad7471196af070af1e195f034e3038f32a808173f2e977c5",
+          "legal_terminal_trace.json": "ac3262273b798007a610180bb90596aebd91e0a185ca99e13ae0f08fa0e3c7dc",
+          "native/20261106_160943_039700/summary.json": "d6ceebdb24a3efd80d93c69165e66ebc44fd1c7095ffa4bce12831265be5be5b",
+          "root_console.log": "9689386a58b4d7dceb906c9d763ee4995ec7af84260ee4b3445137dd2d5d929a"
+        },
+        "validated_by_reopening": true
+      }
+    }
+  ],
+  "failures": [],
+  "missing_maps": [],
+  "external_model_API_calls": 0,
+  "retries": 0,
+  "limitation": "Experimental knowledge-rule motion override. Frozen release validation fields do not certify the replaced low-level policy; use only as a diagnostic.",
+  "experimental_rule_override": {
+    "schema_version": "native-rule-override-report-v1",
+    "status": "complete",
+    "experimental": true,
+    "formal_release_claim_invalidated": true,
+    "reason": "V12-R3 select_action was intentionally replaced by executable knowledge rules",
+    "rows": 89214,
+    "executed_action_counts": {
+      "0": 3079,
+      "1": 82920,
+      "2": 3215
+    },
+    "mask_fallbacks": 0,
+    "knowledge_sha256": "323a3ef4615a672fab52a3c7e4201d5f69eabb751e8cb5bbed8bb1de4d3537c0",
+    "trace_root": "/home/ubuntu/yunpan/contest-cz/results/qwen_rule_e01_v2_20261107/rule_override_inputs",
+    "scope": "single-map diagnostic; not deployment or generalization evidence"
+  }
+}

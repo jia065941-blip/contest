@@ -1,0 +1,38 @@
+{
+  "skill_name": "Frozen merged-HP plus M-only ShadowGuide A-E ablation",
+  "arms": [
+    {
+      "label": "a_current",
+      "HP": true,
+      "M_shadow_level": 0
+    },
+    {
+      "label": "b_sat_cache",
+      "HP": true,
+      "M_shadow_level": 1
+    },
+    {
+      "label": "c_h_relay",
+      "HP": true,
+      "M_shadow_level": 2
+    },
+    {
+      "label": "d_terminal",
+      "HP": true,
+      "M_shadow_level": 3
+    },
+    {
+      "label": "e_packaging",
+      "HP": true,
+      "M_shadow_level": 4
+    }
+  ],
+  "scope": "Same-state A-E comparison. A is frozen merged-HP; B-E only modify M legal-track execution and never alter DS choices, A00-A11, H/L commands, satellite timing, or PPO weights.",
+  "seed": 2,
+  "max_steps": 3000,
+  "strategy_check_seconds": 15,
+  "strategy_cutoff_seconds": 900,
+  "strategy_max_uses": 1,
+  "winning_policy": "not_selected_until_zero-regression gate passes",
+  "reference_mean": 99.42779973649539
+}

@@ -1,0 +1,53 @@
+{
+  "status": "failed",
+  "partitions": {
+    "development17": {
+      "planned": 1,
+      "completed": 0,
+      "means": null,
+      "gains": 0,
+      "harms": 0,
+      "ties": 0
+    },
+    "adapted_M06": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": 0,
+      "harms": 0,
+      "ties": 0
+    },
+    "remaining_test2": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": 0,
+      "harms": 0,
+      "ties": 0
+    },
+    "all_requested": {
+      "planned": 1,
+      "completed": 0,
+      "means": null,
+      "gains": 0,
+      "harms": 0,
+      "ties": 0
+    }
+  },
+  "rows": [],
+  "failures": [
+    {
+      "error": "KeyboardInterrupt('Controller interrupted; no automatic retries')",
+      "active": [
+        "E04"
+      ],
+      "pending": []
+    }
+  ],
+  "missing_maps": [
+    "E04"
+  ],
+  "external_model_API_calls": 0,
+  "retries": 0,
+  "limitation": "Fresh roots on this host, official address tie ordering retained. Historical99.4278 is a reference, never substituted for current returns."
+}

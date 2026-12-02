@@ -1,0 +1,30 @@
+{
+  "schema_version": "qwen-motion-soft-distill-evaluation-v1",
+  "status": "complete",
+  "base_model": "/home/ubuntu/yunpan/contest-cz/runtime/qwen3-4b/model",
+  "adapter": "/home/ubuntu/yunpan/contest-cz/runtime/qwen3-4b/adapters/motion_soft_h1_comp_e01_interp50_v4_20261108/adapter",
+  "input": "/home/ubuntu/yunpan/contest-cz/runtime/qwen3-4b/data/motion_soft_h1_comp_e01_diagnostics_v1_20261108/competition_diagnostic.jsonl",
+  "input_sha256": "bfde140081a015f2c73b94d0e089af5c61f74fdb7d793066da455c1f8ccd7180",
+  "seed": 20261110,
+  "original_rows": 500,
+  "evaluated_rows": 1000,
+  "mirror_augmentation": true,
+  "temperature": 2.0,
+  "metrics": {
+    "rows": 1000,
+    "maps": [
+      "competition-E01-R9"
+    ],
+    "teacher_action_accuracy": 0.433,
+    "mean_temperature_kl": 0.15591205096244812,
+    "student_action_counts": {
+      "0": 483,
+      "1": 216,
+      "2": 301
+    },
+    "mirror_pairs": 500,
+    "mirror_consistency": 0.508,
+    "elapsed_seconds": 76.99458241462708
+  },
+  "scope": "offline held-out teacher-distribution evaluation; not native score evidence"
+}

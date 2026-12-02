@@ -1,0 +1,168 @@
+{
+  "schema_version": "qwen-motion-counterfactual-v1",
+  "status": "complete",
+  "scope": "local-encounter proxy; not formal full-simulator evidence",
+  "checkpoint": "/home/ubuntu/yunpan/contest-cz/releases/merged_hp_seed2_20261101/app/r3/model.pt",
+  "checkpoint_sha256": "2338b69fd5bb39c617d5a3fbee7c6c68e96cfe7c75faaf4dac70ade1f6358140",
+  "checkpoint_algorithm": "local_avoid_set_attention_ppo_v1",
+  "checkpoint_training_source": "complete_simulator_only",
+  "observation_contract": {
+    "max_threats": 8,
+    "actor_dim": 85,
+    "critic_dim": 125,
+    "padding": "valid-bit masked",
+    "positional_encoding": false
+  },
+  "environment_config": {
+    "dt": 1.0,
+    "horizon_steps": 1000,
+    "avoid_angle_deg": 15.0,
+    "unit_turn_rates_deg_s": [
+      56.1,
+      70.2,
+      90.0
+    ],
+    "integrated_turn_actions": true,
+    "straight_recovery_deg": 90.0,
+    "control_interval_sec": 1.0,
+    "unit_speeds_mps": [
+      200.0,
+      120.0,
+      100.0
+    ],
+    "bug_speed_mps": 250.0,
+    "bug_turn_rate_deg_s": 12.0,
+    "hit_radius_m": 100.0,
+    "threat_distance_scale_m": 10000.0,
+    "goal_distance_scale_m": 100000.0,
+    "relative_speed_scale_mps": 500.0,
+    "t_cpa_scale_s": 60.0,
+    "risk_t_cpa_s": 45.0,
+    "risk_d_cpa_m": 3000.0,
+    "risk_distance_m": 1000.0,
+    "evade_clear_distance_m": 2500.0,
+    "evade_clear_steps": 3,
+    "arrival_radius_m": 100.0,
+    "arrival_segment_check": true,
+    "goal_distance_min_m": 40000.0,
+    "goal_distance_max_m": 80000.0,
+    "bug_spawn_min_m": 3000.0,
+    "bug_spawn_max_m": 10000.0,
+    "stage2_bearing_limit_deg": 180.0,
+    "stage2_bearing_min_deg": 0.0,
+    "stage3_simultaneous_probability": 0.34,
+    "stage3_pincer_probability": 0.33,
+    "stage3_same_side_probability": 0.15,
+    "stage3_delay_min_steps": 5,
+    "stage3_delay_max_steps": 15,
+    "stage3_pincer_min_deg": 45.0,
+    "stage3_pincer_max_deg": 100.0,
+    "stage3_trail_jitter_deg": 10.0,
+    "dangerous_spawn_only": false,
+    "dangerous_max_cpa_m": 500.0,
+    "progress_scale": 0.0,
+    "progress_fraction_scale": 1.0,
+    "hit_penalty": 2.0,
+    "evade_bonus": 0.0,
+    "deviation_penalty": 0.0,
+    "oscillation_penalty": 0.0,
+    "action_switch_penalty": 0.002,
+    "turn_reversal_penalty": 0.01,
+    "time_penalty": 0.0,
+    "recovery_penalty": 0.0,
+    "heading_error_penalty": 0.0,
+    "maneuver_burst_limit_steps": 0,
+    "excess_maneuver_penalty": 0.0,
+    "arrival_bonus": 5.0,
+    "timeout_penalty": 1.0,
+    "recovery_bonus": 0.0,
+    "recovery_heading_tolerance_deg": 5.0,
+    "terminate_on_evade": false,
+    "retire_threats_on_evade": true,
+    "actor_risk_gate": false,
+    "actor_action_history": true,
+    "encode_track_source": true,
+    "peer_track_probability": 0.25,
+    "satellite_track_probability": 0.5,
+    "safety_improvement_scale": 0.0,
+    "unsafe_straight_penalty": 0.0,
+    "reward_clip": 10.0
+  },
+  "knowledge_version": "mission-rules-v2",
+  "knowledge_sha256": "323a3ef4615a672fab52a3c7e4201d5f69eabb751e8cb5bbed8bb1de4d3537c0",
+  "branch_horizon": 24,
+  "gamma": 0.99,
+  "decision_stride": 4,
+  "max_decisions_per_episode": 24,
+  "max_episode_steps": 160,
+  "split_seed_ranges": {
+    "train": [
+      10000,
+      10029
+    ],
+    "validation": [
+      20000,
+      20007
+    ],
+    "test": [
+      30000,
+      30007
+    ]
+  },
+  "summaries": {
+    "train": {
+      "episodes": 30,
+      "rows": 478,
+      "best_action_counts": {
+        "0": 52,
+        "1": 374,
+        "2": 52
+      },
+      "rule_action_counts": {
+        "0": 184,
+        "1": 110,
+        "2": 184
+      },
+      "ambiguous_rows": 0,
+      "margin_mean": 0.40363925425377584,
+      "margin_median": 0.31342090876761025,
+      "symmetry_max_abs_return_error": 4.440892098500626e-16
+    },
+    "validation": {
+      "episodes": 8,
+      "rows": 118,
+      "best_action_counts": {
+        "0": 14,
+        "1": 90,
+        "2": 14
+      },
+      "rule_action_counts": {
+        "0": 49,
+        "1": 20,
+        "2": 49
+      },
+      "ambiguous_rows": 0,
+      "margin_mean": 0.36448041234944856,
+      "margin_median": 0.22947575604318615,
+      "symmetry_max_abs_return_error": 4.440892098500626e-16
+    },
+    "test": {
+      "episodes": 8,
+      "rows": 178,
+      "best_action_counts": {
+        "0": 6,
+        "1": 166,
+        "2": 6
+      },
+      "rule_action_counts": {
+        "0": 41,
+        "1": 96,
+        "2": 41
+      },
+      "ambiguous_rows": 0,
+      "margin_mean": 0.30943262942740696,
+      "margin_median": 0.3803737575630429,
+      "symmetry_max_abs_return_error": 4.996003610813204e-16
+    }
+  }
+}

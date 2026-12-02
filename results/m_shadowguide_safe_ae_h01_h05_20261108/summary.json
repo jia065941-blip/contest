@@ -1,0 +1,71 @@
+{
+  "status": "running",
+  "partitions": {
+    "development17": {
+      "planned": 2,
+      "completed": 0,
+      "means": null,
+      "gains": {
+        "e_packaging": 0
+      },
+      "harms": {
+        "e_packaging": 0
+      },
+      "ties": {
+        "e_packaging": 0
+      }
+    },
+    "adapted_M06": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": {
+        "e_packaging": 0
+      },
+      "harms": {
+        "e_packaging": 0
+      },
+      "ties": {
+        "e_packaging": 0
+      }
+    },
+    "remaining_test2": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": {
+        "e_packaging": 0
+      },
+      "harms": {
+        "e_packaging": 0
+      },
+      "ties": {
+        "e_packaging": 0
+      }
+    },
+    "all_requested": {
+      "planned": 2,
+      "completed": 0,
+      "means": null,
+      "gains": {
+        "e_packaging": 0
+      },
+      "harms": {
+        "e_packaging": 0
+      },
+      "ties": {
+        "e_packaging": 0
+      }
+    }
+  },
+  "rows": [],
+  "failures": [],
+  "missing_maps": [
+    "H01",
+    "H05"
+  ],
+  "admission": {},
+  "external_model_API_calls": 0,
+  "retries": 0,
+  "limitation": "Fresh roots on this host, official address tie ordering retained. Historical99.4278 is a reference, never substituted for current returns."
+}

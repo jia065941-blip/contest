@@ -1,0 +1,63 @@
+{
+  "schema_version": "motion-knowledge-v1",
+  "knowledge_version": "mission-rules-v2",
+  "observation_contract": {
+    "actor_dim": 85,
+    "max_threats": 8,
+    "threat_features": 9,
+    "actions": {
+      "0": "LEFT",
+      "1": "STRAIGHT",
+      "2": "RIGHT"
+    }
+  },
+  "scales": {
+    "goal_distance_m": 100000.0,
+    "threat_distance_m": 10000.0,
+    "relative_speed_mps": 500.0,
+    "time_to_cpa_s": 60.0
+  },
+  "mission_gate": {
+    "recovery_deadband_deg": 4.0,
+    "terminal_goal_distance_m": [12000.0, 10000.0, 8000.0],
+    "late_flight_fraction": 0.85,
+    "engage_distance_m": [1000.0, 850.0, 600.0],
+    "engage_time_to_cpa_s": [45.0, 32.0, 20.0],
+    "engage_cpa_distance_m": [3000.0, 2000.0, 900.0],
+    "emergency_distance_m": [750.0, 600.0, 450.0],
+    "terminal_risk_scale": 0.65
+  },
+  "rules": [
+    {
+      "id": "K01_NO_URGENT_THREAT",
+      "priority": 10,
+      "statement": "When no interceptor is urgent, prefer STRAIGHT unless recovery is required."
+    },
+    {
+      "id": "K02_RECOVER_TO_GOAL",
+      "priority": 20,
+      "statement": "After a non-straight action, turn toward the goal until the heading error is inside the recovery deadband, then choose STRAIGHT."
+    },
+    {
+      "id": "K03_EVADE_NEAREST_URGENT",
+      "priority": 30,
+      "statement": "For urgent interceptors, rank risk with mirror-invariant distance, CPA, time-to-CPA and absolute-bearing terms, then turn away from the selected bearing. Combine exact risk ties symmetrically; use previous action or goal direction only for a residual near-zero bearing, and keep straight when the geometry has no directional preference."
+    },
+    {
+      "id": "K04_TERMINAL_CONSERVATISM",
+      "priority": 40,
+      "statement": "Near the goal or late in flight, apply the terminal risk scale before declaring a threat urgent."
+    }
+  ],
+  "admission_policy": {
+    "automatic_rule_mutation": false,
+    "required_evidence": [
+      "legal-observation-only trigger",
+      "same-state three-action counterfactual advantage",
+      "held-out-map non-inferiority",
+      "left-right symmetry check",
+      "regression suite pass"
+    ]
+  }
+}
+

@@ -1,0 +1,116 @@
+{
+  "status": "failed",
+  "partitions": {
+    "development17": {
+      "planned": 1,
+      "completed": 0,
+      "means": null,
+      "gains": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "harms": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "ties": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      }
+    },
+    "adapted_M06": {
+      "planned": 1,
+      "completed": 0,
+      "means": null,
+      "gains": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "harms": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "ties": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      }
+    },
+    "remaining_test2": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "harms": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "ties": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      }
+    },
+    "all_requested": {
+      "planned": 2,
+      "completed": 0,
+      "means": null,
+      "gains": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "harms": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      },
+      "ties": {
+        "b_sat_cache": 0,
+        "c_h_relay": 0,
+        "d_terminal": 0,
+        "e_packaging": 0
+      }
+    }
+  },
+  "rows": [],
+  "failures": [
+    {
+      "error": "RuntimeError('M01: native exit1; retained in /dev/shm/m_shadowguide_abcde_m01_m06_20261108/M01')",
+      "active": [
+        "M01",
+        "M06"
+      ],
+      "pending": []
+    }
+  ],
+  "missing_maps": [
+    "M01",
+    "M06"
+  ],
+  "admission": {},
+  "external_model_API_calls": 0,
+  "retries": 0,
+  "limitation": "Fresh roots on this host, official address tie ordering retained. Historical99.4278 is a reference, never substituted for current returns."
+}

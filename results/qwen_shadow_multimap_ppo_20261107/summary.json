@@ -1,0 +1,390 @@
+{
+  "status": "complete",
+  "partitions": {
+    "development17": {
+      "planned": 5,
+      "completed": 5,
+      "means": {
+        "merged": 98.18181818181819,
+        "merged_hp": 99.0909090909091
+      },
+      "gains": 1,
+      "harms": 0,
+      "ties": 4
+    },
+    "adapted_M06": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": 0,
+      "harms": 0,
+      "ties": 0
+    },
+    "remaining_test2": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": 0,
+      "harms": 0,
+      "ties": 0
+    },
+    "all_requested": {
+      "planned": 5,
+      "completed": 5,
+      "means": {
+        "merged": 98.18181818181819,
+        "merged_hp": 99.0909090909091
+      },
+      "gains": 1,
+      "harms": 0,
+      "ties": 4
+    }
+  },
+  "rows": [
+    {
+      "map": "E02",
+      "seed": 2,
+      "status": "complete",
+      "policies": {
+        "merged": {
+          "score": 100.0,
+          "steps": 1801,
+          "termination": "environment_done",
+          "native_summary_sha256": "d63ba9869f221c1447482af36dc0a5087520fc5c70553bac29be29f673f8e40a",
+          "execution_sha256": "53ff3f9253f398315a91cba9e020256babdb8c77a264520fbf8065b116cca3e3",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 21,
+            "chronological_HP_records": 8749,
+            "strategy_choice": "A",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        },
+        "merged_hp": {
+          "score": 100.0,
+          "steps": 1801,
+          "termination": "environment_done",
+          "native_summary_sha256": "d63ba9869f221c1447482af36dc0a5087520fc5c70553bac29be29f673f8e40a",
+          "execution_sha256": "d70630e23b19102c9d4be2716430f4823ad4ccf5e8d0782b0d935ac194c271f0",
+          "validation": {
+            "status": "passed",
+            "issued": 9,
+            "receipts": 9,
+            "fixed_HP_participants": 21,
+            "chronological_HP_records": 8749,
+            "strategy_choice": "A",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        }
+      },
+      "actual_trajectories": 2,
+      "event_triggered": true,
+      "hp_gain": 0.0,
+      "no_divergence_note": null,
+      "archive": {
+        "path": "E02.tar.gz",
+        "sha256": "c830277c0140a63900aae803b54f15234067b1881f92003789c442c1c8f55faf",
+        "files": {
+          "branches/merged/branch_audit.json": "b48f714cdbd9f083b4e72ad3533d2669b9143b3c03bfddae18fd0472b92565dc",
+          "branches/merged/combat_metrics.json": "dbf7623344ff45f75d70ff6c2a8c1a9d7b9ce7346bd6018185ad8f814592a4ac",
+          "branches/merged/console.log": "476f3aec4936070bdd57f0533cb9d2070a58a9247503c131dc9ea8b200323565",
+          "branches/merged/execution.json": "53ff3f9253f398315a91cba9e020256babdb8c77a264520fbf8065b116cca3e3",
+          "branches/merged/legal_terminal_trace.json": "b1bfa8b3a195b60464b70f3163070f2ab10c6a7b67e51ed6d406d46dcedfa716",
+          "branches/merged/native/episode/summary.json": "d63ba9869f221c1447482af36dc0a5087520fc5c70553bac29be29f673f8e40a",
+          "branches/merged_hp/branch_audit.json": "dc377f6b4a498be375a9c9157551c6cdecdc97d21bab217fd41164c1b21f5191",
+          "branches/merged_hp/combat_metrics.json": "c2b1f99fb76e698b88d102bad83907cf51878b8936d8d5213d4f64372477357c",
+          "branches/merged_hp/console.log": "5a834abb572222af4f1e3d820a13cb2a424e55fa0a207a221589ff044610a30e",
+          "branches/merged_hp/execution.json": "d70630e23b19102c9d4be2716430f4823ad4ccf5e8d0782b0d935ac194c271f0",
+          "branches/merged_hp/legal_terminal_trace.json": "3b264ed8e73faec5b846852e6f1fbfa865c17502d6afd403659345924a14f1f4",
+          "branches/merged_hp/native/episode/summary.json": "d63ba9869f221c1447482af36dc0a5087520fc5c70553bac29be29f673f8e40a",
+          "children.json": "e3c21b021b1eafb2289530e92c1b5529d81c0339a592ff2c86bcad14b0a053bf",
+          "comparison.json": "ffdc3aab4a1cb42f946d50deea65e2b2b2a0fed03db299a63c3a27eb0d82f3f6",
+          "root_console.log": "ab18717d3871897f80a1d317db74457bcd059565f67c5ef7d1da820103a0e15c",
+          "snapshot.json": "a492985e73526ef250672f819edb66307ba5bca5b9d952539c2b961b57cafeab"
+        },
+        "validated_by_reopening": true
+      }
+    },
+    {
+      "map": "E04",
+      "seed": 2,
+      "status": "complete",
+      "policies": {
+        "merged": {
+          "score": 95.45454545454545,
+          "steps": 1801,
+          "termination": "environment_done",
+          "native_summary_sha256": "7e098a44cb0e4bca256ff70c3ddef58dadba66783138edf27112306f2e2bd123",
+          "execution_sha256": "c48bcf446a4d316073402032772cac09db2e30521606b595a5ad9cc96c780e31",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 22,
+            "chronological_HP_records": 8760,
+            "strategy_choice": "KEEP",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        },
+        "merged_hp": {
+          "score": 95.45454545454545,
+          "steps": 1801,
+          "termination": "environment_done",
+          "native_summary_sha256": "7e098a44cb0e4bca256ff70c3ddef58dadba66783138edf27112306f2e2bd123",
+          "execution_sha256": "c6e19a02c5d3f496c1c673208eed7b19d0ef12fef7559c69ede31e0334394fa6",
+          "validation": {
+            "status": "passed",
+            "issued": 140,
+            "receipts": 140,
+            "fixed_HP_participants": 22,
+            "chronological_HP_records": 8761,
+            "strategy_choice": "KEEP",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        }
+      },
+      "actual_trajectories": 2,
+      "event_triggered": true,
+      "hp_gain": 0.0,
+      "no_divergence_note": null,
+      "archive": {
+        "path": "E04.tar.gz",
+        "sha256": "074eac5c99c09a31f6e0f16ed210be88410f3c71cdca27d18c87cd308ceed1c6",
+        "files": {
+          "branches/merged/branch_audit.json": "69a405193f895af398a910bd1ba9a2ac2491650fba7b332e9f676f8d463687d1",
+          "branches/merged/combat_metrics.json": "df443e550d06c69fc0e4101e34b173b4d445566aca8b5e73c329e57215cd86c0",
+          "branches/merged/console.log": "be0ef1944ceb3d01ffaf6ee8ae553d0225a4d08489885e52dc7ec027465d7786",
+          "branches/merged/execution.json": "c48bcf446a4d316073402032772cac09db2e30521606b595a5ad9cc96c780e31",
+          "branches/merged/legal_terminal_trace.json": "a3b9085ded2c99cf02998cf95910cdc63aa5f654a17790e476a5089a53079e46",
+          "branches/merged/native/episode/summary.json": "7e098a44cb0e4bca256ff70c3ddef58dadba66783138edf27112306f2e2bd123",
+          "branches/merged_hp/branch_audit.json": "f82db3a381312d002a3f178a82fdc1f6d0b9e47056191d533d600d486b670203",
+          "branches/merged_hp/combat_metrics.json": "1a27947f43d6720457d9e7862d0d7bd5a65fa2ed985be931605ec05f6a27d4ec",
+          "branches/merged_hp/console.log": "b6294a424c26c652fe2efa6c25f084cb179587bd5a53aec197d96b9ffd3d1171",
+          "branches/merged_hp/execution.json": "c6e19a02c5d3f496c1c673208eed7b19d0ef12fef7559c69ede31e0334394fa6",
+          "branches/merged_hp/legal_terminal_trace.json": "a0d13dea61e7db457c3ed6879c9bf0e4172f888ef1e650df1444be785b99f35d",
+          "branches/merged_hp/native/episode/summary.json": "7e098a44cb0e4bca256ff70c3ddef58dadba66783138edf27112306f2e2bd123",
+          "children.json": "babbddd16041edc8e7f90f8a8dc7e85d4edd83903e61932f37c0a8c09bbbb926",
+          "comparison.json": "807b0b4c36c77f00e6f105205997ec30cd7a6dc20cc7265b01e6ad02e50a96fd",
+          "root_console.log": "6788b9bb9acc6f4876ec0cb07f078e47f9db74fd926f28fbaf53600bd07f430c",
+          "snapshot.json": "e68110da9046095f2d1206be55c2656ba64f1fd1c596254a4e8d43dab5a67368"
+        },
+        "validated_by_reopening": true
+      }
+    },
+    {
+      "map": "E03",
+      "seed": 2,
+      "status": "complete",
+      "policies": {
+        "merged": {
+          "score": 95.45454545454545,
+          "steps": 1801,
+          "termination": "environment_done",
+          "native_summary_sha256": "12dbd50a69b1546eb1f6a308b5d6a8a6f179f9c07cc4c1ced8517b616ea31f34",
+          "execution_sha256": "c91f0fb50be15494a808363237559a814dccebede09d513a512ab4564673c2da",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 22,
+            "chronological_HP_records": 10416,
+            "strategy_choice": "A",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        },
+        "merged_hp": {
+          "score": 100.0,
+          "steps": 1801,
+          "termination": "environment_done",
+          "native_summary_sha256": "66eb4ec81955cd04cb362c6cd7bf74abbfd09cc01c01a827e67ad8943658c24b",
+          "execution_sha256": "78ad6f7bb5359a4dde95c2aa024ebe621e25206832eb147b8b05e8c63899320c",
+          "validation": {
+            "status": "passed",
+            "issued": 6,
+            "receipts": 6,
+            "fixed_HP_participants": 22,
+            "chronological_HP_records": 10416,
+            "strategy_choice": "A",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        }
+      },
+      "actual_trajectories": 2,
+      "event_triggered": true,
+      "hp_gain": 4.545454545454547,
+      "no_divergence_note": null,
+      "archive": {
+        "path": "E03.tar.gz",
+        "sha256": "75e878a83f3f2fbfcf59cb3158fede1cd45986c2dab507509b4f6deac7733d7f",
+        "files": {
+          "branches/merged/branch_audit.json": "ad4b0769fea7e30a5d9962fdd39abccb31040c1cdfe6d710fc9e044d3312ff8e",
+          "branches/merged/combat_metrics.json": "3b35dfb5631966a9cc6fbb1eb0c31094907b820c49edf1671dd7bc5ac9a8f217",
+          "branches/merged/console.log": "f0e6f48e7d6d2e335830b4acf1a1100c50164f7784ac885a1d956a4fdb89db69",
+          "branches/merged/execution.json": "c91f0fb50be15494a808363237559a814dccebede09d513a512ab4564673c2da",
+          "branches/merged/legal_terminal_trace.json": "771cd08e12ed4fff2092c09e63e00c7a443d99abcb96b5a9f72218a27ef3c6d0",
+          "branches/merged/native/episode/summary.json": "12dbd50a69b1546eb1f6a308b5d6a8a6f179f9c07cc4c1ced8517b616ea31f34",
+          "branches/merged_hp/branch_audit.json": "b8a9916fcb88dd86a580e72b61dcc98892c607d0c4be16ac4611f0f7a087e7c5",
+          "branches/merged_hp/combat_metrics.json": "f2f74ad33d1a15d3aa1f3272101871154ed9ee04ab4a905e9812b53a9afb903f",
+          "branches/merged_hp/console.log": "84795e7963ff7e5c08a58e3e1facc9032386f5425e71db36ba53ce1e0a7742db",
+          "branches/merged_hp/execution.json": "78ad6f7bb5359a4dde95c2aa024ebe621e25206832eb147b8b05e8c63899320c",
+          "branches/merged_hp/legal_terminal_trace.json": "efbf3ea3cbd92e61786cbbedb70836671377ef159de446f8029e0fe9d90df26f",
+          "branches/merged_hp/native/episode/summary.json": "66eb4ec81955cd04cb362c6cd7bf74abbfd09cc01c01a827e67ad8943658c24b",
+          "children.json": "835eff13c4ff6f4bbfdce9c05e026d37cf40f4d78905a2b24f16346cad59a913",
+          "comparison.json": "8c79915310a7a0d55dff502c10ace65f6d21b693d8e706fa17d885600e2c40c0",
+          "root_console.log": "e72b796df6d2fdefd1e50fa3ce393c8d2486eff81a32b1056689ebf0a95774b7",
+          "snapshot.json": "10b990af46ffb00d81d36f799c7610539a5fc85cdb69d031d23e7569d66e52e6"
+        },
+        "validated_by_reopening": true
+      }
+    },
+    {
+      "map": "M02",
+      "seed": 2,
+      "status": "complete",
+      "policies": {
+        "merged": {
+          "score": 100.0,
+          "steps": 1801,
+          "termination": "environment_done",
+          "native_summary_sha256": "01fe39cea9b500f901b6adae24b072d0be11e31558e1411cb154e463ef45a948",
+          "execution_sha256": "c5dffdb955538023f61a3903ed7d980d9247df9a9315a0530731871401715079",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 33,
+            "chronological_HP_records": 15998,
+            "strategy_choice": "KEEP",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        },
+        "merged_hp": {
+          "score": 100.0,
+          "steps": 1801,
+          "termination": "environment_done",
+          "native_summary_sha256": "01fe39cea9b500f901b6adae24b072d0be11e31558e1411cb154e463ef45a948",
+          "execution_sha256": "2a66da595485878cb6adfa725af0248445550555bd0ab5120bb7d13ab59aff6e",
+          "validation": {
+            "status": "passed",
+            "issued": 10,
+            "receipts": 10,
+            "fixed_HP_participants": 33,
+            "chronological_HP_records": 15998,
+            "strategy_choice": "KEEP",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        }
+      },
+      "actual_trajectories": 2,
+      "event_triggered": true,
+      "hp_gain": 0.0,
+      "no_divergence_note": null,
+      "archive": {
+        "path": "M02.tar.gz",
+        "sha256": "33a16ab426e04e5b1fb32aac1fd0adefbac68d6d4ca956ba8a740f2c7fc94926",
+        "files": {
+          "branches/merged/branch_audit.json": "b3765fcea4b87978491dec6a96c64107180732028268306501a45471cf8397c1",
+          "branches/merged/combat_metrics.json": "c763183d0c68e32e0e8179d299f5a094d789d17f89fd52fb2c5eabb03a6923b5",
+          "branches/merged/console.log": "9e2111d37f24b0d78a366ed2583a47430b7476a7b25fc7ee75c47006f40ba90e",
+          "branches/merged/execution.json": "c5dffdb955538023f61a3903ed7d980d9247df9a9315a0530731871401715079",
+          "branches/merged/legal_terminal_trace.json": "b7041611e957aea73bb760f875347312a0980b49bc83400da9b66dde6de087cb",
+          "branches/merged/native/episode/summary.json": "01fe39cea9b500f901b6adae24b072d0be11e31558e1411cb154e463ef45a948",
+          "branches/merged_hp/branch_audit.json": "1987ca6dbe1fe321a4a10065c1d3b89ca14adacc7572d9b4d93d976b7a6a801d",
+          "branches/merged_hp/combat_metrics.json": "6736a09f51735c476d04dc164658d71245f568f1e9904cf15ecce053de652214",
+          "branches/merged_hp/console.log": "f45ab542909bfaef41911416710b3b4391457a6cd8710e0a0f25316ad963fded",
+          "branches/merged_hp/execution.json": "2a66da595485878cb6adfa725af0248445550555bd0ab5120bb7d13ab59aff6e",
+          "branches/merged_hp/legal_terminal_trace.json": "c3836b50b5dae5f478c73af2659213665ffc97bb4b232f36135e3b9a5cb13c88",
+          "branches/merged_hp/native/episode/summary.json": "01fe39cea9b500f901b6adae24b072d0be11e31558e1411cb154e463ef45a948",
+          "children.json": "72bcf5a0d8492cc6968e964d8500a36c6c70efbebd394277b549aeff971581a1",
+          "comparison.json": "ad3bdfcbe46397218540f00b923aff25cf2066aa7cbb0386e33a637ed5dc356f",
+          "root_console.log": "642241a18c1cc3812b8ec2b188848c2b30bbd4c190829c71ee4ff22bf1c30464",
+          "snapshot.json": "e36bf260f1195ef786824566e26c31d79cfda7f8dec6decc7829735bb33d93c6"
+        },
+        "validated_by_reopening": true
+      }
+    },
+    {
+      "map": "M01",
+      "seed": 2,
+      "status": "complete",
+      "policies": {
+        "merged": {
+          "score": 100.0,
+          "steps": 3000,
+          "termination": "time_limit",
+          "native_summary_sha256": "4362785cf2ac412d42bdf89707ea2480124b2b00a7df2655901c60068f3b291f",
+          "execution_sha256": "37f5761051ce73b17e6c10bdbe42a491e54e27cdcdbb5ff9d80be4ea67d2e1a7",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 31,
+            "chronological_HP_records": 21050,
+            "strategy_choice": "A",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        },
+        "merged_hp": {
+          "score": 100.0,
+          "steps": 3000,
+          "termination": "time_limit",
+          "native_summary_sha256": "a7ff367ff0d853fa17ee3fd41e92e8a65bcbf5b274360646deccdbc553a204b7",
+          "execution_sha256": "3936b90ac46237e661cc1b858ee759e995cfe25c869138ee9a2d2740a5803bed",
+          "validation": {
+            "status": "passed",
+            "issued": 70,
+            "receipts": 70,
+            "fixed_HP_participants": 31,
+            "chronological_HP_records": 21049,
+            "strategy_choice": "A",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        }
+      },
+      "actual_trajectories": 2,
+      "event_triggered": true,
+      "hp_gain": 0.0,
+      "no_divergence_note": null,
+      "archive": {
+        "path": "M01.tar.gz",
+        "sha256": "fdf3c325f69529d12334634b7401d2bbb90714f596c311d3c4c3e93755a25e4f",
+        "files": {
+          "branches/merged/branch_audit.json": "8ed6fa526d4f647315d8b4fc3046e368921d12b202f4dd0767486cd72a728603",
+          "branches/merged/combat_metrics.json": "abc2801672112552b727bbbc737c4b8816da0901c6803995ba2d90841d7e688b",
+          "branches/merged/console.log": "c078f9c7e123446af3c7fcce5a0fa80f809a130245849bcb41f9386582134983",
+          "branches/merged/execution.json": "37f5761051ce73b17e6c10bdbe42a491e54e27cdcdbb5ff9d80be4ea67d2e1a7",
+          "branches/merged/legal_terminal_trace.json": "dfdfb83d8d125027aad6c1b3c8b70f630532e86ddecd3d415798ffd033fdaa4f",
+          "branches/merged/native/episode/summary.json": "4362785cf2ac412d42bdf89707ea2480124b2b00a7df2655901c60068f3b291f",
+          "branches/merged_hp/branch_audit.json": "b77eb7b5f34c85ba8be12cb866b61dea9903a1bc255284eb3101e7b5c1275a9d",
+          "branches/merged_hp/combat_metrics.json": "b4f1b7e63d745b474d1a92862ed1784f346f48ed183fe4e65b999b3487a10de7",
+          "branches/merged_hp/console.log": "32400f8038fb5e3076e0775bb3d6619724019d2295f41f5aea97453872bb4062",
+          "branches/merged_hp/execution.json": "3936b90ac46237e661cc1b858ee759e995cfe25c869138ee9a2d2740a5803bed",
+          "branches/merged_hp/legal_terminal_trace.json": "4c99f91536b88637abfa99e518b9638d46c518965ea3e5c99c98d68ad6554385",
+          "branches/merged_hp/native/episode/summary.json": "a7ff367ff0d853fa17ee3fd41e92e8a65bcbf5b274360646deccdbc553a204b7",
+          "children.json": "9a3f7bab82bc49bae7308444126994cd9d160112c97895efa6db3c3f86ad247c",
+          "comparison.json": "4cedb34e09f803d4c0cc8880d73da06c4de575d189d0219945148bb5073fb8c0",
+          "root_console.log": "3eeaff912720b6def74d7ce6fa58b8270169f45647be3f97c0766ec4c67ddeb2",
+          "snapshot.json": "5ec67225bb14d909980b06a795da8cd59fd21626024dbcd2115955d94a69e765"
+        },
+        "validated_by_reopening": true
+      }
+    }
+  ],
+  "failures": [],
+  "missing_maps": [],
+  "external_model_API_calls": 0,
+  "retries": 0,
+  "limitation": "Fresh roots on this host, official address tie ordering retained. Historical99.4278 is a reference, never substituted for current returns."
+}

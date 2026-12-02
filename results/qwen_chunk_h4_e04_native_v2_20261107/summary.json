@@ -1,0 +1,147 @@
+{
+  "status": "complete",
+  "partitions": {
+    "development17": {
+      "planned": 1,
+      "completed": 1,
+      "means": {
+        "merged": 38.63636363636363,
+        "merged_hp": 38.63636363636363
+      },
+      "gains": 0,
+      "harms": 0,
+      "ties": 1
+    },
+    "adapted_M06": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": 0,
+      "harms": 0,
+      "ties": 0
+    },
+    "remaining_test2": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": 0,
+      "harms": 0,
+      "ties": 0
+    },
+    "all_requested": {
+      "planned": 1,
+      "completed": 1,
+      "means": {
+        "merged": 38.63636363636363,
+        "merged_hp": 38.63636363636363
+      },
+      "gains": 0,
+      "harms": 0,
+      "ties": 1
+    }
+  },
+  "rows": [
+    {
+      "map": "E04",
+      "seed": 2,
+      "status": "complete",
+      "policies": {
+        "merged": {
+          "score": 38.63636363636363,
+          "steps": 1801,
+          "termination": "environment_done",
+          "native_summary_sha256": "c132bc9fea6ce7730375a600cf02be73182f69a53cdc552a4c217863427fa30b",
+          "execution_sha256": "62ffd5562e7cc391008f4f40e323e7affba05f9af28309b002b4855b1139df83",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 22,
+            "chronological_HP_records": 6365,
+            "strategy_choice": null,
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        },
+        "merged_hp": {
+          "score": 38.63636363636363,
+          "steps": 1801,
+          "termination": "environment_done",
+          "native_summary_sha256": "c132bc9fea6ce7730375a600cf02be73182f69a53cdc552a4c217863427fa30b",
+          "execution_sha256": "62ffd5562e7cc391008f4f40e323e7affba05f9af28309b002b4855b1139df83",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 22,
+            "chronological_HP_records": 6365,
+            "strategy_choice": null,
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        }
+      },
+      "actual_trajectories": 1,
+      "event_triggered": false,
+      "hp_gain": 0.0,
+      "no_divergence_note": "One actual command-equivalent trajectory, not two simulations",
+      "archive": {
+        "path": "E04.tar.gz",
+        "sha256": "36de376420062e92c3c9afd88d73145f1892eab64435376ec082dd91b94d4906",
+        "files": {
+          "combat_metrics.json": "d45faaefc6a82af48ebf7352a62f18aa2ec13177feccb9fc91d57c83bf386431",
+          "comparison.json": "b278e3530be0ab3637b9f43ea38d6b47349bb7881f9beb9348f6135f32cd7e0b",
+          "execution.json": "62ffd5562e7cc391008f4f40e323e7affba05f9af28309b002b4855b1139df83",
+          "legal_terminal_trace.json": "4ee72855cc161c49c9fdefbe58adcc96b63bd6a94f9aad89e8f1678067a99ac3",
+          "native/20261107_134438_350319/summary.json": "c132bc9fea6ce7730375a600cf02be73182f69a53cdc552a4c217863427fa30b",
+          "root_console.log": "93345ca5129fa2b427d4c654c25effa96a9322ac2063ae0d738e7c333386641f"
+        },
+        "validated_by_reopening": true
+      }
+    }
+  ],
+  "failures": [],
+  "missing_maps": [],
+  "external_model_API_calls": 0,
+  "retries": 0,
+  "limitation": "Experimental Qwen motion takeover. Frozen release validation fields do not certify the replaced low-level policy.",
+  "experimental_qwen_chunk_override": {
+    "schema_version": "native-qwen-chunk-override-report-v1",
+    "status": "complete",
+    "experimental": true,
+    "formal_release_claim_invalidated": true,
+    "reason": "V12-R3 select_action was intentionally replaced by Qwen ACT chunks",
+    "horizon": 4,
+    "rows": 76811,
+    "qwen_requests": 706,
+    "qwen_cached_actions": 1579,
+    "forced_mask_actions": 74526,
+    "error_fallbacks": 0,
+    "ppo_select_action_calls": 0,
+    "action_sources": {
+      "forced_mask": 74526,
+      "qwen_cached_chunk": 1579,
+      "qwen_new_chunk": 706
+    },
+    "executed_action_counts": {
+      "0": 0,
+      "1": 76811,
+      "2": 0
+    },
+    "interrupt_counts": {
+      "forced_mask": 74526,
+      "primary_threat_side_changed": 48,
+      "terminal_mode_changed": 7,
+      "urgent_count_changed": 132
+    },
+    "mean_executed_chunk_length": 3.236543909348442,
+    "mean_request_round_trip_ms": 255.37250033812597,
+    "mean_model_forward_ms": 249.28170398389526,
+    "errors": 0,
+    "adapter_path": "/home/ubuntu/yunpan/contest-cz/runtime/qwen3-4b/adapters/motion_chunk_h4_e_pilot_v1_20261107/adapter",
+    "adapter_schema": "qwen-motion-chunk-lora-v1",
+    "knowledge_sha256": "323a3ef4615a672fab52a3c7e4201d5f69eabb751e8cb5bbed8bb1de4d3537c0",
+    "trace_root": "/home/ubuntu/yunpan/contest-cz/results/qwen_chunk_h4_e04_native_v2_20261107/qwen_chunk_override_inputs",
+    "scope": "experimental native takeover; held-out non-inferiority is not implied"
+  }
+}

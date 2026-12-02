@@ -1,0 +1,118 @@
+{
+  "status": "complete",
+  "partitions": {
+    "development17": {
+      "planned": 1,
+      "completed": 1,
+      "means": {
+        "merged": 100.0,
+        "merged_hp": 100.0
+      },
+      "gains": 0,
+      "harms": 0,
+      "ties": 1
+    },
+    "adapted_M06": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": 0,
+      "harms": 0,
+      "ties": 0
+    },
+    "remaining_test2": {
+      "planned": 0,
+      "completed": 0,
+      "means": null,
+      "gains": 0,
+      "harms": 0,
+      "ties": 0
+    },
+    "all_requested": {
+      "planned": 1,
+      "completed": 1,
+      "means": {
+        "merged": 100.0,
+        "merged_hp": 100.0
+      },
+      "gains": 0,
+      "harms": 0,
+      "ties": 1
+    }
+  },
+  "rows": [
+    {
+      "map": "M01",
+      "seed": 2,
+      "status": "complete",
+      "policies": {
+        "merged": {
+          "score": 100.0,
+          "steps": 3000,
+          "termination": "time_limit",
+          "native_summary_sha256": "75f7e1e5f15ef7381dd79997975b56762a6abe02039868f4d669ecfb808aba97",
+          "execution_sha256": "26c751368f5fc7ec0085908e0a8392e4e24abe65cd0efe8fe71d7d4ba45880d3",
+          "validation": {
+            "status": "passed",
+            "issued": 0,
+            "receipts": 0,
+            "fixed_HP_participants": 31,
+            "chronological_HP_records": 23441,
+            "strategy_choice": "A",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        },
+        "merged_hp": {
+          "score": 100.0,
+          "steps": 3000,
+          "termination": "time_limit",
+          "native_summary_sha256": "23d12ab9d88d5651360cbb0e1bd445fbeb6bfeccf4f2672559831eafb3afe422",
+          "execution_sha256": "b5bd0606fb5e12519cb22d492a73ef584be3b9bae41611325fc45938f172927b",
+          "validation": {
+            "status": "passed",
+            "issued": 67,
+            "receipts": 67,
+            "fixed_HP_participants": 31,
+            "chronological_HP_records": 23439,
+            "strategy_choice": "A",
+            "HP_replayed_from_legal_history": true,
+            "whole_policy_estimand": true
+          }
+        }
+      },
+      "actual_trajectories": 2,
+      "event_triggered": true,
+      "hp_gain": 0.0,
+      "no_divergence_note": null,
+      "archive": {
+        "path": "M01.tar.gz",
+        "sha256": "d0cfaf1cfa52f692092e99cfc5bb3bc573930f51cb924132e36034ee3a941e57",
+        "files": {
+          "branches/merged/branch_audit.json": "5dda6fab4ad4dcd9066a699170fb9a07fb79e03b97d67abfaff4cb1a71b66acb",
+          "branches/merged/combat_metrics.json": "8fdb9c75c761e4b5a58f3411ebd095cf3394c54bc8fa787bab61ce19e0b8fcbf",
+          "branches/merged/console.log": "d9d49a56ce6ad790810fa973d9fae99d7a15731e7ba7effda30bbe34b8d7c508",
+          "branches/merged/execution.json": "26c751368f5fc7ec0085908e0a8392e4e24abe65cd0efe8fe71d7d4ba45880d3",
+          "branches/merged/legal_terminal_trace.json": "ab1dd71eb39356bb7441343ab8f1c665b76841de536c3f47bef47871e9a8b0e2",
+          "branches/merged/native/episode/summary.json": "75f7e1e5f15ef7381dd79997975b56762a6abe02039868f4d669ecfb808aba97",
+          "branches/merged_hp/branch_audit.json": "d54b0eecc4a0ed8085f4b5931539a4e6f9f5d44ff3c3bd0d3eeb39dd6ee692e5",
+          "branches/merged_hp/combat_metrics.json": "ce1205ffcda8532a88b739a1ecad8e65c440d9a16af0242047955ac7869012c6",
+          "branches/merged_hp/console.log": "10cd69ae5613ecb8710b8d32d055c231e81b6a5363c2f59faa08978949df4a7e",
+          "branches/merged_hp/execution.json": "b5bd0606fb5e12519cb22d492a73ef584be3b9bae41611325fc45938f172927b",
+          "branches/merged_hp/legal_terminal_trace.json": "a3f540a7e6ee430632d9f4b44a4a797136af0e16722bfc8ccd2acab300b20a98",
+          "branches/merged_hp/native/episode/summary.json": "23d12ab9d88d5651360cbb0e1bd445fbeb6bfeccf4f2672559831eafb3afe422",
+          "children.json": "914c5c4bbd88dc5d77de0252c46735319bdce7357bea6df82ae7a4f7beed8562",
+          "comparison.json": "254f344943e983a272f57c294d7e45f9dfd67d11b12b81408a144d129f94f5b2",
+          "root_console.log": "06973f9e9df8928a4bb72e1eeb8126660ce03d6a7caa001df947ffef7843a7b1",
+          "snapshot.json": "89f0e3d9f4e1de031d9ea2363c182ad659136b704f88fe0d0a6085248e2f7e1a"
+        },
+        "validated_by_reopening": true
+      }
+    }
+  ],
+  "failures": [],
+  "missing_maps": [],
+  "external_model_API_calls": 0,
+  "retries": 0,
+  "limitation": "Fresh roots on this host, official address tie ordering retained. Historical99.4278 is a reference, never substituted for current returns."
+}
