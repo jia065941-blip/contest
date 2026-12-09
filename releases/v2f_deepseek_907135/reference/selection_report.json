@@ -1,0 +1,217 @@
+{
+  "validated_choices": 20,
+  "top1": 20,
+  "mean": 90.713465085639,
+  "best_mean": 90.713465085639,
+  "errors": {},
+  "scope": "Actual DeepSeek choices, development matrix replay",
+  "rows": [
+    {
+      "map": "E01",
+      "choice": "A13",
+      "selected_mean": 100.0,
+      "best_mean": 100.0,
+      "best_choices": [
+        "A13",
+        "A22"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "E02",
+      "choice": "A13",
+      "selected_mean": 98.18181818181819,
+      "best_mean": 98.18181818181819,
+      "best_choices": [
+        "A08",
+        "A13"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "E03",
+      "choice": "A16",
+      "selected_mean": 98.63636363636364,
+      "best_mean": 98.63636363636364,
+      "best_choices": [
+        "A16",
+        "A20"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "E04",
+      "choice": "A06",
+      "selected_mean": 99.0909090909091,
+      "best_mean": 99.0909090909091,
+      "best_choices": [
+        "A06",
+        "A17",
+        "A21"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "E05",
+      "choice": "A12",
+      "selected_mean": 97.27272727272728,
+      "best_mean": 97.27272727272728,
+      "best_choices": [
+        "A12"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "E06",
+      "choice": "A01",
+      "selected_mean": 99.54545454545455,
+      "best_mean": 99.54545454545455,
+      "best_choices": [
+        "A01"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "H01",
+      "choice": "A04",
+      "selected_mean": 81.2,
+      "best_mean": 81.2,
+      "best_choices": [
+        "A02",
+        "A04"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "H02",
+      "choice": "A04",
+      "selected_mean": 88.8,
+      "best_mean": 88.8,
+      "best_choices": [
+        "A04"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "H03",
+      "choice": "A04",
+      "selected_mean": 82.0,
+      "best_mean": 82.0,
+      "best_choices": [
+        "A04"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "H04",
+      "choice": "A04",
+      "selected_mean": 80.6,
+      "best_mean": 80.6,
+      "best_choices": [
+        "A04"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "H05",
+      "choice": "A04",
+      "selected_mean": 81.0,
+      "best_mean": 81.0,
+      "best_choices": [
+        "A04"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "H06",
+      "choice": "A04",
+      "selected_mean": 81.0,
+      "best_mean": 81.0,
+      "best_choices": [
+        "A04",
+        "A09"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "H07",
+      "choice": "A02",
+      "selected_mean": 69.2,
+      "best_mean": 69.2,
+      "best_choices": [
+        "A02"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "H08",
+      "choice": "A04",
+      "selected_mean": 81.8,
+      "best_mean": 81.8,
+      "best_choices": [
+        "A04"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "M01",
+      "choice": "A20",
+      "selected_mean": 98.84057971014494,
+      "best_mean": 98.84057971014494,
+      "best_choices": [
+        "A20"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "M02",
+      "choice": "A12",
+      "selected_mean": 98.55072463768117,
+      "best_mean": 98.55072463768117,
+      "best_choices": [
+        "A12"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "M03",
+      "choice": "A16",
+      "selected_mean": 96.23188405797102,
+      "best_mean": 96.23188405797102,
+      "best_choices": [
+        "A16"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "M04",
+      "choice": "A00",
+      "selected_mean": 87.53623188405797,
+      "best_mean": 87.53623188405797,
+      "best_choices": [
+        "A00"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "M05",
+      "choice": "A11",
+      "selected_mean": 98.26086956521739,
+      "best_mean": 98.26086956521739,
+      "best_choices": [
+        "A11"
+      ],
+      "regret": 0.0
+    },
+    {
+      "map": "M06",
+      "choice": "A12",
+      "selected_mean": 96.52173913043478,
+      "best_mean": 96.52173913043478,
+      "best_choices": [
+        "A12"
+      ],
+      "regret": 0.0
+    }
+  ]
+}

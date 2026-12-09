@@ -1,0 +1,757 @@
+{
+  "leaves": [
+    {
+      "leaf": "L01",
+      "all_conditions": [
+        {
+          "feature": "mother_nearest_median_km",
+          "allowed_bins": [
+            "up_to_35",
+            "35_to_45",
+            "45_to_55",
+            "55_to_65"
+          ]
+        },
+        {
+          "feature": "sentry_neighbor_median_km",
+          "allowed_bins": [
+            "up_to_10",
+            "10_to_15",
+            "15_to_20"
+          ]
+        },
+        {
+          "feature": "mother_sentry_neighbors_20km_median",
+          "allowed_bins": [
+            "up_to_1",
+            "1_to_2"
+          ]
+        },
+        {
+          "feature": "mother_sentry_neighbors_20km_median",
+          "allowed_bins": [
+            "up_to_1"
+          ]
+        }
+      ],
+      "support_maps": 2,
+      "tied_best": [
+        "A13"
+      ],
+      "best_mean": 99.0909090909091,
+      "runner_up": {
+        "A13": 99.0909090909091,
+        "A22": 98.63636363636364,
+        "A04": 97.72727272727272,
+        "A16": 97.72727272727272,
+        "A10": 97.5
+      },
+      "weaker_examples": {
+        "A06": 92.72727272727272,
+        "A18": 92.27272727272728
+      }
+    },
+    {
+      "leaf": "L02",
+      "all_conditions": [
+        {
+          "feature": "mother_nearest_median_km",
+          "allowed_bins": [
+            "up_to_35",
+            "35_to_45",
+            "45_to_55",
+            "55_to_65"
+          ]
+        },
+        {
+          "feature": "sentry_neighbor_median_km",
+          "allowed_bins": [
+            "up_to_10",
+            "10_to_15",
+            "15_to_20"
+          ]
+        },
+        {
+          "feature": "mother_sentry_neighbors_20km_median",
+          "allowed_bins": [
+            "up_to_1",
+            "1_to_2"
+          ]
+        },
+        {
+          "feature": "mother_sentry_neighbors_20km_median",
+          "allowed_bins": [
+            "1_to_2",
+            "2_to_4",
+            "over_4"
+          ]
+        }
+      ],
+      "support_maps": 1,
+      "tied_best": [
+        "A12"
+      ],
+      "best_mean": 97.27272727272728,
+      "runner_up": {
+        "A12": 97.27272727272728,
+        "A20": 96.36363636363636,
+        "A21": 96.36363636363636,
+        "A06": 95.9090909090909,
+        "A07": 95.9090909090909
+      },
+      "weaker_examples": {
+        "A10": 91.36363636363636,
+        "A08": 90.9090909090909
+      }
+    },
+    {
+      "leaf": "L03",
+      "all_conditions": [
+        {
+          "feature": "mother_nearest_median_km",
+          "allowed_bins": [
+            "up_to_35",
+            "35_to_45",
+            "45_to_55",
+            "55_to_65"
+          ]
+        },
+        {
+          "feature": "sentry_neighbor_median_km",
+          "allowed_bins": [
+            "up_to_10",
+            "10_to_15",
+            "15_to_20"
+          ]
+        },
+        {
+          "feature": "mother_sentry_neighbors_20km_median",
+          "allowed_bins": [
+            "2_to_4",
+            "over_4"
+          ]
+        },
+        {
+          "feature": "H_resources",
+          "allowed_bins": [
+            "up_to_20"
+          ]
+        }
+      ],
+      "support_maps": 1,
+      "tied_best": [
+        "A01"
+      ],
+      "best_mean": 99.54545454545455,
+      "runner_up": {
+        "A01": 99.54545454545455,
+        "A02": 99.0909090909091,
+        "A07": 99.0909090909091,
+        "A17": 98.63636363636364,
+        "A14": 98.18181818181819
+      },
+      "weaker_examples": {
+        "A08": 93.63636363636364,
+        "A05": 93.18181818181819
+      }
+    },
+    {
+      "leaf": "L04",
+      "all_conditions": [
+        {
+          "feature": "mother_nearest_median_km",
+          "allowed_bins": [
+            "up_to_35",
+            "35_to_45",
+            "45_to_55",
+            "55_to_65"
+          ]
+        },
+        {
+          "feature": "sentry_neighbor_median_km",
+          "allowed_bins": [
+            "up_to_10",
+            "10_to_15",
+            "15_to_20"
+          ]
+        },
+        {
+          "feature": "mother_sentry_neighbors_20km_median",
+          "allowed_bins": [
+            "2_to_4",
+            "over_4"
+          ]
+        },
+        {
+          "feature": "H_resources",
+          "allowed_bins": [
+            "21_to_32",
+            "over_32"
+          ]
+        }
+      ],
+      "support_maps": 1,
+      "tied_best": [
+        "A16"
+      ],
+      "best_mean": 96.23188405797102,
+      "runner_up": {
+        "A16": 96.23188405797102,
+        "A12": 95.36231884057972,
+        "A03": 95.3623188405797,
+        "A10": 95.07246376811594,
+        "A20": 94.78260869565217
+      },
+      "weaker_examples": {
+        "A06": 88.1159420289855,
+        "A18": 83.76811594202898
+      }
+    },
+    {
+      "leaf": "L05",
+      "all_conditions": [
+        {
+          "feature": "mother_nearest_median_km",
+          "allowed_bins": [
+            "up_to_35",
+            "35_to_45",
+            "45_to_55",
+            "55_to_65"
+          ]
+        },
+        {
+          "feature": "sentry_neighbor_median_km",
+          "allowed_bins": [
+            "over_20"
+          ]
+        },
+        {
+          "feature": "mother_nearest_range_km",
+          "allowed_bins": [
+            "up_to_15",
+            "15_to_30"
+          ]
+        }
+      ],
+      "support_maps": 1,
+      "tied_best": [
+        "A06",
+        "A17",
+        "A21"
+      ],
+      "best_mean": 99.0909090909091,
+      "runner_up": {
+        "A06": 99.0909090909091,
+        "A17": 99.0909090909091,
+        "A21": 99.0909090909091,
+        "A00": 98.18181818181819,
+        "A09": 98.18181818181819
+      },
+      "weaker_examples": {
+        "A16": 90.45454545454545,
+        "A10": 89.0909090909091
+      }
+    },
+    {
+      "leaf": "L06",
+      "all_conditions": [
+        {
+          "feature": "mother_nearest_median_km",
+          "allowed_bins": [
+            "up_to_35",
+            "35_to_45",
+            "45_to_55",
+            "55_to_65"
+          ]
+        },
+        {
+          "feature": "sentry_neighbor_median_km",
+          "allowed_bins": [
+            "over_20"
+          ]
+        },
+        {
+          "feature": "mother_nearest_range_km",
+          "allowed_bins": [
+            "30_to_45",
+            "over_45"
+          ]
+        }
+      ],
+      "support_maps": 1,
+      "tied_best": [
+        "A16",
+        "A20"
+      ],
+      "best_mean": 98.63636363636364,
+      "runner_up": {
+        "A16": 98.63636363636364,
+        "A20": 98.63636363636364,
+        "A05": 98.18181818181819,
+        "A08": 98.18181818181819,
+        "A09": 98.18181818181819
+      },
+      "weaker_examples": {
+        "A00": 93.63636363636364,
+        "A18": 93.63636363636364
+      }
+    },
+    {
+      "leaf": "L07",
+      "all_conditions": [
+        {
+          "feature": "mother_nearest_median_km",
+          "allowed_bins": [
+            "over_65"
+          ]
+        },
+        {
+          "feature": "H_resources",
+          "allowed_bins": [
+            "up_to_20",
+            "21_to_32"
+          ]
+        },
+        {
+          "feature": "mother_pairwise_distance_median_km",
+          "allowed_bins": [
+            "up_to_20",
+            "20_to_40"
+          ]
+        },
+        {
+          "feature": "mother_nearest_range_km",
+          "allowed_bins": [
+            "up_to_15",
+            "15_to_30"
+          ]
+        }
+      ],
+      "support_maps": 1,
+      "tied_best": [
+        "A20"
+      ],
+      "best_mean": 98.84057971014494,
+      "runner_up": {
+        "A20": 98.84057971014494,
+        "A13": 97.3913043478261,
+        "A17": 97.10144927536233,
+        "A21": 97.10144927536233,
+        "A14": 97.10144927536231
+      },
+      "weaker_examples": {
+        "A07": 89.27536231884058,
+        "A18": 86.08695652173913
+      }
+    },
+    {
+      "leaf": "L08",
+      "all_conditions": [
+        {
+          "feature": "mother_nearest_median_km",
+          "allowed_bins": [
+            "over_65"
+          ]
+        },
+        {
+          "feature": "H_resources",
+          "allowed_bins": [
+            "up_to_20",
+            "21_to_32"
+          ]
+        },
+        {
+          "feature": "mother_pairwise_distance_median_km",
+          "allowed_bins": [
+            "up_to_20",
+            "20_to_40"
+          ]
+        },
+        {
+          "feature": "mother_nearest_range_km",
+          "allowed_bins": [
+            "30_to_45",
+            "over_45"
+          ]
+        }
+      ],
+      "support_maps": 1,
+      "tied_best": [
+        "A11"
+      ],
+      "best_mean": 98.26086956521739,
+      "runner_up": {
+        "A11": 98.26086956521739,
+        "A14": 97.68115942028986,
+        "A22": 97.68115942028986,
+        "A20": 97.10144927536233,
+        "A09": 97.10144927536231
+      },
+      "weaker_examples": {
+        "A18": 88.69565217391305,
+        "A06": 87.82608695652173
+      }
+    },
+    {
+      "leaf": "L09",
+      "all_conditions": [
+        {
+          "feature": "mother_nearest_median_km",
+          "allowed_bins": [
+            "over_65"
+          ]
+        },
+        {
+          "feature": "H_resources",
+          "allowed_bins": [
+            "up_to_20",
+            "21_to_32"
+          ]
+        },
+        {
+          "feature": "mother_pairwise_distance_median_km",
+          "allowed_bins": [
+            "40_to_60",
+            "over_60"
+          ]
+        },
+        {
+          "feature": "mother_sensor_to_M_delay_s",
+          "allowed_bins": [
+            "up_to_125",
+            "125_to_175",
+            "175_to_225"
+          ]
+        }
+      ],
+      "support_maps": 1,
+      "tied_best": [
+        "A00"
+      ],
+      "best_mean": 87.53623188405797,
+      "runner_up": {
+        "A00": 87.53623188405797,
+        "A01": 84.63768115942028,
+        "A02": 84.63768115942028,
+        "A04": 84.63768115942028,
+        "A03": 84.34782608695652
+      },
+      "weaker_examples": {
+        "A06": 76.52173913043478,
+        "A18": 71.59420289855073
+      }
+    },
+    {
+      "leaf": "L10",
+      "all_conditions": [
+        {
+          "feature": "mother_nearest_median_km",
+          "allowed_bins": [
+            "over_65"
+          ]
+        },
+        {
+          "feature": "H_resources",
+          "allowed_bins": [
+            "up_to_20",
+            "21_to_32"
+          ]
+        },
+        {
+          "feature": "mother_pairwise_distance_median_km",
+          "allowed_bins": [
+            "40_to_60",
+            "over_60"
+          ]
+        },
+        {
+          "feature": "mother_sensor_to_M_delay_s",
+          "allowed_bins": [
+            "over_225"
+          ]
+        }
+      ],
+      "support_maps": 2,
+      "tied_best": [
+        "A12"
+      ],
+      "best_mean": 97.53623188405797,
+      "runner_up": {
+        "A12": 97.53623188405797,
+        "A03": 96.66666666666666,
+        "A16": 96.3768115942029,
+        "A19": 96.3768115942029,
+        "A22": 96.23188405797102
+      },
+      "weaker_examples": {
+        "A18": 76.66666666666667,
+        "A06": 74.63768115942028
+      }
+    },
+    {
+      "leaf": "L11",
+      "all_conditions": [
+        {
+          "feature": "mother_nearest_median_km",
+          "allowed_bins": [
+            "over_65"
+          ]
+        },
+        {
+          "feature": "H_resources",
+          "allowed_bins": [
+            "over_32"
+          ]
+        },
+        {
+          "feature": "mother_sentry_overlap_20km",
+          "allowed_bins": [
+            "up_to_25pct",
+            "25_to_50pct",
+            "50_to_75pct"
+          ]
+        },
+        {
+          "feature": "mother_pairwise_distance_median_km",
+          "allowed_bins": [
+            "up_to_20",
+            "20_to_40",
+            "40_to_60"
+          ]
+        }
+      ],
+      "support_maps": 4,
+      "tied_best": [
+        "A04"
+      ],
+      "best_mean": 82.9,
+      "runner_up": {
+        "A04": 82.9,
+        "A02": 81.9,
+        "A10": 81.45,
+        "A09": 79.89999999999999,
+        "A08": 78.5
+      },
+      "weaker_examples": {
+        "A17": 61.8,
+        "A18": 59.65
+      }
+    },
+    {
+      "leaf": "L12",
+      "all_conditions": [
+        {
+          "feature": "mother_nearest_median_km",
+          "allowed_bins": [
+            "over_65"
+          ]
+        },
+        {
+          "feature": "H_resources",
+          "allowed_bins": [
+            "over_32"
+          ]
+        },
+        {
+          "feature": "mother_sentry_overlap_20km",
+          "allowed_bins": [
+            "up_to_25pct",
+            "25_to_50pct",
+            "50_to_75pct"
+          ]
+        },
+        {
+          "feature": "mother_pairwise_distance_median_km",
+          "allowed_bins": [
+            "over_60"
+          ]
+        }
+      ],
+      "support_maps": 1,
+      "tied_best": [
+        "A02"
+      ],
+      "best_mean": 69.2,
+      "runner_up": {
+        "A02": 69.2,
+        "A10": 67.6,
+        "A04": 67.2,
+        "A09": 66.4,
+        "A08": 65.6
+      },
+      "weaker_examples": {
+        "A14": 55.4,
+        "A17": 48.4
+      }
+    },
+    {
+      "leaf": "L13",
+      "all_conditions": [
+        {
+          "feature": "mother_nearest_median_km",
+          "allowed_bins": [
+            "over_65"
+          ]
+        },
+        {
+          "feature": "H_resources",
+          "allowed_bins": [
+            "over_32"
+          ]
+        },
+        {
+          "feature": "mother_sentry_overlap_20km",
+          "allowed_bins": [
+            "over_75pct"
+          ]
+        }
+      ],
+      "support_maps": 3,
+      "tied_best": [
+        "A04"
+      ],
+      "best_mean": 81.6,
+      "runner_up": {
+        "A04": 81.6,
+        "A09": 80.26666666666667,
+        "A10": 78.73333333333333,
+        "A02": 78.53333333333333,
+        "A11": 77.86666666666667
+      },
+      "weaker_examples": {
+        "A06": 68.53333333333333,
+        "A18": 64.2
+      }
+    }
+  ],
+  "diagnostics": {
+    "development": {
+      "mean": 90.713465085639,
+      "top1": 20
+    },
+    "leave_one_map_out": {
+      "mean": 88.77337285902503,
+      "top1": 7
+    },
+    "max_tree_depth": 4,
+    "leaves": 13,
+    "singleton_leaves": 9
+  },
+  "feature_keys": [
+    "H_resources",
+    "mother_nearest_median_km",
+    "mother_nearest_range_km",
+    "mother_pairwise_distance_median_km",
+    "mother_sensor_to_M_delay_s",
+    "mother_sentry_neighbors_20km_median",
+    "mother_sentry_overlap_20km",
+    "sentry_neighbor_median_km"
+  ],
+  "feature_bins": {
+    "H_resources": [
+      [
+        20,
+        32
+      ],
+      [
+        "up_to_20",
+        "21_to_32",
+        "over_32"
+      ]
+    ],
+    "mother_nearest_median_km": [
+      [
+        35,
+        45,
+        55,
+        65
+      ],
+      [
+        "up_to_35",
+        "35_to_45",
+        "45_to_55",
+        "55_to_65",
+        "over_65"
+      ]
+    ],
+    "mother_nearest_range_km": [
+      [
+        15,
+        30,
+        45
+      ],
+      [
+        "up_to_15",
+        "15_to_30",
+        "30_to_45",
+        "over_45"
+      ]
+    ],
+    "mother_pairwise_distance_median_km": [
+      [
+        20,
+        40,
+        60
+      ],
+      [
+        "up_to_20",
+        "20_to_40",
+        "40_to_60",
+        "over_60"
+      ]
+    ],
+    "mother_sensor_to_M_delay_s": [
+      [
+        125,
+        175,
+        225
+      ],
+      [
+        "up_to_125",
+        "125_to_175",
+        "175_to_225",
+        "over_225"
+      ]
+    ],
+    "mother_sentry_neighbors_20km_median": [
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        "up_to_1",
+        "1_to_2",
+        "2_to_4",
+        "over_4"
+      ]
+    ],
+    "mother_sentry_overlap_20km": [
+      [
+        0.25,
+        0.5,
+        0.75
+      ],
+      [
+        "up_to_25pct",
+        "25_to_50pct",
+        "50_to_75pct",
+        "over_75pct"
+      ]
+    ],
+    "sentry_neighbor_median_km": [
+      [
+        10,
+        15,
+        20
+      ],
+      [
+        "up_to_10",
+        "10_to_15",
+        "15_to_20",
+        "over_20"
+      ]
+    ]
+  },
+  "scope": "Twenty development maps with five paired seeds per opening."
+}

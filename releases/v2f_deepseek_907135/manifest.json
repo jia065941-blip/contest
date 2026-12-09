@@ -1,0 +1,20 @@
+{
+  "upstream": "https://github.com/jia065941-blip/contest",
+  "native_release_commit": "b67e09d1afe3f699adb43937468b4173ae2dff03",
+  "runtime_tar_sha256": "2e3065f56be229c2628dad7fc9db6631e2a58ec17b347147273c43907639cce5",
+  "model_pt_sha256": "2338b69fd5bb39c617d5a3fbee7c6c68e96cfe7c75faaf4dac70ade1f6358140",
+  "experience_md_sha256": "023ef0e4e312c075cc8f5f42b825e8b5244868b4848477db05020cd7da2bc9b5",
+  "runtime_optimized_sources": {
+    "envengine/agent_manager/agent_manager.py": "ce0a8cda0bcd1ba93c738af08bf092e510d3a0e3b59bc9a0740d662696e0e044",
+    "envengine/engine/engine.py": "e09e831337af5d9e07e4634413869d3d1347c5da7d07fd9335b0fa6d119c899e",
+    "envengine/environment/training_env.py": "768afd6b535f430f0ca251a55032bc90a0371e4908700daa660180abafe62b4b",
+    "user_agents/cz_ppo/compat.py": "6a795468b7ffa55b99e1659b8b9db503d58577e8938854e925567b2cb5b41b18",
+    "user_agents/cz_ppo/policy.py": "741fd9176d3e19875f151b7655224057153e4e9b47042e832ddc11b3b67e5bc1"
+  },
+  "sdk_entry": "transfers/v2f_deepseek_opening_20261201/policy.py",
+  "matched_matrix_summary_sha256": "c4b31bf8e4975fe1605112f3a2c67be91cd9a33ab5b8ec8db83fe168fe2b7889",
+  "evaluated_groups": 100,
+  "validated_branches": 2600,
+  "development_top1": 20,
+  "development_replay_mean": 90.713465085639
+}

@@ -1,0 +1,17 @@
+{
+  "path": "experience.md",
+  "sha256": "023ef0e4e312c075cc8f5f42b825e8b5244868b4848477db05020cd7da2bc9b5",
+  "model": "deepseek-flash",
+  "feature_keys": [
+    "H_resources",
+    "mother_nearest_median_km",
+    "mother_nearest_range_km",
+    "mother_pairwise_distance_median_km",
+    "mother_sensor_to_M_delay_s",
+    "mother_sentry_neighbors_20km_median",
+    "mother_sentry_overlap_20km",
+    "sentry_neighbor_median_km"
+  ],
+  "partition_sha256": "31a1aacc1ddc8f160870db59acf35d42445f53e9d5e4f97dee29ceec2d199c06",
+  "source_summary_sha256": "c4b31bf8e4975fe1605112f3a2c67be91cd9a33ab5b8ec8db83fe168fe2b7889"
+}

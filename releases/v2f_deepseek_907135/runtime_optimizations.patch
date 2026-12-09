@@ -1,0 +1,502 @@
+diff --git a/envengine/agent_manager/agent_manager.py b/envengine/agent_manager/agent_manager.py
+index 85732ac..69084c9 100644
+--- a/envengine/agent_manager/agent_manager.py
++++ b/envengine/agent_manager/agent_manager.py
+@@ -5,6 +5,7 @@ from contextlib import ExitStack
+ from copy import deepcopy
+ from dataclasses import asdict, is_dataclass
+ from numbers import Integral
++from types import MappingProxyType
+ from typing import Dict, Optional, List
+ from uuid import uuid4
+ 
+@@ -16,7 +17,7 @@ from envengine.sdk.base_struct.Entity import Entity
+ from envengine.sdk.writer import write_ai_action
+ from envengine.sdk.base_struct.scenarios import DeploymentConstraints
+ from user_agents.base import BaseAgent
+-from envengine.environment.scene_adapter import public_detections
++from envengine.environment.scene_adapter import detection_dict, public_detections
+ 
+ logger = logging.getLogger(__name__)
+ 
+@@ -319,7 +320,9 @@ class AgentManager:
+         """获取智能体总数"""
+         return len(self._agents)
+ 
+-    def extract_observation_for_agent(self, full_observation: dict, entity_id: int) -> dict:
++    def extract_observation_for_agent(
++        self, full_observation: dict, entity_id: int, *, communication_cache=None, track_cache=None
++    ) -> dict:
+         """
+         从完整观测中提取指定智能体的隔离观测
+         :param full_observation: 完整的观测信息
+@@ -335,6 +338,37 @@ class AgentManager:
+         if entity_id in entities:
+             entity_info = entities[entity_id]
+             if entity_info["health"] > 0 and entity_info["isVisible"]:
++                records = entity_info["commRangeInfo"]
++                if (communication_cache is not None
++                        and getattr(self._agents[entity_id], "shares_read_only_communications", False)):
++                    # The engine publishes one records dictionary per connected
++                    # component. Detach it once, then protect every nested map.
++                    key = id(records)
++                    if key not in communication_cache:
++                        communication_cache[key] = MappingProxyType({
++                            peer: MappingProxyType({
++                                field: MappingProxyType(dict(vector))
++                                for field, vector in record.items()
++                            })
++                            for peer, record in records.items()
++                        })
++                    communications = communication_cache[key]
++                else:
++                    communications = deepcopy(records)
++                tracks = entity_info["detectInfo"]
++                if (track_cache is not None
++                        and getattr(self._agents[entity_id], "shares_read_only_communications", False)):
++                    detections = {}
++                    for identifier, track in (tracks or {}).items():
++                        key = id(track)
++                        if key not in track_cache:
++                            track_cache[key] = MappingProxyType({
++                                name: MappingProxyType(value) if isinstance(value, dict) else value
++                                for name, value in detection_dict(track).items()
++                            })
++                        detections[int(identifier)] = track_cache[key]
++                else:
++                    detections = public_detections(tracks)
+                 self_info = {
+                     "nameChn": entity_info["nameChn"],
+                     "pos": dict(entity_info["pos"]),
+@@ -343,8 +377,8 @@ class AgentManager:
+                     "stage": entity_info.get("stage"),
+                     "type": entity_info["type"],
+                     "side": entity_info["side"],
+-                    "commRangeInfo": deepcopy(entity_info["commRangeInfo"]),
+-                    "detectInfo": public_detections(entity_info["detectInfo"]),
++                    "commRangeInfo": communications,
++                    "detectInfo": detections,
+                 }
+                 return {
+                     "step": full_observation.get("step", 0),
+@@ -362,14 +396,23 @@ class AgentManager:
+         :param agent_observations: {entity_id: observation}
+         :return: 各实体的 N x 4 动作数组列表
+         """
++        return self.collect_isolated_actions(
++            (entity_id, deepcopy(observation))
++            for entity_id, observation in agent_observations.items()
++        )
++
++    def collect_isolated_actions(self, observations):
++        """Consume individually owned observations; deliver all before any action."""
+         actions = []
+-        for entity_id, observation in agent_observations.items():
++        recipients = []
++        for entity_id, observation in observations:
+             agent = self._agents.get(entity_id)
+             if agent is None:
+                 raise IllegalActionError(f"实体 {entity_id} 未注册智能体")
+-            agent.get_obs(deepcopy(observation))
++            agent.get_obs(observation)
++            recipients.append(entity_id)
+ 
+-        for entity_id in agent_observations:
++        for entity_id in recipients:
+             # Ownership comes from registration, never from the mutable agent.
+             raw_action = self._agents[entity_id].get_action()
+             try:
+diff --git a/envengine/engine/engine.py b/envengine/engine/engine.py
+index bcb5b05..b89eccf 100644
+--- a/envengine/engine/engine.py
++++ b/envengine/engine/engine.py
+@@ -6,6 +6,7 @@ from copy import deepcopy
+ from typing import Callable, Optional, Any, Dict
+ 
+ import fastdisjointset
++import numpy as np
+ 
+ from envengine.common.BaseStruct import Vector3d
+ 
+@@ -211,39 +212,40 @@ class Engine:
+         mf_list: list[ISimulator] = self.simulator_factory.get_lived_simulators_by_type(21001)
+         lf_list: list[ISimulator] = self.simulator_factory.get_lived_simulators_by_type(21002)
+ 
+-        allf_list: list[ISimulator] = [
+-            missile for missile in hf_list + mf_list + lf_list
+-            if missile.entity_ext.entity.sideId == 0
+-            and missile.entity_ext.entity.isVisible
+-            and missile.entity_ext.entity.survivePoints > 0
+-        ]
++        entities = []
++        for missile in hf_list + mf_list + lf_list:
++            entity = missile.entity_ext.entity
++            if entity.sideId == 0 and entity.isVisible and entity.survivePoints > 0:
++                entities.append(entity)
++
++        ids = [entity.id for entity in entities]
++        positions = [entity.posEcf for entity in entities]
++        radii = [MISSILE_COMMUNICATION_RANGE_M[entity.entityType] for entity in entities]
+         ds = fastdisjointset.DisjointSet()
+-        for missile in allf_list:
+-            missile_id = missile.entity_ext.entity.id
++        for missile_id in ids:
+             ds.union(missile_id, missile_id)
+-        for i in range(len(allf_list)):
+-            for j in range(i + 1, len(allf_list)):
+-                # 获取两个单位
+-                f1: ISimulator = allf_list[i]
+-                f2: ISimulator = allf_list[j]
+-                # 获取两个单位的坐标
+-                f1_pos: Vector3d = f1.entity_ext.entity.posEcf
+-                f2_pos: Vector3d = f2.entity_ext.entity.posEcf
+-                # A bidirectional link requires both platforms to reach each
+-                # other, so the shorter communication radius is authoritative.
+-                # entityType identifies the high/medium/low platform class;
+-                # typeId is only a scenario-specific model instance identifier.
+-                f1_type = f1.entity_ext.entity.entityType
+-                f2_type = f2.entity_ext.entity.entityType
+-                distance_limit = min(
+-                    MISSILE_COMMUNICATION_RANGE_M[f1_type],
+-                    MISSILE_COMMUNICATION_RANGE_M[f2_type],
+-                )
+-                if self.is_geometrically_visible(f1_pos, f2_pos, distance_limit):
+-                    ds.union(f1.entity_ext.entity.id, f2.entity_ext.entity.id)
++        # A bidirectional link uses the shorter platform radius. Keep the
++        # original pair order for union operations and communication snapshots.
++        if len(ids) < 32 or type(self) is not Engine:
++            for i, first in enumerate(positions):
++                for j in range(i + 1, len(ids)):
++                    if self.is_geometrically_visible(first, positions[j], min(radii[i], radii[j])):
++                        ds.union(ids[i], ids[j])
++        else:
++            xyz = np.array([(pos.x, pos.y, pos.z) for pos in positions], dtype=np.float64)
++            radius_squared = np.square(radii)
++            # Process one row at a time. Preserve the scalar operation order
++            # (dx² + dy²) + dz² and its inclusive range boundary.
++            with np.errstate(over="ignore", invalid="ignore"):
++                for i, first in enumerate(xyz[:-1]):
++                    dx, dy, dz = (first - xyz[i + 1:]).T
++                    distance_squared = (dx * dx + dy * dy) + dz * dz
++                    limits = np.minimum(radius_squared[i], radius_squared[i + 1:])
++                    for offset in np.flatnonzero(distance_squared <= limits).tolist():
++                        ds.union(ids[i], ids[i + 1 + offset])
+         groups = ds.sets()
+         # 为每个单位赋值通信范围内实体id信息
+-        for idx, group in enumerate(groups):
++        for group in groups:
+             info = self._get_common_range_info(group)
+             for i in group:
+                 self.simulator_factory.get_simulator_by_id(i).entity_ext.entity.commRangeInfo = info
+diff --git a/envengine/environment/training_env.py b/envengine/environment/training_env.py
+index bbee2ec..3bf5001 100644
+--- a/envengine/environment/training_env.py
++++ b/envengine/environment/training_env.py
+@@ -1,6 +1,7 @@
+ # -*-coding:utf-8 -*-
+ 
+ import logging
++import os
+ from copy import deepcopy
+ from typing import Optional
+ 
+@@ -36,6 +37,8 @@ class TrainingEnv:
+         self.max_steps = self.engine.total_steps
+         self.render_mode = render_mode
+         self._record_logs = record_logs
++        self._share_communications = os.environ.get("CZ_FAST_OBSERVATIONS") == "1"
++        self._share_tracks = os.environ.get("CZ_FAST_TRACK_OBSERVATIONS") == "1"
+         self.renderer = None
+         if render_mode == "human":
+             map_area = profile.imagineProfile.mapArea
+@@ -150,12 +153,14 @@ class TrainingEnv:
+             info["termination_reason"] = "time_limit" if self.current_step >= self.max_steps else "environment_done"
+ 
+         # 通知每个智能体它们的奖励，并记录历史
++        feedback_cache = {} if self._share_communications else None
++        feedback_tracks = {} if self._share_tracks else None
+         for entity_id, agent in self.agent_manager.get_registered_agents():
+             reward = rewards.get(entity_id, 0.0)
+ 
+             # 为该智能体提取隔离观测
+             isolated_obs = self.agent_manager.extract_observation_for_agent(
+-                observation, entity_id
++                observation, entity_id, communication_cache=feedback_cache, track_cache=feedback_tracks
+             )
+ 
+             # 获取该智能体刚才执行的动作
+@@ -210,19 +215,20 @@ class TrainingEnv:
+             full_observation = self._get_observation()
+ 
+         # 为每个智能体(前提是模型存活)提取隔离观测并收集动作
+-        agent_observations = {}
+-        for entity_id, _ in self.agent_manager.get_registered_agents():
+-            isolated_obs = self.agent_manager.extract_observation_for_agent(
+-                full_observation,
+-                entity_id
+-            )
+-
+-            if isolated_obs:
+-                isolated_obs["is_using_satellite"] = self.engine.simulator_factory.is_using_satellite()
+-                agent_observations[entity_id] = isolated_obs
++        communication_cache = {} if self._share_communications else None
++        track_cache = {} if self._share_tracks else None
++
++        def observations():
++            for entity_id, _ in self.agent_manager.get_registered_agents():
++                isolated_obs = self.agent_manager.extract_observation_for_agent(
++                    full_observation, entity_id, communication_cache=communication_cache, track_cache=track_cache
++                )
++                if isolated_obs:
++                    isolated_obs["is_using_satellite"] = self.engine.simulator_factory.is_using_satellite()
++                    yield entity_id, isolated_obs
+ 
+         # 收集所有智能体的动作
+-        actions = self.agent_manager.collect_actions_from_agents(agent_observations)
++        actions = self.agent_manager.collect_isolated_actions(observations())
+         # 转换所有智能体动作到结构体类型
+         return CommandConverter.common_converter(actions)
+ 
+diff --git a/user_agents/cz_ppo/compat.py b/user_agents/cz_ppo/compat.py
+index 937e495..b6e0dc0 100644
+--- a/user_agents/cz_ppo/compat.py
++++ b/user_agents/cz_ppo/compat.py
+@@ -10,6 +10,14 @@ from __future__ import annotations
+ 
+ import math
+ from collections.abc import Mapping
++from types import MappingProxyType
++
++
++class SharedSnapshot(dict):
++    """Detached values consumed as read-only policy inputs."""
++
++    def __deepcopy__(self, memo):
++        return self
+ 
+ 
+ # Archived public map bounds.  These are the only map-specific geometry priors
+@@ -172,30 +180,47 @@ class CoordinateAdapter:
+             }
+         return {"entities": converted}
+ 
+-    def observation(self, observation):
++    def convert_communications(self, records):
++        result = {}
++        for raw_id, record in records.items():
++            _, peer_pos, peer_vel = self._legacy_vector_state(record.get("pos", {}), record.get("vel", {}))
++            result[int(raw_id)] = {"posEcf": peer_pos, "velEcf": peer_vel}
++        return result
++
++    def convert_detection(self, raw_id, track, step):
++        track_pos = field(track, "pos", {})
++        track_vel = field(track, "vel", {})
++        lla, track_ecf, track_vel_ecf = self._legacy_vector_state(track_pos, track_vel)
++        detected_step = int(field(track, "detected_step", field(track, "step", step)))
++        entity_id = int(field(track, "entity_id", raw_id))
++        return {
++            "detect_from": int(field(track, "detect_from", -1)),
++            "entity_id": entity_id,
++            "entity_type": int(field(track, "entity_type", -1)),
++            "nameChn": field(track, "nameChn", ""),
++            "lla": {"x": lla["lon"], "y": lla["lat"], "z": lla["alt"]},
++            "pos_ecf": track_ecf,
++            "vel_ecf": track_vel_ecf,
++            "time": detected_step * 1000,
++        }
++
++    def observation(self, observation, communications=None, track_cache=None):
+         own = observation["self"]
+         position, pos_ecf, vel_ecf = self._legacy_vector_state(own["pos"], own.get("vel", {}))
+         detections = {}
+         for raw_id, track in (own.get("detectInfo") or {}).items():
+-            track_pos = field(track, "pos", {})
+-            track_vel = field(track, "vel", {})
+-            lla, track_ecf, track_vel_ecf = self._legacy_vector_state(track_pos, track_vel)
+-            detected_step = int(field(track, "detected_step", field(track, "step", observation["step"])))
+-            entity_id = int(field(track, "entity_id", raw_id))
+-            detections[entity_id] = {
+-                "detect_from": int(field(track, "detect_from", -1)),
+-                "entity_id": entity_id,
+-                "entity_type": int(field(track, "entity_type", -1)),
+-                "nameChn": field(track, "nameChn", ""),
+-                "lla": {"x": lla["lon"], "y": lla["lat"], "z": lla["alt"]},
+-                "pos_ecf": track_ecf,
+-                "vel_ecf": track_vel_ecf,
+-                "time": detected_step * 1000,
+-            }
+-        communications = {}
+-        for raw_id, record in (own.get("commRangeInfo") or {}).items():
+-            _, peer_pos, peer_vel = self._legacy_vector_state(record.get("pos", {}), record.get("vel", {}))
+-            communications[int(raw_id)] = {"posEcf": peer_pos, "velEcf": peer_vel}
++            if track_cache is not None and isinstance(track, MappingProxyType):
++                key = (raw_id, id(track))
++                if key not in track_cache:
++                    track_cache[key] = (
++                        track, SharedSnapshot(self.convert_detection(raw_id, track, observation["step"]))
++                    )
++                converted = track_cache[key][1]
++            else:
++                converted = self.convert_detection(raw_id, track, observation["step"])
++            detections[converted["entity_id"]] = converted
++        if communications is None:
++            communications = self.convert_communications(own.get("commRangeInfo") or {})
+         return {
+             "step": int(observation["step"]),
+             "entity_id": int(observation["entity_id"]),
+diff --git a/user_agents/cz_ppo/policy.py b/user_agents/cz_ppo/policy.py
+index 7560b5e..8d9f2b9 100644
+--- a/user_agents/cz_ppo/policy.py
++++ b/user_agents/cz_ppo/policy.py
+@@ -16,12 +16,12 @@ import os
+ import sys
+ from collections import Counter
+ from pathlib import Path
+-from types import SimpleNamespace
++from types import MappingProxyType, SimpleNamespace
+ 
+ import numpy as np
+ 
+ from user_agents.base import BaseAgent, BaseDeployment
+-from .compat import CoordinateAdapter, field
++from .compat import CoordinateAdapter, SharedSnapshot, field
+ from .frontier_plan import apply_frontier_plan, l_frontier_budget
+ from .ultra_flight import UltraFlight, l_budget, vector
+ from .l_search.integration import install_search_route_override
+@@ -201,6 +201,12 @@ class Motion:
+         assert self.policy.model.algorithm_name == "local_avoid_set_attention_ppo_v1"
+         assert self.policy.model.config.actor_obs_dim == 85
+         assert self.policy.gate_mode == "mission_v12"
++        self.skip_forced_inference = (
++            os.environ.get("CZ_SKIP_FORCED_INFERENCE") == "1" and not self.policy._rollout_mode
++        )
++        self.actor_only_inference = (
++            os.environ.get("CZ_ACTOR_ONLY_INFERENCE") == "1" and not self.policy._rollout_mode
++        )
+         self.calls = Counter()
+         self.nonzero = Counter()
+         self.audit = Counter()
+@@ -217,7 +223,7 @@ class Motion:
+         )
+         assert encoded.shape == (85,)
+         mask = self.policy.prepare_action_mask(encoded, np.ones(3, dtype=np.bool_))
+-        selected = self.policy.select_action(encoded, mask)
++        selected = self.select_motion_action(encoded, mask)
+         acceleration = (-1.0, 0.0, 1.0)[selected]
+         agent.set_acc_z_z = int(acceleration)
+         kind = KIND[observation["self"]["type"]]
+@@ -227,6 +233,29 @@ class Motion:
+         self.audit["mask_unrestricted" if mask.all() else "mask_restricted"] += 1
+         return [0, agent.entity_id, acceleration, 0]
+ 
++    def select_motion_action(self, encoded, mask):
++        # The frozen non-recurrent inference has no state updates. With
++        # exactly one allowed action the deterministic masked argmax is fixed.
++        if self.skip_forced_inference:
++            allowed = np.flatnonzero(mask)
++            if len(allowed) == 1:
++                return int(allowed[0])
++        if self.actor_only_inference:
++            import torch
++
++            model = self.policy.model
++            actor = model._normalize_actor(np.asarray(encoded, dtype=np.float32), False)
++            actor = torch.as_tensor(actor, dtype=torch.float32, device=model.device)
++            with torch.no_grad():
++                logits = model.network.actor_logits(actor)
++                permitted = torch.as_tensor(mask, dtype=torch.bool, device=model.device)
++                logits = logits.masked_fill(~permitted, torch.finfo(logits.dtype).min)
++                if bool(torch.isfinite(logits).all()):
++                    selected = int(torch.argmax(logits).item())
++                    if mask[selected]:
++                        return selected
++        return self.policy.select_action(encoded, mask)
++
+ 
+ class Group:
+     def __init__(self, state, members):
+@@ -679,9 +708,12 @@ class Group:
+                     copy.deepcopy(state.l_phase_v2f_release_events[-1])
+                 )
+         strike_knowledge = self.l_strike_conversion.export_knowledge()
++        if state.compact_observations:
++            strike_knowledge = SharedSnapshot(copy.deepcopy(strike_knowledge))
+         for _, task in current.values():
+             task["l_strike_knowledge"] = copy.deepcopy(strike_knowledge)
+-        state.l_strike_audit_by_group[self.key] = self.l_strike_conversion.audit()
++        if not state.compact_observations:
++            state.l_strike_audit_by_group[self.key] = self.l_strike_conversion.audit()
+         post_reports = {
+             state.key_by_id[entity_id]: {
+                 "position": reports[state.key_by_id[entity_id]]["position"],
+@@ -904,6 +936,12 @@ class EpisodeState:
+     def __init__(self, map_name, seed, adapter, compiled, polygon):
+         self.map_name = map_name
+         self.map_tier = map_name[0]
++        self.compact_observations = (
++            self.map_tier == "H" and os.environ.get("CZ_COMPACT_EVALUATION") == "1"
++        )
++        self.communication_step = None
++        self.communication_snapshots = {}
++        self.track_snapshots = {}
+         self.seed = seed
+         self.adapter = adapter
+         self.compiled = compiled
+@@ -1152,6 +1190,23 @@ class EpisodeState:
+                 }
+         return bindings
+ 
++    def observation(self, observation):
++        records = observation["self"].get("commRangeInfo")
++        shared = isinstance(records, MappingProxyType)
++        if not self.compact_observations and not shared:
++            return self.adapter.observation(observation)
++        if self.communication_step != observation["step"]:
++            self.communication_snapshots.clear()
++            self.track_snapshots.clear()
++            self.communication_step = observation["step"]
++        records = {} if records is None else records
++        members = id(records) if shared else tuple(records)
++        cached = self.communication_snapshots.get(members)
++        if cached is None or (cached[0] is not records and cached[0] != records):
++            cached = (records, SharedSnapshot(self.adapter.convert_communications(records)))
++            self.communication_snapshots[members] = cached
++        return self.adapter.observation(observation, cached[1], self.track_snapshots)
++
+     def configure_agent(self, agent):
+         self.refcount += 1
+         unit = self.units[self.key_by_id[agent.entity_id]]
+@@ -1913,8 +1968,11 @@ class Deployment(BaseDeployment):
+ 
+ 
+ class RedAttack(BaseAgent):
++    shares_read_only_communications = True
++
+     def __init__(self, entity_id, init_observation):
+-        super().__init__(entity_id, init_observation, history_length=1)
++        history_length = 0 if _STATE is not None and _STATE.compact_observations else 1
++        super().__init__(entity_id, init_observation, history_length=history_length)
+         if _STATE is None:
+             raise RuntimeError("CZ Deployment must run before RedAttack construction")
+         self.state = _STATE
+@@ -1929,7 +1987,7 @@ class RedAttack(BaseAgent):
+     def get_obs(self, observation):
+         super().get_obs(observation)
+         self.state.l_search_shadow.record(observation, self.task)
+-        self.legacy_observation = self.state.adapter.observation(observation)
++        self.legacy_observation = self.state.observation(observation)
+         self.public_observation = observation
+         if ((self.state.ultra_flight.enabled or self.state.frontier_enabled)
+                 and int(observation['self']['type']) == 21002):
+@@ -1961,6 +2019,11 @@ class RedAttack(BaseAgent):
+             raise RuntimeError("The environment must provide an isolated observation")
+         return self.state.decide(self)
+ 
++    def on_feedback(self, observation, action, reward, info):
++        if self.state.compact_observations:
++            self.public_observation = self.latest_observation = self.legacy_observation = None
++            self.group = None
++
+     def on_reset(self):
+         # The official runner calls reset immediately after construction.  This
+         # is a single-episode frozen evaluation, so no shared policy reset occurs.
