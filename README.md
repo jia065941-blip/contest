@@ -1,3 +1,5 @@
+> **[J21 决策树与技能复现](J21/README.md)**　新仿真环境下的独立运行包，含离线开局选择、PPO 权重、规则源码和五种子评估入口。
+
 > 当前 seed2 二十图最高分发布：[`releases/merged_hp_seed2_20261101`](releases/merged_hp_seed2_20261101/README.md)。冻结 DeepSeek 开局 + V12-R3 + 合并收益树 + HP，历史均分 99.4278；独立安装和同内存评估入口见该目录。跨服务器分数受官方地址调度影响，详见复现边界。
 
 > **cz 分支：当前课程实现与 b14 模型见 [docs/b14/README.md](docs/b14/README.md)。**
