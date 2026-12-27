@@ -1,0 +1,97 @@
+{
+  "03156188dfd3b6f378d8cbd063dd1459655a2e1e72030a3dba3bae3310ecc5a3": {
+    "choice": "A04",
+    "leaf": "L13",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "26bf44332820f8aaad09d2f49dbe4425017fc9918e7af48d9fecdc7cca3dc3db": {
+    "choice": "A13",
+    "leaf": "L01",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "27b0800802fd9728b8e5859d177140c9c7b141a09ce2da8e8447dce7692df7a7": {
+    "choice": "A20",
+    "leaf": "L07",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "2d6298da3b55353de839b92b904286d7fedffe67b804b133c77c333a5f843549": {
+    "choice": "A02",
+    "leaf": "L12",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "3784d92f92ca049e36bf8aaee2bed75f1193a83ad573086675b5ab138c349e2f": {
+    "choice": "A04",
+    "leaf": "L11",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "3d23ad99b2812159642830b86a42ac886a3395f37a56060a395ac8b62c309825": {
+    "choice": "A12",
+    "leaf": "L10",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "4fd9799745e66bec93a0616b19ef92a876c7b7ef53163e1dea53075ece98ab36": {
+    "choice": "A04",
+    "leaf": "L13",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "67b609ba259560eb2643a75c760f9459d9050281c7566b067e750ed7b237001f": {
+    "choice": "A06",
+    "leaf": "L05",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "79ce138c4982792e6627968b6064389c0e5a096c12db07e993a1220a711bd943": {
+    "choice": "A00",
+    "leaf": "L09",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "7f6e73f9eae40f5777a87a1d91372354d1ac178118bfcdcca363061e79b83cff": {
+    "choice": "A04",
+    "leaf": "L11",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "87423adf68712d2f9abb480798c1241f75d7288784558675b3a297ee602a34f4": {
+    "choice": "A01",
+    "leaf": "L03",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "9136ae7b7748c7d7a5b60f7dd9a45141db7d2c654913f479a0125f4edd52de2a": {
+    "choice": "A12",
+    "leaf": "L02",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "acfb63e1dee09faa1902f77bb26f778c25de43fe4f48bc9a00dbbcaed7e168d3": {
+    "choice": "A16",
+    "leaf": "L04",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "c2e916b1fb3002df39a43acd92b6be067a46de4ea2bd799b426f97de1d52beee": {
+    "choice": "A11",
+    "leaf": "L08",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "dfb64791066e920f750f10850ce16c7bc6b053f302fe043f47bd7cc14c8cbc21": {
+    "choice": "A12",
+    "leaf": "L10",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "ee85185467b4df983f9aa34ec8009fd23ee7e24ac6f900d771ec0e0e8b997b67": {
+    "choice": "A16",
+    "leaf": "L06",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "f13ba07c38d504826e11a05c1f4f8b04d2e466204a729ee15f4b7d118bd6f28c": {
+    "choice": "A04",
+    "leaf": "L13",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "f5c94a46057fbdaf62318d79608a6ccec028e4ee511269b88979c6b4c7806a7e": {
+    "choice": "A13",
+    "leaf": "L01",
+    "reason": "Frozen DeepSeek selection"
+  },
+  "f9c199c86904a02be6cdc3ee97be71d0cf92b0569538fd2488b4b77d1170d3c4": {
+    "choice": "A04",
+    "leaf": "L11",
+    "reason": "Frozen DeepSeek selection"
+  }
+}

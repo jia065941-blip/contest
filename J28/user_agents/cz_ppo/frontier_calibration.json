@@ -1,0 +1,19 @@
+{
+  "version": "ultra_frontier_calibration_v1",
+  "scope": "official native red initialization and static public-coordinate goals; no blue and no hidden targets",
+  "summary_sha256": "c80435923aa4042c0bdc0e949a387309ab6f5c71956639058b240c1f9a9667e9",
+  "script_sha256": "8ce8eb89b908983bafb95221c220234b5615d3e3eda345fd37dd2d76a16a65d7",
+  "public_opening_summary_sha256": "b2ac17a34278574e0c29001dbef5daed570ffd3532e7dd4a0edf058613069d4b",
+  "straight_verified_m": {
+    "E": {"H": 85100, "M": 85100, "L": 85000},
+    "M": {"H": 98000, "M": 95000, "L": 80000},
+    "H": {"H": 110000, "M": 95000, "L": 85000}
+  },
+  "l_turn_envelope": {
+    "reverse_reachable": false,
+    "through_age_850_same_heading_m": 10000,
+    "through_age_850_lateral_m": 3000,
+    "through_age_950_same_heading_m": 5000,
+    "through_age_950_lateral_m": 3000
+  }
+}
