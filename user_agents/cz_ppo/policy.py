@@ -2116,6 +2116,8 @@ def _compile_from_deployment(observation, map_name, adapter):
     if rule31:
         cfg31 = j31_horizon.propose(compiled, [rule31], adapter, observation)[rule31]
         j31_horizon.apply(compiled, cfg31, adapter, deployment)
+    from . import j32_pass
+    j32_pass.deploy(compiled, adapter, observation, deployment)
     return compiled, deployment, polygon
 
 
