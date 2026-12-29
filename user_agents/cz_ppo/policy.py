@@ -2120,6 +2120,8 @@ def _compile_from_deployment(observation, map_name, adapter):
     j32_pass.deploy(compiled, adapter, observation, deployment)
     from . import j33_relief
     j33_relief.deploy(compiled, adapter, observation, deployment)
+    from . import j34_range
+    j34_range.deploy(compiled, adapter, observation, deployment)
     return compiled, deployment, polygon
 
 
