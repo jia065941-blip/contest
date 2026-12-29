@@ -417,6 +417,9 @@ class Group:
         if state.compiled.get("j31_horizon"):
             from . import j31_horizon
             j31_horizon.response(self, state)
+        if state.compiled.get("j35_wind"):
+            from . import j35_wind
+            j35_wind.response(self, state)
 
     def receive(self, observation, task):
         entity_id = int(observation["entity_id"])
@@ -2122,6 +2125,8 @@ def _compile_from_deployment(observation, map_name, adapter):
     j33_relief.deploy(compiled, adapter, observation, deployment)
     from . import j34_range
     j34_range.deploy(compiled, adapter, observation, deployment)
+    from . import j35_wind
+    j35_wind.deploy(compiled, adapter, observation, deployment)
     return compiled, deployment, polygon
 
 
