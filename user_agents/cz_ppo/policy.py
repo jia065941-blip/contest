@@ -2118,6 +2118,8 @@ def _compile_from_deployment(observation, map_name, adapter):
         j31_horizon.apply(compiled, cfg31, adapter, deployment)
     from . import j32_pass
     j32_pass.deploy(compiled, adapter, observation, deployment)
+    from . import j33_relief
+    j33_relief.deploy(compiled, adapter, observation, deployment)
     return compiled, deployment, polygon
 
 
