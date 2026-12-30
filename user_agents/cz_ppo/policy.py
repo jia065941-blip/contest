@@ -2132,6 +2132,8 @@ def _compile_from_deployment(observation, map_name, adapter):
     j35_wind.deploy(compiled, adapter, observation, deployment)
     from . import j36_span
     j36_span.deploy(compiled, adapter, observation, deployment)
+    from . import j37_wave0
+    j37_wave0.deploy(compiled, adapter, observation, deployment)
     return compiled, deployment, polygon
 
 

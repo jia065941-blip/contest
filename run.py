@@ -1,4 +1,4 @@
-"""Offline J36 replay. Use a new process for each simulator root."""
+"""Offline J37 replay. Use a new process for each simulator root."""
 import argparse
 import csv
 import hashlib
@@ -53,7 +53,7 @@ def verify():
         rows=list(csv.DictReader(stream))
     if len(rows)!=100 or len({(r["map"],r["seed"]) for r in rows})!=100:
         raise ValueError('Incomplete reference table')
-    print('J36 SDK, PPO and 100 frozen selections OK. Historical mean %.6f' % mean(float(r['J36']) for r in rows))
+    print('J37 SDK, PPO and 100 frozen selections OK. Historical mean %.6f' % mean(float(r['J37']) for r in rows))
 
 
 def play(name,seed,out):
@@ -92,11 +92,11 @@ if __name__=='__main__':
     if args.worker:
         play(args.map,args.seed,out)
     elif args.check:
-        if os.environ.get('J36_CHECK_CHILD')=='1':
+        if os.environ.get('J37_CHECK_CHILD')=='1':
             verify()
         else:
             subprocess.run([sys.executable,'-B',__file__,'--check'],cwd=ROOT,
-                           env=dict(environment(),J36_CHECK_CHILD='1'),check=True)
+                           env=dict(environment(),J37_CHECK_CHILD='1'),check=True)
     else:
         jobs=[(m,s) for s in range(1,6) for m in MAPS] if args.all else [(args.map,args.seed)]
         scores=[]
