@@ -423,6 +423,9 @@ class Group:
         if state.compiled.get("j36_span"):
             from . import j36_span
             j36_span.response(self, state)
+        if state.compiled.get("j38_wave0"):
+            from . import j38_wave0
+            j38_wave0.response(self, state)
 
     def receive(self, observation, task):
         entity_id = int(observation["entity_id"])
@@ -2134,6 +2137,8 @@ def _compile_from_deployment(observation, map_name, adapter):
     j36_span.deploy(compiled, adapter, observation, deployment)
     from . import j37_wave0
     j37_wave0.deploy(compiled, adapter, observation, deployment)
+    from . import j38_wave0
+    j38_wave0.deploy(compiled, adapter, observation, deployment)
     return compiled, deployment, polygon
 
 
