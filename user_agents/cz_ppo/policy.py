@@ -2141,6 +2141,8 @@ def _compile_from_deployment(observation, map_name, adapter):
     j38_wave0.deploy(compiled, adapter, observation, deployment)
     from . import j39_wave0
     j39_wave0.deploy(compiled, adapter, observation, deployment)
+    from . import j40_wave0
+    j40_wave0.deploy(compiled, adapter, observation, deployment)
     return compiled, deployment, polygon
 
 
