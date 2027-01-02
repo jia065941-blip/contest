@@ -1,61 +1,29 @@
 """保留原搜索队形，按预计到达时间安排暗巢首波。"""
-from collections import defaultdict
-from math import dist,hypot,ceil,sqrt
+from math import ceil, hypot
+
 ANGLE = .26
-DEPTH = 93200
+
 
 def domain(compiled):
-    if (compiled.get('j37_wave0') or {}).get('gate')=='long':return 'long'
+    if (compiled.get('j37_wave0') or {}).get('gate') == 'long':
+        return 'long'
 
-def bind(compiled,adapter,observation,mode,reserve,zone,slots,width,sky,begin,limit):
-    from user_agents.cz_ppo.frontier_plan import _project,_spread
-    plan=compiled['plan']
-    units={u['unit_key']:u for u in plan['units']}
-    loc={k:adapter.to_new_point(u['deployment'])[:2] for k,u in units.items()}
-    sat=plan['satellite']
-    callers=[sat['requester_unit_key'],*sat['backup_unit_keys'][:4]]
-    poly=[list(q[:2]) for q in observation['coordinates']]
-    front=max(p[0] for p in poly)
-    n=plan['search']['lane_count']
-    pitch=(adapter.y_max-adapter.y_min)/n
-    mid=(adapter.y_max+adapter.y_min)/2
-    ends=sorted([adapter.to_new_point(t['position'])[:2] for t in plan['public_targets'] if t['type']==9600],reverse=True)[:3]
-    sign=1 if sum(q[1]>mid for q in ends)>=2 else -1
-    lanes=defaultdict(list)
-    pool=[]
-    for k,u in units.items():
-        if u['role']=='L' and k not in callers:
-            pool.append(k)
-            if not u['task'].get('search_keeper'):lanes[u['task']['lane']].append(k)
-    sites={}
-    for i,ks in lanes.items():
-        if len(ks)<4 or not slots:continue
-        y=adapter.y_min+(i+.5)*pitch
-        offset=(y-mid)*sign/pitch
-        if not zone[0]<=offset<=zone[1]:continue
-        if zone[2] and min(abs(y-q[1]) for q in ends)>zone[2]:continue
-        team=sorted(ks,key=lambda k:-loc[k][0])
-        for j,index in enumerate(slots):
-            sites[team[index]]=[front-180-200*j,y+(-1,1,0)[j]*width*pitch]
-    watch={k:u['task']['target_ref'] for k,u in units.items() if u['role']=='H'}
-    used=[p for k,p in loc.items() if k not in sites]
-    moves,points={},{}
-    for k,xy in sites.items():
-        goal=adapter.bound_new_point([front+DEPTH,xy[1]])
-        points[k]=list(goal)
-        moves[k]=[round(q,6) for q in _spread(_project(xy,poly),goal,poly,0,used)]
-    return dict(gate='long',mode=mode,reserve=reserve,lanes=n,watch=watch,roles=[],helpers=[],retask={},bindings={},moves=moves,points=points,starts=[round(sat['planned_trigger_s'])+sky] if sky else [],requests=callers if sky else [],l_pool=pool if limit else list(points),begin=begin,limit=limit)
 
-def apply(compiled,cfg,adapter,deployment):
-    compiled['j41_wave0']=cfg
-    units={u['unit_key']:u for u in compiled['plan']['units']}
-    for k,xy in cfg['moves'].items():
-        u=units[k]
-        goal=cfg['points'][k]
-        u['task']['waypoints'][0]=adapter.to_old_point(goal)[:2]
-        u['target_eta_s']=1.06*hypot(dist(xy,goal),3000.)/100+12
-        u['deployment']=adapter.to_old_point([*xy,3000.])
-        deployment[compiled['unit_ids'][k]]=tuple(xy)
+def deploy(compiled, adapter, observation, deployment):
+    if not domain(compiled):
+        return
+    plan = compiled['plan']
+    sat = plan['satellite']
+    callers = {sat['requester_unit_key'], *sat['backup_unit_keys'][:4]}
+    units = {u['unit_key']: u for u in plan['units']}
+    pool = [k for k, u in units.items() if u['role'] == 'L' and k not in callers]
+    watch = {k: u['task']['target_ref'] for k, u in units.items() if u['role'] == 'H'}
+    compiled['j41_wave0'] = dict(
+        gate='long', mode='stay', reserve='fast', lanes=plan['search']['lane_count'],
+        watch=watch, roles=[], helpers=[], retask={}, bindings={}, moves={}, points={},
+        starts=[], requests=[], l_pool=pool, begin=760, limit=3,
+    )
+
 
 def response(group,state):
     cfg=state.compiled['j41_wave0']
@@ -81,9 +49,3 @@ def response(group,state):
         keys={r[2] for r in lead}
         return lead+[r for r in rows if r[2] not in keys]
     skill._candidates=choose
-
-
-def deploy(compiled,adapter,observation,deployment):
-    if domain(compiled):
-        cfg=bind(compiled,adapter,observation,*('stay', 'fast', (-99, 99, 0), (), 0, 0, 760, 3))
-        apply(compiled,cfg,adapter,deployment)
